@@ -81,7 +81,11 @@
       "lane": "mythology",
       "length_s": 88.7,
       "arm": "LONG",
-      "note": "Made in chat 28 Nov. The 14:45 run must NOT make a new video: only verify the upload, post+pin the first comment, set Related video -> Kumbhakarna, and log the length-test numbers."
+      "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:03 IST. The 14:45 run must NOT upload again: only confirm it went public at 16:30, post the first comment, and remind the user to set Related video -> Kumbhakarna and pin the comment.",
+      "uploaded": true,
+      "video_id": "lfsYCiNkXhk",
+      "scheduled_publishAt_utc": "2026-11-29T11:00:00Z",
+      "uploaded_via": "Zapier upload_video (private) + own API status.publishAt"
     }
   },
   "voice_engine": "elevenlabs",
@@ -206,5 +210,10 @@
   },
   "aspect_warning": {
     "pzAP2an7AGI": "stored 1920x1080 (horizontal) - may not be in the Shorts feed; exclude from lane comparisons until checked in Studio"
+  },
+  "zapier_upload_status": {
+    "as_of": "2026-11-29T00:03+05:30",
+    "upload_video": "WORKING again (throttle lifted). Test upload lfsYCiNkXhk succeeded with thumbnail.",
+    "scheduling": "Zapier publish_at is Partner-only; schedule instead by uploading private via Zapier, then videos.update status.publishAt with the user's own OAuth client in a chat session (works; the API audit lock applies only to videos.insert from the unaudited project, not to updates)."
   }
 }
