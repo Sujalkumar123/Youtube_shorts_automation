@@ -1,0 +1,113 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "पुणे के इस महल में आज भी एक लड़का चीखता है",
+ "sources": [
+  "Narayanrao, 10th Peshwa, born 10 Aug 1755, assassinated 30 Aug 1773 at Shaniwar Wada, Pune, aged 18 (Wikipedia: Narayan Rao; Assassination of Narayan Rao)",
+  "Gardis led by Sumer Singh Gardi killed him; Raghunathrao and Anandibai were found guilty by Chief Justice Ram Shastri Prabhune (Wikipedia: Anandibai; Sumer Singh Gardi)",
+  "'Dhara' changed to 'Maara' by Anandibai and the cry 'Kaka mala vachva': popular legend, marked 'कहा जाता है' (Wikipedia: Anandibai, Shaniwar Wada; Atlas Obscura)",
+  "Ghost calling for help on full-moon nights: popular legend (Wikipedia: Shaniwar Wada)"
+ ],
+ "lines": [
+  {
+   "text": "पुणे के इस महल में, आज भी एक लड़का चीखता है.",
+   "caps": "Pune ke is mahal mein | aaj bhi ek ladka | *cheekhta hai",
+   "speed": 1.0,
+   "gap": 0.12
+  },
+  {
+   "text": "चाचा... मुझे बचाओ!",
+   "caps": "Chacha... | *mujhe bachao!",
+   "speed": 0.926,
+   "gap": 0.26
+  },
+  {
+   "text": "वो लड़का, पूरे मराठा राज्य का पेशवा था. सिर्फ़ अठारह साल का.",
+   "caps": "Maratha rajya ka *Peshwa | sirf *athaarah saal ka",
+   "speed": 1.056,
+   "gap": 0.14
+  },
+  {
+   "text": "पर उसके अपने चाचा, खुद गद्दी चाहते थे.",
+   "caps": "Par uske *apne chacha | khud *gaddi chahte the",
+   "speed": 1.037,
+   "gap": 0.18
+  },
+  {
+   "text": "चाचा ने सैनिकों को चिट्ठी भेजी: उसे पकड़ो.",
+   "caps": "Chacha ne *chitthi bheji | use *pakdo",
+   "speed": 1.037,
+   "gap": 0.18
+  },
+  {
+   "text": "कहा जाता है, रास्ते में चाची ने वो चिट्ठी पढ़ी.",
+   "caps": "Kaha jaata hai | *chachi ne chitthi padhi",
+   "speed": 1.037,
+   "gap": 0.14
+  },
+  {
+   "text": "और सिर्फ़ एक अक्षर बदल दिया. धरा, बन गया मारा.",
+   "caps": "Sirf *ek akshar badla | *dhara | ban gaya *maara",
+   "speed": 0.981,
+   "gap": 0.26
+  },
+  {
+   "text": "उसी दिन, तलवारें लेकर सैनिक महल में घुस आए.",
+   "caps": "Usi din | *talwarein lekar | sainik ghus aaye",
+   "speed": 1.056,
+   "gap": 0.14
+  },
+  {
+   "text": "लड़का भागा, चाचा के कमरे की तरफ़: काका, मला वाचवा!",
+   "caps": "Ladka *bhaaga | *Kaka, mala vachva!",
+   "speed": 1.019,
+   "gap": 0.18
+  },
+  {
+   "text": "पर कोई नहीं आया.",
+   "caps": "Par *koi nahi aaya",
+   "speed": 0.907,
+   "gap": 0.3
+  },
+  {
+   "text": "वो था पेशवा नारायणराव. और ये महल है, पुणे का शनिवार वाड़ा.",
+   "caps": "*Peshwa Narayanrao | aur ye mahal | *Shaniwar Wada",
+   "speed": 0.981,
+   "gap": 0.24
+  },
+  {
+   "text": "कहा जाता है, पूर्णिमा की रात, वो चीख आज भी आती है.",
+   "caps": "Poornima ki raat | wo cheekh | *aaj bhi aati hai",
+   "speed": 1.0,
+   "gap": 0.26
+  },
+  {
+   "text": "आप वहाँ, रात में जाएँगे?",
+   "caps": "Aap wahan | *raat mein | jaayenge?",
+   "speed": 0.944,
+   "gap": 0.36
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories",
+   "speed": 1.093,
+   "gap": 0.0
+  }
+ ]
+}

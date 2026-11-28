@@ -86,6 +86,16 @@
       "video_id": "lfsYCiNkXhk",
       "scheduled_publishAt_utc": "2026-11-29T11:00:00Z",
       "uploaded_via": "Zapier upload_video (private) + own API status.publishAt"
+    },
+    "2026-11-29 20:00": {
+      "slug": "shaniwar-wada",
+      "lane": "horror",
+      "length_s": 50.1,
+      "arm": "SHORT",
+      "uploaded": true,
+      "video_id": "FE55DJNlJ2U",
+      "scheduled_publishAt_utc": "2026-11-29T14:30:00Z",
+      "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:20 IST. The 18:45 run must NOT make or upload a video: only confirm it went public at 20:00, post the first comment, remind the user (Related video -> Kumbhakarna, pin comment)."
     }
   },
   "voice_engine": "elevenlabs",
@@ -215,5 +225,17 @@
     "as_of": "2026-11-29T00:03+05:30",
     "upload_video": "WORKING again (throttle lifted). Test upload lfsYCiNkXhk succeeded with thumbnail.",
     "scheduling": "Zapier publish_at is Partner-only; schedule instead by uploading private via Zapier, then videos.update status.publishAt with the user's own OAuth client in a chat session (works; the API audit lock applies only to videos.insert from the unaudited project, not to updates)."
+  },
+  "analysis_2026_11_29": {
+    "horror_8pm": {
+      "kuldhara": "1,172 views in 4.1 h (288/h, channel record), like% 0.5",
+      "bhangarh": "940 in 28 h (stored horizontal)"
+    },
+    "myth_430pm": {
+      "yudhishthir": "298 in 7.6 h after title cut (like% 3.4)",
+      "gandhari": "186 in 32 h"
+    },
+    "reading": "Horror at 8 PM gets the reach (2 of 2 hits). Mythology gets better engagement (likes 2.5-3.4% vs 0.5-1.3%) and the subscribers (Kumbhakarna). Lane and slot cannot be separated yet - both horror hits were at 8 PM.",
+    "decision": "Keep 8 PM = horror permanently. Keep 4:30 = mythology through the length test (to 1 Dec). On 2 Dec: if 4:30 mythology still gets under half the views of 8 PM horror, move 4:30 to horror too and keep mythology only for proven famous-name topics."
   }
 }
