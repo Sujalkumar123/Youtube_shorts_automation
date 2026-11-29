@@ -86,7 +86,8 @@
       "video_id": "lfsYCiNkXhk",
       "scheduled_publishAt_utc": "2026-11-29T11:00:00Z",
       "uploaded_via": "Zapier upload_video (private) + own API status.publishAt",
-      "status": "verified 14:47 IST: processed, 89 s, 1080x1920, private, publishAt 11:00Z; added to Untold Ramayana playlist (PLaQlNFDMLkcc) by the 14:45 run; confirmed public 16:31 IST; first comment posted 11:01Z"
+      "status": "verified 14:47 IST: processed, 89 s, 1080x1920, private, publishAt 11:00Z; added to Untold Ramayana playlist (PLaQlNFDMLkcc) by the 14:45 run; confirmed public 16:31 IST; first comment posted 11:01Z",
+      "reach_warning": "20:00 IST check: public 3.5 h but only 2 views (Kuldhara had ~1,100 at the same age). Status looks clean (public, processed, not made-for-kids). Telegram alert sent 20:01 IST asking the user to check Studio for restrictions/claims. NOTE for the length test: this LONG-arm data point may be confounded by a distribution problem (only difference vs the user's own uploads: uploaded through Zapier upload_video + custom thumbnail)."
     },
     "2026-11-29 20:00": {
       "slug": "shaniwar-wada",
@@ -96,7 +97,8 @@
       "uploaded": true,
       "video_id": "FE55DJNlJ2U",
       "scheduled_publishAt_utc": "2026-11-29T14:30:00Z",
-      "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:20 IST. The 18:45 run must NOT make or upload a video: only confirm it went public at 20:00, post the first comment, remind the user (Related video -> Kumbhakarna, pin comment)."
+      "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:20 IST. The 18:45 run must NOT make or upload a video: only confirm it went public at 20:00, post the first comment, remind the user (Related video -> Kumbhakarna, pin comment).",
+      "status": "verified 18:47 IST: processed, PT51S, private, publishAt 14:30Z; confirmed public 20:00 IST; first comment posted 14:30Z (yes/no 'purnima ki raat Shaniwar Wada jaayenge? haan ya na' + tease 'kal shaam 4:30')"
     }
   },
   "voice_engine": "elevenlabs",
