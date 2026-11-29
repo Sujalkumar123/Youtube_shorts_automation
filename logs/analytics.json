@@ -295,5 +295,58 @@
     "likes": 12
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "run": "14:45",
+  "range": "2026-11-22..2026-11-29 (report lags 2-3 days)",
+  "videos": [
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "len_s": 100,
+    "views": 1770,
+    "avg_pct": 81.09,
+    "avg_dur_s": 81,
+    "likes": 50,
+    "subs": 2
+   },
+   {
+    "id": "px8hqGs2QXI",
+    "topic": "Ashwatthama",
+    "len_s": 54,
+    "views": 1285,
+    "avg_pct": 58.64,
+    "avg_dur_s": 31,
+    "likes": 33,
+    "subs": 1
+   },
+   {
+    "id": "TYtIlrzNMhM",
+    "topic": "Govardhan",
+    "views": 228,
+    "avg_pct": 64.01
+   },
+   {
+    "id": "XNNllvIfBE0",
+    "topic": "Nandi",
+    "views": 225,
+    "avg_pct": 50.33
+   },
+   {
+    "id": "6B3sAwq3brA",
+    "topic": "Kaliya",
+    "views": 186,
+    "avg_pct": 43.36
+   }
+  ],
+  "public_stats_14:50_IST": {
+   "nv-MdlZE2Zc": 2153,
+   "px8hqGs2QXI": 1297,
+   "DbpIBrPFvTQ (Kuldhara)": 1195,
+   "pzAP2an7AGI (Bhangarh, 1920x1080)": 949,
+   "flMB-JPMlhE (Yudhishthir)": 319,
+   "IW6tCInly0Y (Gandhari)": 201
+  }
  }
 ]
