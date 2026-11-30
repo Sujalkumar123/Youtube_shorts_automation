@@ -105,14 +105,22 @@
       "arm": "SHORT 50-55 s",
       "made_in_chat": true,
       "upload_by": "USER (he schedules it himself in YouTube)",
-      "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps."
+      "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps.",
+      "slug": "hanuman-shakti",
+      "length_s": 51.8,
+      "title": "हनुमान जी अपनी ही सारी शक्ति भूल चुके थे!!!",
+      "sent_on_telegram": true
     },
     "2026-11-30 20:00": {
       "lane": "horror",
       "arm": "LONG 80-95 s",
       "made_in_chat": true,
       "upload_by": "USER (he schedules it himself in YouTube)",
-      "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps."
+      "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps.",
+      "slug": "roopkund-jheel",
+      "length_s": 84.2,
+      "title": "हिमालय की इस झील में सैकड़ों कंकाल पड़े हैं!!!",
+      "sent_on_telegram": true
     }
   },
   "voice_engine": "elevenlabs",

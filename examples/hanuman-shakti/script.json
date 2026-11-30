@@ -1,0 +1,112 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "हनुमान जी अपनी ही सारी शक्ति भूल चुके थे",
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda ch.35-36: the child Hanuman receives boons from the gods, troubles the ascetics, and the sages of the Bhrigu and Angiras lines curse him to be unconscious of his strength until reminded (7.36)",
+  "Valmiki Ramayana, Kishkindha Kanda ch.66: Jambavan recounts Hanuman's birth and powers on the seashore and reminds him, before the leap to Lanka",
+  "Child Hanuman leaping at the sun thinking it a fruit: Uttara Kanda ch.35"
+ ],
+ "lines": [
+  {
+   "text": "हनुमान जी अपनी ही सारी शक्ति भूल चुके थे.",
+   "caps": "Hanuman ji | apni hi *saari shakti | *bhool chuke the",
+   "speed": 1.0,
+   "gap": 0.11
+  },
+  {
+   "text": "वही, जो बचपन में सूरज को फल समझकर निगलने उड़े थे.",
+   "caps": "Wahi jo *suraj ko | phal samajhkar | *nigalne ude the",
+   "speed": 1.038,
+   "gap": 0.17
+  },
+  {
+   "text": "उन्हें खुद याद नहीं था, कि वो उड़ सकते हैं.",
+   "caps": "Unhe khud *yaad nahi tha | ki wo *ud sakte hain",
+   "speed": 1.019,
+   "gap": 0.21
+  },
+  {
+   "text": "बचपन में देवताओं ने, उन्हें अनगिनत वरदान दिए थे.",
+   "caps": "Devtaon ne | *anginat vardaan | diye the",
+   "speed": 1.038,
+   "gap": 0.14
+  },
+  {
+   "text": "और नन्हे हनुमान, उन्हीं शक्तियों से ऋषियों को सताने लगे.",
+   "caps": "Nanhe Hanuman | *rishiyon ko | *satane lage",
+   "speed": 1.038,
+   "gap": 0.14
+  },
+  {
+   "text": "यज्ञ बिगड़ते, तपस्या टूटती.",
+   "caps": "*Yagya bigadte | *tapasya toot-ti",
+   "speed": 0.981,
+   "gap": 0.17
+  },
+  {
+   "text": "तब ऋषियों ने, एक श्राप दे दिया.",
+   "caps": "Tab rishiyon ne | ek *shraap de diya",
+   "speed": 0.981,
+   "gap": 0.23
+  },
+  {
+   "text": "तुम अपनी सारी शक्ति भूल जाओगे.",
+   "caps": "Tum apni *saari shakti | *bhool jaoge",
+   "speed": 0.943,
+   "gap": 0.21
+  },
+  {
+   "text": "और याद तभी आएगी, जब कोई दूसरा याद दिलाएगा.",
+   "caps": "Yaad tabhi aayegi | jab *koi doosra | *yaad dilayega",
+   "speed": 1.0,
+   "gap": 0.25
+  },
+  {
+   "text": "सालों बाद, समुद्र के किनारे, सीता माता की खोज रुकी हुई थी.",
+   "caps": "Saalon baad | *samudra ke kinare | khoj *ruki hui thi",
+   "speed": 1.038,
+   "gap": 0.17
+  },
+  {
+   "text": "तब बूढ़े जाम्बवान बोले: तुम पवन पुत्र हो!",
+   "caps": "Tab *Jambavan bole | tum *Pavan putra ho!",
+   "speed": 0.981,
+   "gap": 0.21
+  },
+  {
+   "text": "उसी पल सब याद आ गया. पर्वत जितना शरीर, और एक छलाँग, सीधे लंका.",
+   "caps": "Sab *yaad aa gaya | *parvat jitna shareer | ek chhalaang | *seedhe Lanka",
+   "speed": 1.038,
+   "gap": 0.23
+  },
+  {
+   "text": "आपको कौन याद दिलाता है, कि आप क्या कर सकते हैं?",
+   "caps": "Aapko *kaun yaad dilata hai | aap *kya kar sakte ho?",
+   "speed": 0.981,
+   "gap": 0.34
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories",
+   "speed": 1.113,
+   "gap": 0.0
+  }
+ ]
+}

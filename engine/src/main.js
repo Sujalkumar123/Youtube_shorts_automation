@@ -144,7 +144,7 @@ function draw(t) {
   const fade = Math.min((OP.script && OP.script.banner) ? 1 : clamp(t / 0.25), clamp((T.dur - t) / 0.35));   // no fade-in when a hook banner is on: frame 1 = feed thumbnail
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   CAP.y = sh.capY ?? 1400;   // per shot: put the caption in an empty part of the frame (shot.capY)
-  drawCaption(t);
+  if (!/[?&]nocap/.test(location.search)) drawCaption(t);
 }
 
 (async () => {

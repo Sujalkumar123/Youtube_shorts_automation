@@ -930,5 +930,23 @@
   "length_s": 50.1,
   "arm": "SHORT",
   "title": "पुणे के इस महल में आज भी एक लड़का चीखता है!!!"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "16:30",
+  "slug": "hanuman-shakti",
+  "topic": "Hanuman cursed by sages to forget his strength until reminded; Jambavan (Uttara Kanda 36, Kishkindha 66)",
+  "lane": "mythology",
+  "length_s": 51.8,
+  "arm": "SHORT"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "20:00",
+  "slug": "roopkund-jheel",
+  "topic": "Roopkund skeleton lake; folk song + hail theory; 2019 DNA: ~800 CE South Asian and ~1800 CE Mediterranean groups",
+  "lane": "horror",
+  "length_s": 84.2,
+  "arm": "LONG"
  }
 ]

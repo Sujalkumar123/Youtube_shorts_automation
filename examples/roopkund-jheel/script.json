@@ -1,0 +1,172 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "हिमालय की इस झील में सैकड़ों कंकाल पड़े हैं",
+ "sources": [
+  "Roopkund Lake, Uttarakhand, ~5,029 m: skeletal remains of several hundred people (National Geographic, 2019: 'as many as 800')",
+  "Harney et al., 'Ancient DNA from the skeletons of Roopkund Lake reveals Mediterranean migrants in India', Nature Communications 10:3670 (2019): 38 skeletons, three groups; 23 South Asian-related dated ~800 CE (more than one event), 14 eastern Mediterranean-related and 1 Southeast Asian-related dated ~1800 CE",
+  "National Geographic (2019): Mediterranean group tied to Greece and Crete; local folk song of Nanda Devi's anger and 'iron balls'; unhealed skull fractures possibly from large hailstones; cause of death still unexplained"
+ ],
+ "lines": [
+  {
+   "text": "हिमालय की इस झील में, सैकड़ों कंकाल पड़े हैं.",
+   "caps": "Himalaya ki is jheel mein | *saikdon kankaal | pade hain",
+   "speed": 0.953,
+   "gap": 0.11
+  },
+  {
+   "text": "और कोई नहीं जानता, ये लोग मरे कैसे.",
+   "caps": "Aur *koi nahi jaanta | ye log *mare kaise",
+   "speed": 0.935,
+   "gap": 0.2
+  },
+  {
+   "text": "ये झील, पाँच हज़ार मीटर से भी ज़्यादा ऊँचाई पर है.",
+   "caps": "Ye jheel | *5,000 meter | se bhi zyada *oonchai par",
+   "speed": 0.972,
+   "gap": 0.13
+  },
+  {
+   "text": "साल के ज़्यादातर महीने, ये बर्फ़ में जमी रहती है.",
+   "caps": "Zyadatar mahine | ye *barf mein jami | rehti hai",
+   "speed": 0.953,
+   "gap": 0.13
+  },
+  {
+   "text": "पर जब बर्फ़ पिघलती है, किनारों पर हड्डियाँ दिखने लगती हैं.",
+   "caps": "Jab *barf pighalti hai | kinaron par | *haddiyan dikhti hain",
+   "speed": 0.935,
+   "gap": 0.22
+  },
+  {
+   "text": "कहा जाता है, आठ सौ लोगों तक के अवशेष.",
+   "caps": "Kaha jaata hai | *800 logon tak | ke avshesh",
+   "speed": 0.935,
+   "gap": 0.22
+  },
+  {
+   "text": "सालों तक माना गया, कि ये सब एक ही दिन मरे.",
+   "caps": "Saalon tak maana gaya | sab *ek hi din | mare",
+   "speed": 0.953,
+   "gap": 0.17
+  },
+  {
+   "text": "वहाँ का एक लोकगीत कहता है: देवी नाराज़ हुई.",
+   "caps": "Ek *lokgeet kehta hai | *Devi naraaz hui",
+   "speed": 0.935,
+   "gap": 0.17
+  },
+  {
+   "text": "और आसमान से, लोहे जैसे गोले बरसे.",
+   "caps": "Aasmaan se | *lohe jaise gole | *barse",
+   "speed": 0.916,
+   "gap": 0.22
+  },
+  {
+   "text": "कुछ खोपड़ियों पर, सच में गोल चोटों के निशान मिले.",
+   "caps": "Kuch *khopdiyon par | sach mein | *gol choton ke nishaan",
+   "speed": 0.953,
+   "gap": 0.17
+  },
+  {
+   "text": "जैसे ऊपर से, बहुत बड़े ओले गिरे हों.",
+   "caps": "Jaise upar se | bahut *bade ole | gire hon",
+   "speed": 0.935,
+   "gap": 0.22
+  },
+  {
+   "text": "कहानी पूरी लगती थी.",
+   "caps": "Kahani *poori lagti thi",
+   "speed": 0.916,
+   "gap": 0.24
+  },
+  {
+   "text": "पर दो हज़ार उन्नीस में, वैज्ञानिकों ने इन हड्डियों का DNA जाँचा.",
+   "caps": "Par *2019 mein | vaigyanikon ne | *DNA jaancha",
+   "speed": 0.972,
+   "gap": 0.17
+  },
+  {
+   "text": "और जवाब ने, सबको डरा दिया.",
+   "caps": "Aur jawaab ne | *sabko dara diya",
+   "speed": 0.916,
+   "gap": 0.24
+  },
+  {
+   "text": "ये लोग, एक साथ नहीं मरे थे.",
+   "caps": "Ye log | *ek saath nahi | mare the",
+   "speed": 0.916,
+   "gap": 0.2
+  },
+  {
+   "text": "एक समूह, करीब आठ सौ ईस्वी में मरा.",
+   "caps": "Ek samooh | *800 isvi | mein mara",
+   "speed": 0.935,
+   "gap": 0.17
+  },
+  {
+   "text": "और दूसरा, पूरे एक हज़ार साल बाद.",
+   "caps": "Aur doosra | poore *ek hazaar saal | baad",
+   "speed": 0.935,
+   "gap": 0.24
+  },
+  {
+   "text": "इस झील का नाम है, रूपकुंड. उत्तराखंड.",
+   "caps": "Is jheel ka naam | *Roopkund | Uttarakhand",
+   "speed": 0.897,
+   "gap": 0.28
+  },
+  {
+   "text": "और उस दूसरे समूह का DNA, भारत का था ही नहीं.",
+   "caps": "Doosre samooh ka DNA | *Bharat ka | *tha hi nahi",
+   "speed": 0.935,
+   "gap": 0.22
+  },
+  {
+   "text": "वो लोग, ग्रीस और क्रीट जैसी जगहों से जुड़े थे.",
+   "caps": "Wo log | *Greece aur Crete | jaisi jagahon se",
+   "speed": 0.953,
+   "gap": 0.2
+  },
+  {
+   "text": "हज़ारों किलोमीटर दूर से, वो इस झील तक क्यों आए?",
+   "caps": "Hazaaron km door se | wo yahan | *kyon aaye?",
+   "speed": 0.953,
+   "gap": 0.24
+  },
+  {
+   "text": "किसी के पास, आज तक कोई जवाब नहीं है.",
+   "caps": "Aaj tak | *koi jawaab | nahi hai",
+   "speed": 0.916,
+   "gap": 0.28
+  },
+  {
+   "text": "क्या आप, कंकालों की इस झील तक जाएँगे?",
+   "caps": "Kya aap | *kankaalon ki jheel | tak jaayenge?",
+   "speed": 0.935,
+   "gap": 0.33
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories",
+   "speed": 1.103,
+   "gap": 0.0
+  }
+ ]
+}
