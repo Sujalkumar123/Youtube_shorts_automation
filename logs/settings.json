@@ -125,6 +125,20 @@
       "sent_on_telegram": true,
       "youtube": "lrmUlmvfXdI",
       "status": "uploaded by the user 10:36Z; processed, 85 s, 1080x1920, private, publishAt 2026-11-30T15:00Z (20:30 IST, user chose); verified by the 18:45 run at 18:50 IST"
+    },
+    "2026-12-01 16:30": {
+      "lane": "mythology",
+      "arm": "LONG 80-95 s",
+      "made_in_chat": true,
+      "upload_by": "CHAT (Zapier upload + own-API publishAt)",
+      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment."
+    },
+    "2026-12-01 20:00": {
+      "lane": "horror",
+      "arm": "SHORT 50-55 s",
+      "made_in_chat": true,
+      "upload_by": "CHAT (Zapier upload + own-API publishAt)",
+      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment."
     }
   },
   "voice_engine": "elevenlabs",
