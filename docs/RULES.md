@@ -202,3 +202,10 @@ Self-check before publishing each Short
  Frame 1 shows the contradiction; one text layer at a time; the signature art style
  Description follows the template, with sources and a comment question
  Scheduled for 4:15 PM IST, one per day
+## 0o. Hook rule from Maya Effects study (1 Dec 2026)
+Maya Effects (@maya_effects.official) went from 5 slow long videos to 312K subs / 27.7M views in ~5 weeks after starting 1 short/day on 25 Oct 2026.
+Their hits (2-4M each) are 1:20-3:00 long, so length is NOT the limit. Every hit = famous character + a contradiction the viewer half-knows:
+"For fourteen years, Lakshmana never slept. So who carried his sleep?" / "Hanuman was a lifelong celibate. And yet, he had a son." / "Even death could not reach Rama, because Hanuman stood at his door."
+Our own data agrees: Kumbhakarna (100 s, paradox) = 65.6% stayed, 2,178 views; Roopkund (85 s, unknown name, calm first frame) = 40.9% stayed, 19 views.
+RULE: line 1 = famous name + contradiction, said within 1.5 s; frame 1 shows that character big; target Stayed-to-watch >= 60%.
+Also copy: recurring series (Episode 01, 02...) and community-tab polls after each story. Never copy their scripts, art or titles.
