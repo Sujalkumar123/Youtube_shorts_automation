@@ -1,0 +1,171 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "कर्ण को उसके अपने ही गुरु ने श्राप दिया था",
+ "sources": [
+  "Mahabharata, Shanti Parva ch.2-3: Narada tells Yudhishthira how Karna, refused the Brahmastra by Drona, went to Parashurama claiming to be a Brahmin (Bhargava); an insect bores into his thigh while Parashurama sleeps on his lap; Parashurama, woken by the blood, says no Brahmin could bear such pain and curses him to forget the Brahmastra when he needs it most; a Brahmin whose cow Karna killed curses that his chariot wheel will sink in battle",
+  "Mahabharata, Karna Parva: on the 17th day Karna's chariot wheel sinks, he forgets the Brahmastra invocation, and Arjuna kills him while he tries to free the wheel"
+ ],
+ "lines": [
+  {
+   "text": "कर्ण को उसके अपने ही गुरु ने श्राप दिया था.",
+   "caps": "Karna ko | *apne hi guru ne | *shraap diya tha",
+   "speed": 1.04,
+   "gap": 0.1
+  },
+  {
+   "text": "और उसी श्राप ने, उसकी जान ले ली.",
+   "caps": "Aur usi shraap ne | uski *jaan le li",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "द्रोणाचार्य ने उसे, ब्रह्मास्त्र सिखाने से मना कर दिया था.",
+   "caps": "Dronacharya ne | *Brahmastra | sikhane se *mana kiya",
+   "speed": 1.04,
+   "gap": 0.12
+  },
+  {
+   "text": "तो वो गया परशुराम के पास, जो सिर्फ़ ब्राह्मणों को सिखाते थे.",
+   "caps": "Wo gaya *Parshuram ke paas | jo sirf *Brahmanon ko | sikhate the",
+   "speed": 1.04,
+   "gap": 0.12
+  },
+  {
+   "text": "और कर्ण ने एक झूठ बोला: मैं ब्राह्मण हूँ.",
+   "caps": "Karna ne *jhooth bola | main *Brahman hoon",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "परशुराम ने उसे सब सिखाया. ब्रह्मास्त्र भी.",
+   "caps": "Parshuram ne *sab sikhaya | *Brahmastra bhi",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "फिर एक दोपहर, गुरु कर्ण की गोद में सिर रखकर सो गए.",
+   "caps": "Ek dopahar | guru *Karna ki god mein | so gaye",
+   "speed": 1.04,
+   "gap": 0.12
+  },
+  {
+   "text": "तभी एक कीड़ा, कर्ण की जाँघ को काटने लगा.",
+   "caps": "Tabhi ek *keeda | Karna ki jaangh ko | *kaatne laga",
+   "speed": 1.02,
+   "gap": 0.12
+  },
+  {
+   "text": "खून बहता रहा. पर कर्ण हिला तक नहीं, कि गुरु की नींद न टूटे.",
+   "caps": "*Khoon behta raha | par Karna *hila tak nahi",
+   "speed": 1.04,
+   "gap": 0.18
+  },
+  {
+   "text": "गर्म खून से, परशुराम की आँख खुली.",
+   "caps": "*Garam khoon se | Parshuram ki *aankh khuli",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "इतना दर्द कोई ब्राह्मण नहीं सह सकता. तुम क्षत्रिय हो!",
+   "caps": "Itna dard | koi Brahman *nahi seh sakta | tum *Kshatriya ho!",
+   "speed": 1.04,
+   "gap": 0.18
+  },
+  {
+   "text": "और गुस्से में, गुरु ने श्राप दिया.",
+   "caps": "Gusse mein | guru ne *shraap diya",
+   "speed": 0.98,
+   "gap": 0.15
+  },
+  {
+   "text": "जिस पल तुम्हें इस विद्या की सबसे ज़्यादा ज़रूरत होगी, तुम इसे भूल जाओगे.",
+   "caps": "Jab *sabse zyada zaroorat hogi | tum ise *bhool jaoge",
+   "speed": 1.04,
+   "gap": 0.22
+  },
+  {
+   "text": "पर कर्ण की किस्मत में, एक और श्राप लिखा था.",
+   "caps": "Par kismat mein | *ek aur shraap | likha tha",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "अभ्यास करते हुए, उसका तीर एक ब्राह्मण की गाय को लग गया.",
+   "caps": "Uska *teer | ek Brahman ki *gaay ko | lag gaya",
+   "speed": 1.04,
+   "gap": 0.12
+  },
+  {
+   "text": "ब्राह्मण ने श्राप दिया: युद्ध में तुम्हारे रथ का पहिया, धरती निगल लेगी.",
+   "caps": "Yuddh mein | tumhare *rath ka pahiya | *dharti nigal legi",
+   "speed": 1.04,
+   "gap": 0.22
+  },
+  {
+   "text": "फिर आया कुरुक्षेत्र. और सामने था, अर्जुन.",
+   "caps": "Phir aaya *Kurukshetra | aur saamne tha | *Arjun",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "ठीक उसी पल, कर्ण के रथ का पहिया, मिट्टी में धँस गया.",
+   "caps": "Theek usi pal | *rath ka pahiya | *mitti mein dhans gaya",
+   "speed": 1.02,
+   "gap": 0.18
+  },
+  {
+   "text": "उसने ब्रह्मास्त्र याद किया. पर मंत्र, याद ही नहीं आया.",
+   "caps": "Brahmastra yaad kiya | par *mantra | *yaad hi nahi aaya",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "वो नीचे उतरा, पहिया निकालने लगा.",
+   "caps": "Wo *neeche utra | pahiya *nikalne laga",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "और उसी पल, अर्जुन का तीर चला.",
+   "caps": "Aur usi pal | *Arjun ka teer | chala",
+   "speed": 0.98,
+   "gap": 0.2
+  },
+  {
+   "text": "दोनों श्राप, एक ही पल में सच हो गए.",
+   "caps": "*Dono shraap | ek hi pal mein | *sach ho gaye",
+   "speed": 0.98,
+   "gap": 0.25
+  },
+  {
+   "text": "क्या कर्ण के साथ, सही हुआ?",
+   "caps": "Kya Karna ke saath | *sahi hua?",
+   "speed": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories",
+   "speed": 1.18,
+   "gap": 0.0
+  }
+ ]
+}

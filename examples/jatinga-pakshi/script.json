@@ -1,0 +1,118 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "असम के इस गाँव में हर साल पक्षी मरने आते हैं",
+ "sources": [
+  "Jatinga, Dima Hasao district, Assam: on moonless, foggy nights roughly August-October, mostly about 6-9:30 pm, disoriented birds fly toward village lights and come down (Wikipedia: Jatinga; Atlas Obscura)",
+  "Explanations: fog, drizzle and strong winds disorient birds displaced by monsoon floods; villagers historically lit lamps and struck the dazed birds with bamboo poles; conservation work since has reduced the killing (Academia.edu 'Jatinga'; The Asian Age 2017; Youth Ki Awaaz 2020)",
+  "A village about 2 km north reportedly sees no such effect even with lights (The Sangai Express, 2022, citing local observation and Dr Anwaruddin Choudhury)"
+ ],
+ "lines": [
+  {
+   "text": "असम के इस गाँव में, हर साल पक्षी मरने आते हैं.",
+   "caps": "Assam ke is gaon mein | har saal *pakshi | *marne aate hain",
+   "speed": 1.04,
+   "gap": 0.1
+  },
+  {
+   "text": "अगस्त से अक्टूबर के बीच, सिर्फ़ अँधेरी रातों में.",
+   "caps": "August se October | sirf *andheri raaton mein",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "जब चाँद नहीं होता, और घना कोहरा छा जाता है.",
+   "caps": "Jab *chaand nahi hota | aur *ghana kohra",
+   "speed": 1.02,
+   "gap": 0.15
+  },
+  {
+   "text": "शाम छह से साढ़े नौ के बीच, पक्षी अचानक आसमान से उतरने लगते हैं.",
+   "caps": "Shaam 6 se 9:30 | pakshi *achanak | aasmaan se utarte hain",
+   "speed": 1.06,
+   "gap": 0.12
+  },
+  {
+   "text": "सीधे गाँव की रोशनी की तरफ़.",
+   "caps": "Seedhe | gaon ki *roshni ki taraf",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "और टकराकर, ज़मीन पर गिर पड़ते हैं.",
+   "caps": "Takrakar | *zameen par | gir padte hain",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "लोग कहते थे, कि ये आत्माओं का काम है.",
+   "caps": "Log kehte the | ye *aatmaon ka kaam hai",
+   "speed": 1.02,
+   "gap": 0.15
+  },
+  {
+   "text": "कि पक्षी यहाँ, खुद मरने आते हैं.",
+   "caps": "Pakshi yahan | *khud marne | aate hain",
+   "speed": 1.0,
+   "gap": 0.22
+  },
+  {
+   "text": "पर सच, इससे भी अजीब है.",
+   "caps": "Par sach | *isse bhi ajeeb hai",
+   "speed": 0.98,
+   "gap": 0.2
+  },
+  {
+   "text": "इस गाँव का नाम है, जटिंगा.",
+   "caps": "Is gaon ka naam | *Jatinga",
+   "speed": 0.96,
+   "gap": 0.22
+  },
+  {
+   "text": "कोहरे और तेज़ हवा में, पक्षी रास्ता भटक जाते हैं, और रोशनी की तरफ़ खिंचे चले आते हैं.",
+   "caps": "Kohre aur hawa mein | pakshi *raasta bhatakte hain | *roshni ki taraf",
+   "speed": 1.06,
+   "gap": 0.15
+  },
+  {
+   "text": "और गाँव वाले, बाँस लेकर उनका इंतज़ार करते थे.",
+   "caps": "Gaon wale | *baans lekar | intezaar karte the",
+   "speed": 1.02,
+   "gap": 0.18
+  },
+  {
+   "text": "अजीब बात ये है: सिर्फ़ यहीं. दो किलोमीटर दूर, कुछ नहीं होता.",
+   "caps": "Sirf *yahin | 2 km door | *kuch nahi hota",
+   "speed": 1.02,
+   "gap": 0.22
+  },
+  {
+   "text": "क्या आप वहाँ, एक कोहरे वाली रात बिताएँगे?",
+   "caps": "Kya aap wahan | *kohre wali raat | bitayenge?",
+   "speed": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories",
+   "speed": 1.18,
+   "gap": 0.0
+  }
+ ]
+}

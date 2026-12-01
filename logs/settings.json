@@ -131,14 +131,25 @@
       "arm": "LONG 80-95 s",
       "made_in_chat": true,
       "upload_by": "CHAT (Zapier upload + own-API publishAt)",
-      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment."
+      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment.",
+      "slug": "karna-shraap",
+      "video_id": "oDQHGID7SoE",
+      "uploaded": true,
+      "scheduled_publishAt": "2026-12-01T11:00:00Z",
+      "duration_s": 91.8
     },
     "2026-12-01 20:00": {
       "lane": "horror",
       "arm": "SHORT 50-55 s",
       "made_in_chat": true,
       "upload_by": "CHAT (Zapier upload + own-API publishAt)",
-      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment."
+      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment.",
+      "slug": "jatinga-pakshi",
+      "video_id": "q1y1BKCn4QI",
+      "uploaded": true,
+      "scheduled_publishAt": "2026-12-01T14:30:00Z",
+      "duration_s": 51.6,
+      "title": "असम के इस गाँव में हर साल पक्षी मरने आते हैं!!! #jatinga #mystery #shorts"
     }
   },
   "voice_engine": "elevenlabs",
