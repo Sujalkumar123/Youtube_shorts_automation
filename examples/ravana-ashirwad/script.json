@@ -1,0 +1,135 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "रावण ने खुद राम को जीत का आशीर्वाद दिया था",
+ "sources": [
+  "Folk / regional Ramayana tradition (not in Valmiki): before the war Rama installs a Shiva linga at Rameshwaram; Ravana, the greatest Shiva devotee and scholar, is invited as acharya, insists the yajamana's wife must sit beside him, brings Sita from Lanka, completes the rite and blesses Rama \"vijayi bhava\", then takes Sita back. Told as \"कहा जाता है\".",
+  "Rameshwaram linga installation by Rama: Skanda Purana (Setu Mahatmya), Adhyatma Ramayana Yuddha Kanda"
+ ],
+ "lines": [
+  {
+   "text": "रावण ने, खुद राम को जीत का आशीर्वाद दिया था.",
+   "caps": "Ravan ne *khud Ram ko | *jeet ka aashirwad | diya tha",
+   "speed": 1.04,
+   "gap": 0.1
+  },
+  {
+   "text": "हाँ, उसी युद्ध से पहले, जिसमें वो मारा गया.",
+   "caps": "Usi *yuddh se pehle | jisme wo *maara gaya",
+   "speed": 1.02,
+   "gap": 0.2
+  },
+  {
+   "text": "कहा जाता है, लंका पर चढ़ाई से पहले, राम समुद्र किनारे शिवलिंग स्थापित करना चाहते थे.",
+   "caps": "Kaha jaata hai | samudra kinare | *Shivling sthapit karna",
+   "speed": 1.06,
+   "gap": 0.12
+  },
+  {
+   "text": "पर इस यज्ञ के लिए चाहिए था, सबसे बड़ा शिव भक्त, और सबसे बड़ा विद्वान.",
+   "caps": "Chahiye tha | sabse bada *Shiv bhakt | sabse bada *vidwan",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "और वो था, रावण.",
+   "caps": "Aur wo tha | *Ravan",
+   "speed": 0.98,
+   "gap": 0.2
+  },
+  {
+   "text": "राम ने अपने ही दुश्मन को, आचार्य बनने का न्योता भेजा.",
+   "caps": "Apne hi *dushman ko | *aacharya banne ka | nyota bheja",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "और सब हैरान रह गए, जब रावण सच में आ गया.",
+   "caps": "Sab *hairaan reh gaye | jab Ravan | *sach mein aa gaya",
+   "speed": 1.04,
+   "gap": 0.18
+  },
+  {
+   "text": "पर रावण ने एक शर्त रखी.",
+   "caps": "Par Ravan ne | ek *shart rakhi",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "पत्नी के बिना, ये यज्ञ अधूरा है.",
+   "caps": "*Patni ke bina | ye yagya *adhoora hai",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "राम के पास सीता नहीं थीं. तो रावण बोला, मैं लाऊँगा.",
+   "caps": "Ram ke paas | *Sita nahi thi | Ravan bola *main launga",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "वो पुष्पक विमान में, खुद सीता को लंका से ले आया.",
+   "caps": "*Pushpak viman mein | khud *Sita ko | le aaya",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "राम और सीता साथ बैठे, और रावण ने पूरा यज्ञ करवाया.",
+   "caps": "Ram aur Sita | *saath baithe | Ravan ne *yagya karwaya",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "यज्ञ के बाद, राम ने आचार्य के पैर छुए.",
+   "caps": "Yagya ke baad | Ram ne *pair chhue",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "और रावण के मुँह से निकला: विजयी भव.",
+   "caps": "Ravan ke muh se nikla | *Vijayi bhava",
+   "speed": 0.96,
+   "gap": 0.25
+  },
+  {
+   "text": "अपनी ही मौत को, उसने खुद आशीर्वाद दिया.",
+   "caps": "Apni hi *maut ko | khud *aashirwad diya",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "और फिर वो सीता को, वापस लंका ले गया.",
+   "caps": "Phir Sita ko | *wapas Lanka | le gaya",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "रावण ने ऐसा क्यों किया? कमेंट में बताओ.",
+   "caps": "Ravan ne *aisa kyun kiya? | *comment mein batao",
+   "speed": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories",
+   "speed": 1.18,
+   "gap": 0.0
+  }
+ ]
+}

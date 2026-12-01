@@ -1,0 +1,16 @@
+<html><head><style>@font-face{font-family:M;src:url(fonts/martel-devanagari-800-normal.woff2)}body{margin:0}</style></head><body><canvas id=c width=1080 height=1920></canvas>
+<script>
+const CFG={"img": "review/thumb/t3.05.jpg", "series": "श्रापित जगहें", "ep": "EP 1", "zoom": 1.0, "cy": 1010, "dx": 0, "y": 1430, "lines": [["400 साल का", 150, "#FFFFFF"], ["श्राप!", 210, "#FF5A3A"]]};
+document.fonts.load('800 100px M','रावण').then(()=>{const im=new Image();im.onload=()=>{const c=document.getElementById('c').getContext('2d');
+const z=CFG.zoom||1;c.drawImage(im,540-540*z+(CFG.dx||0),(CFG.cy||960)-960*z,1080*z,1920*z);
+c.save();c.globalCompositeOperation='screen';let rg=c.createRadialGradient(330,500,50,330,500,700);rg.addColorStop(0,'rgba(255,40,20,0.55)');rg.addColorStop(1,'rgba(255,40,20,0)');c.fillStyle=rg;c.fillRect(0,0,1080,1300);c.restore();
+c.save();c.strokeStyle='#FFE0D0';c.shadowColor='#FF3A1A';c.shadowBlur=40;c.lineWidth=14;c.lineJoin='miter';c.beginPath();const P=[[820,230],[760,430],[860,470],[740,720],[850,760],[700,1060]];c.moveTo(...P[0]);for(const q of P.slice(1))c.lineTo(...q);c.stroke();c.lineWidth=5;c.strokeStyle='#FFFFFF';c.stroke();c.restore();
+let g=c.createLinearGradient(0,1150,0,1920);g.addColorStop(0,'rgba(5,4,10,0)');g.addColorStop(0.45,'rgba(5,4,10,0.92)');g.addColorStop(1,'rgba(5,4,10,1)');c.fillStyle=g;c.fillRect(0,1150,1080,770);
+g=c.createLinearGradient(0,0,0,300);g.addColorStop(0,'rgba(5,4,10,0.75)');g.addColorStop(1,'rgba(5,4,10,0)');c.fillStyle=g;c.fillRect(0,0,1080,300);
+c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';
+// series pill
+c.font='800 54px M';const sw=c.measureText(CFG.series).width+70;c.fillStyle='#B5321F';c.beginPath();c.roundRect(540-sw/2-90,90,sw+180,100,50);c.fill();c.strokeStyle='#F6D98A';c.lineWidth=5;c.stroke();
+c.fillStyle='#FFF4D0';c.fillText(CFG.series,540-60,142);c.fillStyle='#F6D98A';c.beginPath();c.roundRect(540+sw/2-90,104,150,72,36);c.fill();c.fillStyle='#3A0A10';c.font='800 46px M';c.fillText(CFG.ep,540+sw/2-15,142);
+let y=CFG.y||1420;for(const [t,s,col] of CFG.lines){c.font=`800 ${s}px M`;c.lineWidth=s*0.18;c.strokeStyle='#000';c.strokeText(t,540,y);c.fillStyle=col;c.fillText(t,540,y);y+=s*1.25}
+document.title='done'};im.src=CFG.img})
+</script></body></html>

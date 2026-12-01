@@ -1,0 +1,143 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "एक रानी का श्राप जो 400 साल से सच हो रहा है",
+ "sources": [
+  "Wikipedia, Talakadu: Curse of Talakadu (1610); Alamelamma throws her jewels into the Kaveri opposite Malangi and drowns herself, uttering a threefold curse: Talakad become sand, Malangi a whirlpool, Mysore Rajas fail to beget heirs",
+  "Deccan Herald, \"Curse haunting royal family?\" (Wadiyars forced to adopt heirs; legend not historically verified)",
+  "Amusing Planet 2021, \"Talakadu: The Temple City Devoured by Sand\" (30+ temples in ruins; sand from Kaveri shift / dam and winds)",
+  "Star of Mysore 2020; Homegrown (adoptions in the Wadiyar line)"
+ ],
+ "lines": [
+  {
+   "text": "एक रानी ने मरते वक्त, एक राजवंश को श्राप दिया.",
+   "caps": "Ek *rani ne | marte waqt | *shraap diya",
+   "speed": 1.04,
+   "gap": 0.1
+  },
+  {
+   "text": "और चार सौ साल बाद भी, वो श्राप सच हो रहा है.",
+   "caps": "*400 saal baad bhi | wo shraap | *sach ho raha hai",
+   "speed": 1.02,
+   "gap": 0.2
+  },
+  {
+   "text": "साल सोलह सौ दस. श्रीरंगपट्टणा की रानी थीं, अलमेलम्मा.",
+   "caps": "Saal *1610 | rani thi | *Alamelamma",
+   "speed": 1.02,
+   "gap": 0.15
+  },
+  {
+   "text": "उनके पति बीमार पड़े, और तलकाड़ चले गए.",
+   "caps": "Pati *beemar pade | aur *Talakad | chale gaye",
+   "speed": 1.04,
+   "gap": 0.12
+  },
+  {
+   "text": "मौका देखकर, मैसूर के राजा वोडेयार ने, राज्य पर कब्ज़ा कर लिया.",
+   "caps": "*Mysore ke raja ne | rajya par | *kabza kar liya",
+   "speed": 1.06,
+   "gap": 0.15
+  },
+  {
+   "text": "पर राजा को, रानी के गहने भी चाहिए थे.",
+   "caps": "Raja ko | rani ke *gehne bhi | chahiye the",
+   "speed": 1.02,
+   "gap": 0.15
+  },
+  {
+   "text": "सैनिक पीछे पड़े. रानी भागकर, कावेरी नदी के किनारे पहुँचीं.",
+   "caps": "*Sainik peeche pade | rani pahunchi | *Kaveri ke kinare",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "उन्होंने सारे गहने, नदी में फेंक दिए.",
+   "caps": "*Saare gehne | *nadi mein | phenk diye",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "और कूदने से पहले, तीन श्राप दिए.",
+   "caps": "Koodne se pehle | *teen shraap | diye",
+   "speed": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "तलकाड़, रेत में दब जाए.",
+   "caps": "Talakad | *ret mein | dab jaaye",
+   "speed": 0.96,
+   "gap": 0.15
+  },
+  {
+   "text": "मालंगी में, भँवर बन जाए.",
+   "caps": "Malangi mein | *bhanwar | ban jaaye",
+   "speed": 0.96,
+   "gap": 0.15
+  },
+  {
+   "text": "और मैसूर के राजाओं को, कभी संतान न हो.",
+   "caps": "Mysore ke rajaon ko | *kabhi santaan | na ho",
+   "speed": 0.96,
+   "gap": 0.25
+  },
+  {
+   "text": "फिर जो हुआ, वो डरावना था.",
+   "caps": "Phir jo hua | wo *daraawna tha",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तलकाड़ के तीस से ज़्यादा मंदिर, रेत में दब गए.",
+   "caps": "*30 se zyada mandir | *ret mein | dab gaye",
+   "speed": 1.04,
+   "gap": 0.15
+  },
+  {
+   "text": "मालंगी में, आज भी कावेरी में भँवर बनते हैं.",
+   "caps": "Malangi mein | aaj bhi *bhanwar | bante hain",
+   "speed": 1.02,
+   "gap": 0.15
+  },
+  {
+   "text": "और कहा जाता है, मैसूर के राजाओं को, बार बार वारिस गोद लेना पड़ा.",
+   "caps": "Kaha jaata hai | baar baar | *waaris god lena pada",
+   "speed": 1.04,
+   "gap": 0.18
+  },
+  {
+   "text": "वैज्ञानिक कहते हैं, ये रेत, नदी और हवा का खेल है.",
+   "caps": "Vaigyanik kehte hain | ye *nadi aur hawa | ka khel hai",
+   "speed": 1.04,
+   "gap": 0.18
+  },
+  {
+   "text": "तो ये श्राप था, या संयोग? कमेंट में बताओ.",
+   "caps": "*Shraap tha | ya *sanyog? | comment mein batao",
+   "speed": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories",
+   "speed": 1.18,
+   "gap": 0.0
+  }
+ ]
+}
