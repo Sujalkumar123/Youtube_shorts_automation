@@ -1,984 +1,998 @@
 [
-  {
-    "date": "2026-11-20",
-    "slot": "manual",
-    "slug": "ganga-descent",
-    "topic": "Descent of Ganga (Bhagiratha, Sagara's sons, Kapila, Shiva's jata, Gangasagar)",
-    "palette": [
-      "cosmic night",
-      "dusk",
-      "dawn"
-    ],
-    "scenes": [
-      "heaven river",
-      "India map",
-      "dusk skyline + warriors",
-      "sunset ashram",
-      "Himalaya ranges",
-      "torrent",
-      "Shiva on Kailash",
-      "Gangasagar diyas"
-    ],
-    "new_kit": [
-      "raja",
-      "warrior",
-      "kapila",
-      "shiva",
-      "horse"
-    ],
-    "title": "गंगा धरती पर कैसे आईं? | The Untold Story of Bhagirath",
-    "hashtags": [
-      "#Ganga",
-      "#Bhagirath",
-      "#Shiva",
-      "#HinduMythology",
-      "#Gangasagar",
-      "#UntoldStories",
-      "#IndianMythology",
-      "#Shorts"
-    ],
-    "youtube": "not uploaded"
-  },
-  {
-    "date": "2026-11-20",
-    "slot": "manual test",
-    "slug": "tripura",
-    "topic": "Tripurasura and Dev Deepawali (Kartik Purnima, 24 Nov 2026)",
-    "palette": [
-      "cosmic",
-      "blood-red dusk",
-      "Kashi night with lamps"
-    ],
-    "scenes": [
-      "flying cities",
-      "orbit alignment diagram",
-      "Maya blueprint",
-      "asura brothers silhouettes",
-      "Brahma on lotus",
-      "cosmic chariot",
-      "Meru bow + Vasuki",
-      "Vishnu arrow",
-      "Shiva archer",
-      "light dissolve",
-      "Kashi ghats with diyas",
-      "calendar"
-    ],
-    "new_kit": [
-      "city",
-      "brahma",
-      "maya",
-      "blueprint",
-      "chariot",
-      "meruBow",
-      "vishnuArrow",
-      "kashi",
-      "devas",
-      "align3 (in examples/tripura/shots.js)"
-    ],
-    "title": "एक बाण, तीन शहर | Why Gods Celebrate Dev Deepawali",
-    "hashtags": [
-      "#DevDeepawali",
-      "#KartikPurnima",
-      "#Tripurari",
-      "#Mahadev",
-      "#ShivPuran",
-      "#IndianMythology",
-      "#UntoldStories",
-      "#shorts"
-    ],
-    "youtube": "WZL7iiv6jno (public 2026-11-20 22:11 IST)"
-  },
-  {
-    "date": "2026-11-21",
-    "slot": "morning",
-    "slug": "aruna-saarthi",
-    "topic": "Aruna, Surya's legless charioteer: Vinata breaks the egg early, Aruna's curse, Garuda frees Vinata, Arunodaya",
-    "story": "Mahabharata Adi Parva 16, 20-34",
-    "palette": [
-      "red dawn",
-      "ashram dusk",
-      "naga green",
-      "night indigo"
-    ],
-    "scene_types": [
-      "dawn horizon",
-      "sun chariot with seven horses",
-      "ashram trio",
-      "serpent multitude",
-      "egg vessel hatch",
-      "hands holding egg",
-      "radiant child from shell",
-      "curse flare",
-      "Garuda rising",
-      "amrita flight",
-      "sunrise ribbon"
-    ],
-    "new_kit": [
-      "cast.devi",
-      "cast.aruna",
-      "cast.garuda",
-      "cast.naga",
-      "cast.egg",
-      "cast.vessel",
-      "cast.suryaRath",
-      "atmos.dawnSky"
-    ],
-    "title": "सूर्य के सारथी के पैर क्यों नहीं हैं? | Aruna's Untold Story #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#SuryaDev",
-      "#Aruna",
-      "#Garuda",
-      "#Mahabharat",
-      "#SanatanDharma",
-      "#shorts"
-    ],
-    "youtube_id": "wpOev47bmls",
-    "status": "public 2026-11-21 08:00 IST (verified privacyStatus=public)",
-    "duration_s": 66.6,
-    "quality_gate": "PASS (voice 13.6 dB over music, 29.5 MB)",
-    "problems": [
-      "go-public PUT with ?part=status in the URL returned Zapier error \"'status'\"; retried with querystring {part: status} -> 200 public"
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "slot": "afternoon",
-    "slug": "hari-netra",
-    "topic": "Vishnu offers his lotus-eye to Shiva when one of 1000 lotuses goes missing; receives the Sudarshana Chakra (Vaikuntha Chaturdashi, 23 Nov 2026)",
-    "story": "Shiva Purana, Kotirudra Samhita 34 (Harishvara)",
-    "palette": [
-      "moonlit Kailash blue",
-      "temple sanctum plum",
-      "daitya blood-red",
-      "lotus pink + gold",
-      "Kashi night"
-    ],
-    "scene_types": [
-      "seated four-armed Vishnu",
-      "eye-to-lotus bloom",
-      "Shivling with lotus heap",
-      "daitya horde silhouettes",
-      "lotus pond",
-      "floating names of Shiva",
-      "lotus basket",
-      "counter 900->999->1000",
-      "reaching hand into empty basket",
-      "vow lamp flicker",
-      "Shiva in clouds",
-      "Shiva rising from linga",
-      "Hari and Hara side by side",
-      "Sudarshana chakra",
-      "Kashi ghats with floating diyas"
-    ],
-    "new_kit": [
-      "cast.vishnu (seated, 4 arms, poses dhyana/namaste/offer/raise/bless, chakra, eyeGlow)",
-      "cast.shivling (flowers heap)",
-      "cast.lotus",
-      "cast.sudarshan",
-      "kailash/sanctum/basket/eyeLotus/names in examples/hari-netra/shots.js"
-    ],
-    "title": "विष्णु ने अपनी आँख क्यों चढ़ा दी? | Vishnu's Eye for Shiva #shorts",
-    "hashtags": [
-      "#VaikunthChaturdashi",
-      "#SudarshanChakra",
-      "#Mahadev",
-      "#LordVishnu",
-      "#HariHar",
-      "#IndianMythology",
-      "#HinduMythology",
-      "#shorts"
-    ],
-    "youtube_id": "fNmMlvHxxBk",
-    "status": "public 2026-11-21 15:00 IST (verified privacyStatus=public)",
-    "duration_s": 64.6,
-    "quality_gate": "PASS (voice 14.1 dB over music, 24.2 MB)",
-    "problems": []
-  },
-  {
-    "date": "2026-11-21",
-    "slot": "evening",
-    "slug": "govardhan",
-    "topic": "Pulastya's curse on Govardhan: son of Mount Drona (Shalmali dvipa), carried on the sage's palm toward Kashi, grows heavy over Braj, is set down and won't rise; cursed to shrink by a sesame seed daily; later Krishna lifts him (Kartik Purnima 24 Nov 2026 tie-in)",
-    "story": "Garga Samhita, Vrindavana Khanda 2; Bhagavata Purana 10.24-25",
-    "palette": [
-      "Braj amber dusk",
-      "Shalmali teal ocean night",
-      "Kashi dawn violet",
-      "indigo night flight",
-      "curse red",
-      "monsoon slate",
-      "parikrama night",
-      "sunrise gold"
-    ],
-    "scene_types": [
-      "shrinking hill + falling sesame seed",
-      "curse ring",
-      "Krishna lifting hill on finger",
-      "dashed outline of missing hill",
-      "Drona mountain with waterfalls (tears)",
-      "sage walking on shore",
-      "Kashi ghats vision",
-      "golden stamp ring",
-      "sage lifting hill onto palm",
-      "night flight on clouds",
-      "Braj with cows + flute vision",
-      "heavy hill pressure rings",
-      "setting down + dust puff",
-      "pulling rooted hill",
-      "angry curse",
-      "villagers sheltering in rain",
-      "diya ring parikrama",
-      "sunrise halo"
-    ],
-    "new_kit": [
-      "cast.rishi (standing sage; poses stand/walk/carry/strain/pull/curse/namaste; mood angry; returns raised hand)",
-      "cast.giri (living mountain; trees, rocks, waterfalls, glow, shake)",
-      "cast.krishna (standing; flute/lift, returns fingertip)",
-      "cast.cow",
-      "braj/ocean/night/til/rain/people in examples/govardhan/shots.js"
-    ],
-    "title": "गोवर्धन पर्वत को श्राप किसने दिया? | Pulastya's Curse #shorts",
-    "hashtags": [
-      "#Govardhan",
-      "#GovardhanParvat",
-      "#Krishna",
-      "#Braj",
-      "#KartikPurnima",
-      "#IndianMythology",
-      "#HinduMythology",
-      "#shorts"
-    ],
-    "youtube_id": "TYtIlrzNMhM",
-    "status": "public 2026-11-21 20:00 IST (verified privacyStatus=public)",
-    "duration_s": 72.87,
-    "quality_gate": "PASS (voice 15.0 dB over music, 31.8 MB)",
-    "problems": []
-  },
-  {
-    "date": "2026-11-22",
-    "slot": "morning (manual, Sahir voice)",
-    "slug": "surya-tej",
-    "topic": "Sanjna can't bear Surya's radiance, leaves Chhaya (her shadow) in her place, becomes a mare; Yama's question; Vishwakarma trims 1/8 of the Sun; trishul, chakra and shakti made from the dust",
-    "story": "Vishnu Purana 3.2; Markandeya Purana 77-78",
-    "palette": [
-      "night Kailash",
-      "golden court",
-      "indigo night",
-      "forest green",
-      "forge orange",
-      "dawn"
-    ],
-    "scenes": [
-      "trishul rise",
-      "sun shard",
-      "court wedding",
-      "shadow twin",
-      "mare in forest",
-      "lathe with sparks",
-      "weapons from gold dust"
-    ],
-    "youtube": "QmWmgymDXBU",
-    "voice": "ElevenLabs Sahir",
-    "youtube_status": "public (verified 08:01 IST 2026-11-22 by the scheduled morning run; publishAt worked, no PUT needed)"
-  },
-  {
-    "date": "2026-11-22",
-    "slot": "afternoon",
-    "slug": "matsya",
-    "topic": "Matsya, Vishnu's first avatar: tiny fish in Satyavrata's palms outgrows kamandal/pot/pond/Ganga/ocean, reveals Vishnu, pralaya in 7 days, boat with saptarishi/seeds/creatures tied by Vasuki to the golden horn; Satyavrata becomes Manu (manushya); Kartik Purnima tie-in",
-    "story": "Bhagavata Purana 8.24; Matsya Purana 1-2; Shatapatha Brahmana 1.8.1",
-    "palette": [
-      "ocean night teal",
-      "river dawn rose",
-      "noon river blue",
-      "deep indigo + divine gold",
-      "storm slate + lightning",
-      "golden dawn"
-    ],
-    "scene_types": [
-      "giant fish arc over boat",
-      "underwater silhouette",
-      "cupped hands close-up",
-      "kamandal splash",
-      "pot/pond/Ganga montage",
-      "colossal fish vs tiny king",
-      "Vishnu on lotus over ocean",
-      "boat boarding",
-      "lightning storm",
-      "Vasuki rope tow",
-      "Manu at dawn with people silhouettes"
-    ],
-    "new_kit": [
-      "cast.matsya (golden fish, horn, silhouette)",
-      "cast.naav (boat with sages + lamp)",
-      "cast.cuppedHands",
-      "cast.lightning",
-      "cast.rain"
-    ],
-    "title": "एक छोटी मछली ने पूरी दुनिया कैसे बचाई? | Vishnu's First Avatar #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#MatsyaAvatar",
-      "#Dashavatar",
-      "#BhagwanVishnu",
-      "#KartikPurnima",
-      "#PauranikKatha",
-      "#shorts"
-    ],
-    "youtube_id": "HfmVAtqrlrg",
-    "status": "uploaded private 14:11 IST with publishAt 2026-11-22T15:00+05:30 (YouTube schedules it; no PUT needed)",
-    "voice": "ElevenLabs Sahir (credits_left 38935 before voicing)",
-    "duration_s": 73.2,
-    "quality_gate": "PASS (2nd encode; first at crf 23 was 41 MB)",
-    "problems": [
-      "first -yt.mp4 at crf 23 was 41 MB (>35 MB): re-encoded at -b:v 3200k -> 29.5 MB"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "slot": "evening",
-    "slug": "hanuman-naam",
-    "topic": "Baby Hanuman mistakes the rising Sun for a fruit, flies to it; Surya does not burn him; Indra's vajra strikes his chin (hanu), he falls; Vayu withdraws into a cave and the world's breath stops; Brahma revives him, devas give boons, Indra names him Hanuman; the sages' curse to forget his power until reminded; Jambavan reminds him and he leaps the ocean",
-    "story": "Valmiki Ramayana, Kishkindha Kanda 66; Uttara Kanda 35-36",
-    "palette": [
-      "cosmic indigo + red sun",
-      "rose dawn Anjaneri hills",
-      "fire gold",
-      "storm slate + vajra blue",
-      "ash grey",
-      "Brahma gold",
-      "night indigo",
-      "ocean dawn"
-    ],
-    "scenes": [
-      "flight to the sun",
-      "temple arch name reveal",
-      "mother and child",
-      "sun-fruit with leaf",
-      "Surya blaze",
-      "Indra on storm cloud",
-      "vajra bolt (symbolic flash)",
-      "fall with light trail",
-      "Vayu wind swirl",
-      "cave mouth",
-      "breathless world",
-      "Brahma descent",
-      "devas boons",
-      "face close-up chin glow",
-      "ashram mischief",
-      "sages' curse aura drain",
-      "shore with Jamvant",
-      "ocean leap with gada"
-    ],
-    "new_kit": [
-      "cast.hanuman (child/adult, poses stand/reach/fly/limp/leap/sit, aura, gada, chinGlow)",
-      "cast.vajra",
-      "cast.jamvant",
-      "cast.wind"
-    ],
-    "title": "हनुमान जी अपनी शक्ति क्यों भूल गए? | How Hanuman Got His Name #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#Hanuman",
-      "#HanumanJi",
-      "#Ramayan",
-      "#BajrangBali",
-      "#JaiShreeRam",
-      "#shorts"
-    ],
-    "voice": "ElevenLabs Sahir",
-    "duration_s": 74.4,
-    "youtube": "A_kloXXdkZc",
-    "status": "uploaded private, publishAt 2026-11-22 20:00 IST (scheduled by YouTube)",
-    "quality_gate": "PASS (voice 11.2 dB above music, 29.9 MB)",
-    "problems": []
-  },
-  {
-    "date": "2026-11-23",
-    "slot": "morning",
-    "slug": "ravana-naam",
-    "topic": "How Ravana got his name (Ravana lifts Kailash)",
-    "story": "Valmiki Ramayana Uttara Kanda 16: Dashanan takes Pushpaka from Kubera, is stopped over Kailash by Nandi, mocks him and is cursed (vanaras will destroy his race), lifts Kailash, Shiva presses it with his toe, Ravana's cry shakes the three worlds, 1000 years of praise, Shiva names him Ravana; the curse comes true through the vanara army",
-    "palette": [
-      "blood-red night",
-      "Alaka gold",
-      "flight dusk violet",
-      "moonlit Kailash blue",
-      "curse crimson",
-      "quake slate",
-      "divine gold",
-      "cosmic indigo",
-      "Lanka dawn saffron"
-    ],
-    "scene_types": [
-      "ten-headed king hero shot",
-      "heads counting up",
-      "flying vimana",
-      "guardian with trident",
-      "mountain lift",
-      "Shiva on the peak pressing down",
-      "shockwave cry",
-      "star-wheel time lapse",
-      "name ribbon",
-      "vanara army silhouettes"
-    ],
-    "new_kit": [
-      "ravana (10 heads, poses stand/lift/strain/pray, laugh)",
-      "head (crowned)",
-      "pushpak (flying vimana)",
-      "nandi (gana with trident + horn crown)",
-      "kailashPeak",
-      "vanara silhouette",
-      "om glyph"
-    ],
-    "title": "रावण का नाम 'रावण' किसने रखा? | How Ravana Got His Name #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#Ravan",
-      "#Mahadev",
-      "#Kailash",
-      "#Ramayan",
-      "#Nandi",
-      "#shorts"
-    ],
-    "youtube_id": "lCaaC-I7PM8",
-    "status": "uploaded private ~07:06 IST with publishAt 2026-11-23 08:00 IST (scheduled by YouTube)",
-    "voice": "ElevenLabs Sahir (credits 38230 before voicing)",
-    "duration_s": 73.02,
-    "quality_gate": "PASS (voice 11.0 dB above music, 29.2 MB)",
-    "problems": []
-  },
-  {
-    "date": "2026-11-23",
-    "slot": "afternoon",
-    "slug": "nandi-vahan",
-    "topic": "How Nandi became Shiva's vahan / why people whisper in Nandi's ear",
-    "story": "Shiva Purana Shatarudra 6-7, Linga Purana 1.42-44: Shilada's ayonija son Nandi, Mitra-Varuna prophecy of one more year, tapas by the river, Shiva makes him immortal, lord of ganas and vahan",
-    "palette": [
-      "temple night amber",
-      "forest dusk",
-      "boon gold",
-      "rose dawn field",
-      "prophecy slate",
-      "grief rain indigo",
-      "river night teal",
-      "storm slate",
-      "Kailash moon blue",
-      "temple dusk saffron",
-      "cosmic gold"
-    ],
-    "scene_types": [
-      "temple sanctum + bull",
-      "child rising from earth",
-      "hourglass prophecy",
-      "river tapas",
-      "storm tapas",
-      "Shiva descends",
-      "bull materialises",
-      "whisper close-up",
-      "light thread to Kailash"
-    ],
-    "new_kit": [
-      "nandiBull (seated bull, garland, glowEar)",
-      "sanctum (arched doorway with Shivling)",
-      "hourglass",
-      "hut",
-      "plough/furrows",
-      "sound waves",
-      "gaze beam",
-      "petals"
-    ],
-    "title": "लोग नंदी के कान में क्या कहते हैं? | The Untold Story of Nandi #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#Nandi",
-      "#Mahadev",
-      "#ShivPuran",
-      "#HarHarMahadev",
-      "#KartikPurnima",
-      "#shorts"
-    ],
-    "youtube": "XNNllvIfBE0 (private, publishAt 2026-11-23 15:00 IST)",
-    "voice": "ElevenLabs Sahir",
-    "duration_s": 71.2,
-    "quality_gate": "PASS (voice +10.7 dB, 28.2 MB)",
-    "problems": []
-  },
-  {
-    "date": "2026-11-23",
-    "slot": "evening",
-    "slug": "shadanan",
-    "topic": "Why Kartikeya has six faces",
-    "story": "Tarakasura's boon, Shiva's tej carried by Agni and Ganga to the Saravana reeds, six babies on six lotuses, six Krittikas, Parvati embraces them into one: Shadanana Kartikeya, deva senapati; the month Kartik named after the Krittikas",
-    "palette": [
-      "cosmic saffron",
-      "asura blood-red",
-      "Kailash moon blue",
-      "fear slate",
-      "wedding rose gold",
-      "tej white-gold",
-      "Agni fire orange",
-      "Saravana night teal",
-      "lotus dawn pink",
-      "Krittika star violet",
-      "embrace gold",
-      "Kartik full-moon night"
-    ],
-    "scene_types": [
-      "six-faced hero",
-      "giant asura silhouette",
-      "samadhi on Kailash",
-      "three-worlds rings",
-      "wedding arch",
-      "tej orb burst",
-      "Agni with flame crown",
-      "reed lake",
-      "six lotuses birth",
-      "stars falling into maidens",
-      "6-to-1 spiral merge",
-      "vel light-wave dissolving shadow",
-      "full moon + Pleiades + diya ghat"
-    ],
-    "new_kit": [
-      "miniHead",
-      "kumar (six faces)",
-      "asura",
-      "krittikas",
-      "star",
-      "pleiades",
-      "reeds",
-      "flames",
-      "agniDev"
-    ],
-    "title": "महादेव के बेटे के छह मुख क्यों हैं? | Why Kartikeya Has Six Faces #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#Kartikeya",
-      "#Mahadev",
-      "#ShivParvati",
-      "#KartikPurnima",
-      "#पौराणिककथा",
-      "#shorts"
-    ],
-    "youtube": "0y5I88DFP-A (private, publishAt 2026-11-23 20:00 IST)",
-    "problems": null
-  },
-  {
-    "date": "2026-11-24",
-    "slot": "morning",
-    "slug": "barbarik-sheesh",
-    "topic": "Why Khatu Shyam is called 'Haare ka Sahara' (Barbarik)",
-    "story": "Barbarik, Bhima's grandson and Ghatotkacha's son, gets three infallible arrows from the Devi, vows to his mother to fight for the losing side; Krishna as a brahmin tests him with the peepal leaves (one hidden under his foot, the arrow stops there); realises he would keep switching sides until only he remained; asks for his head as daan; Barbarik gives it smiling; Krishna's boon: worshipped as Shyam in Kali Yuga; Khatu Shyam today",
-    "palette": [
-      "Kurukshetra ember dusk",
-      "arrow violet",
-      "forest dusk",
-      "Devi gold",
-      "war slate",
-      "lamp amber",
-      "scale crimson",
-      "night indigo",
-      "rose dawn road",
-      "peepal green-gold",
-      "Krishna blue-gold blaze",
-      "blood sun",
-      "sheesh-daan white-gold",
-      "Kaliyug cosmic",
-      "Khatu saffron night"
-    ],
-    "scene_types": [
-      "hero on ridge above two armies",
-      "orbiting arrows",
-      "ancestor silhouettes",
-      "Devi boon",
-      "arrow marking an army",
-      "mother and son over diya",
-      "golden scales",
-      "lone path",
-      "brahmin on road",
-      "peepal tree",
-      "close-up brahmin",
-      "arrow through leaves",
-      "brahmin to Krishna reveal",
-      "spark between armies",
-      "lone figure under red sun",
-      "symbolic sheesh daan (dissolve into light)",
-      "head on hilltop + name",
-      "Khatu temple with nishan flags"
-    ],
-    "new_kit": [
-      "baan",
-      "dhanush",
-      "barbarik",
-      "peepal + leaf (pierce/hide)",
-      "sheesh (Shyam head, open eyes, garland)",
-      "army",
-      "scales",
-      "temple (shikhara)",
-      "nishan"
-    ],
-    "title": "खाटू श्याम को 'हारे का सहारा' क्यों कहते हैं? | The Story of Barbarik #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#KhatuShyam",
-      "#Barbarik",
-      "#Mahabharat",
-      "#ShriKrishna",
-      "#HaareKaSahara",
-      "#shorts"
-    ],
-    "youtube": "rL-Vbjx9aQk (private, publishAt 2026-11-24 08:00 IST)",
-    "status": "uploaded private ~07:11 IST with publishAt (scheduled by YouTube)",
-    "problems": [
-      "setup.sh Kokoro model download failed (fallback voice unavailable; Sahir worked)",
-      "first voice pass 75.1 s: gaps -0.08 + outro 0.7 from cache = 73.3 s"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "slot": "afternoon",
-    "slug": "sudama-mutthi",
-    "topic": "Why Rukmini held Krishna's hand (Krishna & Sudama, the handful of flattened rice)",
-    "story": "Poor brahmin Sudama, Krishna's childhood friend; wife begs chivda from neighbours; Krishna embraces him, washes his feet, snatches the bundle, eats one handful; Rukmini holds his hand at the second; Sudama returns without asking and finds a golden palace (Bhagavata Purana 10.80-81)",
-    "palette": [
-      "Dwarka night gold",
-      "rice-light violet",
-      "village dawn rose",
-      "hut lamp amber",
-      "wife's dusk",
-      "neighbour lane grey-blue",
-      "potli amber",
-      "road sunset",
-      "Dwarka sea gold",
-      "embrace white-gold",
-      "palace turquoise",
-      "hidden-potli crimson",
-      "doubt slate",
-      "Krishna blue blaze",
-      "eating gold",
-      "grip crimson-gold",
-      "cosmic worlds",
-      "golden-palace reveal",
-      "friendship sunset"
-    ],
-    "scene_types": [
-      "hands close-up grip",
-      "rice swirl",
-      "village hut",
-      "palace scale shot",
-      "embrace run-in",
-      "feet washing close-up",
-      "scales symbol",
-      "hut-to-palace transform",
-      "cosmic worlds bloom"
-    ],
-    "new_kit": [
-      "grains",
-      "potli",
-      "jhopdi",
-      "mahal",
-      "handGrip",
-      "world (examples/sudama-mutthi/shots.js)"
-    ],
-    "title": "रुक्मिणी ने कृष्ण का हाथ क्यों पकड़ा? | Krishna & Sudama #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#KrishnaSudama",
-      "#ShriKrishna",
-      "#Rukmini",
-      "#KrishnaLeela",
-      "#Dosti",
-      "#shorts"
-    ],
-    "youtube_id": "MDydvRkZkBw",
-    "status": "uploaded private ~14:05 IST with publishAt 2026-11-24 15:00 IST (scheduled by YouTube)",
-    "problems": [
-      "setup.sh Kokoro download failed again (Sahir worked, no fallback needed)"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "slot": "evening",
-    "slug": "kaliya-garuda",
-    "topic": "Why Kaliya hid in the Yamuna: Saubhari's curse on Garuda",
-    "story": "Bhagavata Purana 10.16-17: Kaliya eats Garuda's offering at Ramanaka, is struck by Garuda's wing, flees to the Kalindi pool where Saubhari's curse bars Garuda; poisons the Yamuna; Krishna dances on his hoods, spares him, his footprints protect him from Garuda",
-    "palette": [
-      "poison-green night",
-      "ember dusk",
-      "ocean teal",
-      "full-moon violet",
-      "venom green",
-      "crimson",
-      "fire orange",
-      "slate night",
-      "rose dawn Yamuna",
-      "kund dusk",
-      "cosmic violet",
-      "underwater teal",
-      "noon gold",
-      "grief blue",
-      "curse crimson",
-      "seal storm",
-      "black poison",
-      "Krishna blue blaze",
-      "bowed indigo",
-      "footprint gold",
-      "dawn sea",
-      "Vrindavan ghat night"
-    ],
-    "scenes": [
-      "serpent rising from water",
-      "Garuda barred by a dome",
-      "island in the sea",
-      "moon offering altar",
-      "venom close-up",
-      "Garuda wing strike",
-      "river chase",
-      "forest pool",
-      "underwater sage + fish",
-      "Garuda catches fish",
-      "curse + seal circle",
-      "river turns black",
-      "Krishna dances on hoods",
-      "footprints of light",
-      "ghat with diyas"
-    ],
-    "new_kit": [
-      "kaliya (five hoods, bow, feet)",
-      "footprint",
-      "fish",
-      "kadamba",
-      "dome",
-      "smallNaga"
-    ],
-    "title": "कालिया नाग यमुना में ही क्यों छिपा था? | Kaliya's Secret #shorts",
-    "hashtags": [
-      "#IndianMythology",
-      "#HinduMythology",
-      "#KrishnaLeela",
-      "#KaliyaNaag",
-      "#Garuda",
-      "#Vrindavan",
-      "#KrishnaRahasya",
-      "#shorts"
-    ],
-    "youtube_id": "6B3sAwq3brA (private, publishAt 2026-11-24 20:00 IST)",
-    "voice": "ElevenLabs Sahir",
-    "duration_s": 68.8,
-    "problems": "none (full render + slow-preset encode exceeded one 10-min shell call; re-encoded with -preset fast)"
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "morning",
-    "slug": "kumbhakarna-nidra",
-    "topic": "Kumbhakarna's slip of the tongue (Saraswati as his speech; asked for sleep, not Indra's throne)",
-    "story": "Valmiki Uttara Kanda 10 + Yuddha Kanda 60-63",
-    "palette": "Pattachitra: vermilion / cream / indigo / ochre (first video in the signature style)",
-    "scenes": [
-      "sleeping giant",
-      "throne cracking",
-      "tapas fire/water",
-      "devas on clouds",
-      "three-world panels",
-      "Brahma",
-      "Saraswati light stream",
-      "moon wheel",
-      "war banners rise",
-      "truth aura"
-    ],
-    "new_kit": [
-      "kit.STYLE.patta (ink outlines) + main.js pattaFrame/patta wash",
-      "examples/kumbhakarna-nidra: patta(), tree(), sunDisc(), moonDisc(), flames(), waves(), kumbha(), sleeper(rise), throne(crack), deva(), cloudBand(), saraswati(), stream(), petals()",
-      "tools/fix_words.py",
-      "tools/thumb.html + thumb_shot.cjs"
-    ],
-    "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी",
-    "title_lang": "hi",
-    "hashtags": [
-      "#Kumbhakarna",
-      "#Ramayana",
-      "#IndianMythology",
-      "#shorts"
-    ],
-    "duration": 99.9,
-    "youtube": null,
-    "status": "NOT POSTED: Zapier upload_video throttled; mp4 + thumb kept on branch media (media/kumbhakarna-nidra.mp4)",
-    "problems": [
-      "Zapier YouTube upload_video: 429 Too Many Requests x5 (07:13-07:22 IST), then 'This action has been throttled without retry' on every try until 08:05 (also without thumbnail, and as public). YouTube GET requests worked. Telegram alerts sent."
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "afternoon",
-    "slug": "kumbhakarna-nidra",
-    "topic": "(retry of the unposted morning video, no new video made)",
-    "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी",
-    "title_lang": "hi",
-    "youtube": null,
-    "status": "NOT POSTED: Zapier upload_video 'throttled without retry' at 13:47, 13:49 (YouTube #2 connection, same channel), 13:52, 14:22 IST. mp4 + thumb still on branch media.",
-    "problems": [
-      "Zapier YouTube upload_video throttled on both connections; YouTube GET and Telegram send_message worked. Telegram alerts sent 13:52 and 14:21 IST."
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "evening (20:00)",
-    "slug": "kumbhakarna-nidra",
-    "topic": "(retry of the unposted morning video, no new video made)",
-    "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी",
-    "title_lang": "hi",
-    "youtube": null,
-    "status": "NOT POSTED: Zapier upload_video 'throttled without retry' at 18:55 IST (1 try, default connection, publish_at 20:00). mp4 + thumb still on branch media.",
-    "problems": [
-      "Zapier upload throttled for the 4th run in a row; Telegram alert sent 18:51 IST. No new video made (would be unuploadable; saved ElevenLabs credits)."
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "manual (17:02 IST, uploaded by the user from his phone)",
-    "slug": "kumbhakarna-nidra",
-    "youtube": "https://youtube.com/shorts/nv-MdlZE2Zc",
-    "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी!!! #indianmythology #facts #astrology #hindumythology #hindi",
-    "status": "PUBLIC. Best start on the channel: 826 views + 34 likes (4.1%) in under 4 h (Govardhan, our previous best, took days for 750). Added to Untold Ramayana playlist."
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "prepared for 2026-11-26 16:30",
-    "slug": "ashwatthama-shraap",
-    "title": "श्रीकृष्ण ने एक योद्धा को मरने नहीं दिया",
-    "status": "made in chat (53.8 s, quality gate PASS, voice 20.2 dB over music), sent to user on Telegram",
-    "notes": "first 45-55 s crisp cut; hidden-identity reveal at 37.7 s; scary style; music tension"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "16:30 (scheduled by the user by hand)",
-    "slug": "ashwatthama-shraap",
-    "youtube": "https://youtube.com/shorts/px8hqGs2QXI",
-    "status": "private, publishAt 2026-11-26T11:00Z; added to Untold Mahabharata via own API"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "16:30 (run 14:45)",
-    "slug": "ashwatthama-shraap",
-    "youtube": "px8hqGs2QXI",
-    "status": "prepared slot: verified processed + private with publishAt 2026-11-26T11:00Z (16:30 IST); no new video made, no ElevenLabs credits used",
-    "problems": []
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "20:00 (run 18:45)",
-    "slug": "bhangarh-shraap",
-    "lane": "B",
-    "youtube": "gLr-hJj_qxw",
-    "title": "भानगढ़ में सूरज ढलने के बाद जाना मना है!!! 😱 #bhangarh #horrorstory #shorts",
-    "status": "prepared slot: uploaded by the user by hand; verified processed, 54 s, private with publishAt 2026-11-26T14:30Z (20:00 IST); no new video made, no ElevenLabs credits used; no playlist (Lane B has none)",
-    "problems": []
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "16:30 (run 14:45)",
-    "slug": "gandhari-shraap",
-    "lane": "C",
-    "youtube": "IW6tCInly0Y",
-    "title": "श्रीकृष्ण को भी एक श्राप मिला था!!! #mahabharat #krishna #shorts",
-    "status": "prepared slot: uploaded by the user by hand; verified processed, 56 s, private with publishAt 2026-11-27T11:00Z (16:30 IST); added to Mahabharata playlist; no new video, no ElevenLabs credits used",
-    "problems": []
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "16:30",
-    "slug": "yudhishthir-ardh-satya",
-    "topic": "Yudhishthira's half-truth 'Ashvatthama hatah' kills Drona; chariot touches ground; glimpse of hell",
-    "lane": "mythology",
-    "title": "जिसने कभी झूठ नहीं बोला, उसके आधे झूठ ने गुरु की जान ले ली!!!"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "20:00",
-    "slug": "kuldhara-gaon",
-    "topic": "Kuldhara: Paliwal village abandoned overnight (legend of Diwan Salim Singh, curse); historians: water, tax, earthquake",
-    "lane": "horror",
-    "title": "एक ही रात में पूरा गाँव गायब हो गया!!!"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "16:30",
-    "slug": "ram-lakshman-saza",
-    "topic": "Rama sentences Lakshmana: Kala's private audience, Durvasa's threat, the broken vow, Sarayu (Uttara Kanda)",
-    "lane": "mythology",
-    "length_s": 88.7,
-    "arm": "LONG",
-    "title": "राम ने अपने ही भाई को मौत की सज़ा दी थी!!!",
-    "youtube_id": "lfsYCiNkXhk",
-    "status": "public 16:30 IST via publishAt; Ramayana playlist; first comment posted; LONG arm 89 s"
-  },
-  {
-    "date": "2026-11-29",
-    "slot": "20:00",
-    "slug": "shaniwar-wada",
-    "topic": "Shaniwar Wada: Peshwa Narayanrao killed 1773, dhara->maara legend, 'Kaka mala vachva'",
-    "lane": "horror",
-    "length_s": 50.1,
-    "arm": "SHORT",
-    "title": "पुणे के इस महल में आज भी एक लड़का चीखता है!!!"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "16:30",
-    "slug": "hanuman-shakti",
-    "topic": "Hanuman cursed by sages to forget his strength until reminded; Jambavan (Uttara Kanda 36, Kishkindha 66)",
-    "lane": "mythology",
-    "length_s": 51.8,
-    "arm": "SHORT"
-  },
-  {
-    "date": "2026-11-30",
-    "slot": "20:00",
-    "slug": "roopkund-jheel",
-    "topic": "Roopkund skeleton lake; folk song + hail theory; 2019 DNA: ~800 CE South Asian and ~1800 CE Mediterranean groups",
-    "lane": "horror",
-    "length_s": 84.2,
-    "arm": "LONG"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "16:30",
-    "slug": "karna-shraap",
-    "topic": "Karna cursed by guru Parashurama",
-    "lane": "mythology",
-    "video_id": "oDQHGID7SoE"
-  },
-  {
-    "date": "2026-12-01",
-    "slot": "20:00",
-    "slug": "jatinga-pakshi",
-    "topic": "Jatinga bird phenomenon, Assam",
-    "lane": "horror",
-    "video_id": "q1y1BKCn4QI"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "16:30",
-    "slug": "ravana-ashirwad",
-    "topic": "Ravana as acharya blesses Rama at Rameshwaram",
-    "lane": "mythology",
-    "video_id": "4mlQtjLvcp4"
-  },
-  {
-    "date": "2026-12-02",
-    "slot": "20:00",
-    "slug": "talakadu",
-    "topic": "Talakadu curse of Alamelamma",
-    "lane": "horror",
-    "video_id": "M4quC0oV4QE"
-  }
+ {
+  "date": "2026-11-20",
+  "slot": "manual",
+  "slug": "ganga-descent",
+  "topic": "Descent of Ganga (Bhagiratha, Sagara's sons, Kapila, Shiva's jata, Gangasagar)",
+  "palette": [
+   "cosmic night",
+   "dusk",
+   "dawn"
+  ],
+  "scenes": [
+   "heaven river",
+   "India map",
+   "dusk skyline + warriors",
+   "sunset ashram",
+   "Himalaya ranges",
+   "torrent",
+   "Shiva on Kailash",
+   "Gangasagar diyas"
+  ],
+  "new_kit": [
+   "raja",
+   "warrior",
+   "kapila",
+   "shiva",
+   "horse"
+  ],
+  "title": "गंगा धरती पर कैसे आईं? | The Untold Story of Bhagirath",
+  "hashtags": [
+   "#Ganga",
+   "#Bhagirath",
+   "#Shiva",
+   "#HinduMythology",
+   "#Gangasagar",
+   "#UntoldStories",
+   "#IndianMythology",
+   "#Shorts"
+  ],
+  "youtube": "not uploaded"
+ },
+ {
+  "date": "2026-11-20",
+  "slot": "manual test",
+  "slug": "tripura",
+  "topic": "Tripurasura and Dev Deepawali (Kartik Purnima, 24 Nov 2026)",
+  "palette": [
+   "cosmic",
+   "blood-red dusk",
+   "Kashi night with lamps"
+  ],
+  "scenes": [
+   "flying cities",
+   "orbit alignment diagram",
+   "Maya blueprint",
+   "asura brothers silhouettes",
+   "Brahma on lotus",
+   "cosmic chariot",
+   "Meru bow + Vasuki",
+   "Vishnu arrow",
+   "Shiva archer",
+   "light dissolve",
+   "Kashi ghats with diyas",
+   "calendar"
+  ],
+  "new_kit": [
+   "city",
+   "brahma",
+   "maya",
+   "blueprint",
+   "chariot",
+   "meruBow",
+   "vishnuArrow",
+   "kashi",
+   "devas",
+   "align3 (in examples/tripura/shots.js)"
+  ],
+  "title": "एक बाण, तीन शहर | Why Gods Celebrate Dev Deepawali",
+  "hashtags": [
+   "#DevDeepawali",
+   "#KartikPurnima",
+   "#Tripurari",
+   "#Mahadev",
+   "#ShivPuran",
+   "#IndianMythology",
+   "#UntoldStories",
+   "#shorts"
+  ],
+  "youtube": "WZL7iiv6jno (public 2026-11-20 22:11 IST)"
+ },
+ {
+  "date": "2026-11-21",
+  "slot": "morning",
+  "slug": "aruna-saarthi",
+  "topic": "Aruna, Surya's legless charioteer: Vinata breaks the egg early, Aruna's curse, Garuda frees Vinata, Arunodaya",
+  "story": "Mahabharata Adi Parva 16, 20-34",
+  "palette": [
+   "red dawn",
+   "ashram dusk",
+   "naga green",
+   "night indigo"
+  ],
+  "scene_types": [
+   "dawn horizon",
+   "sun chariot with seven horses",
+   "ashram trio",
+   "serpent multitude",
+   "egg vessel hatch",
+   "hands holding egg",
+   "radiant child from shell",
+   "curse flare",
+   "Garuda rising",
+   "amrita flight",
+   "sunrise ribbon"
+  ],
+  "new_kit": [
+   "cast.devi",
+   "cast.aruna",
+   "cast.garuda",
+   "cast.naga",
+   "cast.egg",
+   "cast.vessel",
+   "cast.suryaRath",
+   "atmos.dawnSky"
+  ],
+  "title": "सूर्य के सारथी के पैर क्यों नहीं हैं? | Aruna's Untold Story #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#SuryaDev",
+   "#Aruna",
+   "#Garuda",
+   "#Mahabharat",
+   "#SanatanDharma",
+   "#shorts"
+  ],
+  "youtube_id": "wpOev47bmls",
+  "status": "public 2026-11-21 08:00 IST (verified privacyStatus=public)",
+  "duration_s": 66.6,
+  "quality_gate": "PASS (voice 13.6 dB over music, 29.5 MB)",
+  "problems": [
+   "go-public PUT with ?part=status in the URL returned Zapier error \"'status'\"; retried with querystring {part: status} -> 200 public"
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "slot": "afternoon",
+  "slug": "hari-netra",
+  "topic": "Vishnu offers his lotus-eye to Shiva when one of 1000 lotuses goes missing; receives the Sudarshana Chakra (Vaikuntha Chaturdashi, 23 Nov 2026)",
+  "story": "Shiva Purana, Kotirudra Samhita 34 (Harishvara)",
+  "palette": [
+   "moonlit Kailash blue",
+   "temple sanctum plum",
+   "daitya blood-red",
+   "lotus pink + gold",
+   "Kashi night"
+  ],
+  "scene_types": [
+   "seated four-armed Vishnu",
+   "eye-to-lotus bloom",
+   "Shivling with lotus heap",
+   "daitya horde silhouettes",
+   "lotus pond",
+   "floating names of Shiva",
+   "lotus basket",
+   "counter 900->999->1000",
+   "reaching hand into empty basket",
+   "vow lamp flicker",
+   "Shiva in clouds",
+   "Shiva rising from linga",
+   "Hari and Hara side by side",
+   "Sudarshana chakra",
+   "Kashi ghats with floating diyas"
+  ],
+  "new_kit": [
+   "cast.vishnu (seated, 4 arms, poses dhyana/namaste/offer/raise/bless, chakra, eyeGlow)",
+   "cast.shivling (flowers heap)",
+   "cast.lotus",
+   "cast.sudarshan",
+   "kailash/sanctum/basket/eyeLotus/names in examples/hari-netra/shots.js"
+  ],
+  "title": "विष्णु ने अपनी आँख क्यों चढ़ा दी? | Vishnu's Eye for Shiva #shorts",
+  "hashtags": [
+   "#VaikunthChaturdashi",
+   "#SudarshanChakra",
+   "#Mahadev",
+   "#LordVishnu",
+   "#HariHar",
+   "#IndianMythology",
+   "#HinduMythology",
+   "#shorts"
+  ],
+  "youtube_id": "fNmMlvHxxBk",
+  "status": "public 2026-11-21 15:00 IST (verified privacyStatus=public)",
+  "duration_s": 64.6,
+  "quality_gate": "PASS (voice 14.1 dB over music, 24.2 MB)",
+  "problems": []
+ },
+ {
+  "date": "2026-11-21",
+  "slot": "evening",
+  "slug": "govardhan",
+  "topic": "Pulastya's curse on Govardhan: son of Mount Drona (Shalmali dvipa), carried on the sage's palm toward Kashi, grows heavy over Braj, is set down and won't rise; cursed to shrink by a sesame seed daily; later Krishna lifts him (Kartik Purnima 24 Nov 2026 tie-in)",
+  "story": "Garga Samhita, Vrindavana Khanda 2; Bhagavata Purana 10.24-25",
+  "palette": [
+   "Braj amber dusk",
+   "Shalmali teal ocean night",
+   "Kashi dawn violet",
+   "indigo night flight",
+   "curse red",
+   "monsoon slate",
+   "parikrama night",
+   "sunrise gold"
+  ],
+  "scene_types": [
+   "shrinking hill + falling sesame seed",
+   "curse ring",
+   "Krishna lifting hill on finger",
+   "dashed outline of missing hill",
+   "Drona mountain with waterfalls (tears)",
+   "sage walking on shore",
+   "Kashi ghats vision",
+   "golden stamp ring",
+   "sage lifting hill onto palm",
+   "night flight on clouds",
+   "Braj with cows + flute vision",
+   "heavy hill pressure rings",
+   "setting down + dust puff",
+   "pulling rooted hill",
+   "angry curse",
+   "villagers sheltering in rain",
+   "diya ring parikrama",
+   "sunrise halo"
+  ],
+  "new_kit": [
+   "cast.rishi (standing sage; poses stand/walk/carry/strain/pull/curse/namaste; mood angry; returns raised hand)",
+   "cast.giri (living mountain; trees, rocks, waterfalls, glow, shake)",
+   "cast.krishna (standing; flute/lift, returns fingertip)",
+   "cast.cow",
+   "braj/ocean/night/til/rain/people in examples/govardhan/shots.js"
+  ],
+  "title": "गोवर्धन पर्वत को श्राप किसने दिया? | Pulastya's Curse #shorts",
+  "hashtags": [
+   "#Govardhan",
+   "#GovardhanParvat",
+   "#Krishna",
+   "#Braj",
+   "#KartikPurnima",
+   "#IndianMythology",
+   "#HinduMythology",
+   "#shorts"
+  ],
+  "youtube_id": "TYtIlrzNMhM",
+  "status": "public 2026-11-21 20:00 IST (verified privacyStatus=public)",
+  "duration_s": 72.87,
+  "quality_gate": "PASS (voice 15.0 dB over music, 31.8 MB)",
+  "problems": []
+ },
+ {
+  "date": "2026-11-22",
+  "slot": "morning (manual, Sahir voice)",
+  "slug": "surya-tej",
+  "topic": "Sanjna can't bear Surya's radiance, leaves Chhaya (her shadow) in her place, becomes a mare; Yama's question; Vishwakarma trims 1/8 of the Sun; trishul, chakra and shakti made from the dust",
+  "story": "Vishnu Purana 3.2; Markandeya Purana 77-78",
+  "palette": [
+   "night Kailash",
+   "golden court",
+   "indigo night",
+   "forest green",
+   "forge orange",
+   "dawn"
+  ],
+  "scenes": [
+   "trishul rise",
+   "sun shard",
+   "court wedding",
+   "shadow twin",
+   "mare in forest",
+   "lathe with sparks",
+   "weapons from gold dust"
+  ],
+  "youtube": "QmWmgymDXBU",
+  "voice": "ElevenLabs Sahir",
+  "youtube_status": "public (verified 08:01 IST 2026-11-22 by the scheduled morning run; publishAt worked, no PUT needed)"
+ },
+ {
+  "date": "2026-11-22",
+  "slot": "afternoon",
+  "slug": "matsya",
+  "topic": "Matsya, Vishnu's first avatar: tiny fish in Satyavrata's palms outgrows kamandal/pot/pond/Ganga/ocean, reveals Vishnu, pralaya in 7 days, boat with saptarishi/seeds/creatures tied by Vasuki to the golden horn; Satyavrata becomes Manu (manushya); Kartik Purnima tie-in",
+  "story": "Bhagavata Purana 8.24; Matsya Purana 1-2; Shatapatha Brahmana 1.8.1",
+  "palette": [
+   "ocean night teal",
+   "river dawn rose",
+   "noon river blue",
+   "deep indigo + divine gold",
+   "storm slate + lightning",
+   "golden dawn"
+  ],
+  "scene_types": [
+   "giant fish arc over boat",
+   "underwater silhouette",
+   "cupped hands close-up",
+   "kamandal splash",
+   "pot/pond/Ganga montage",
+   "colossal fish vs tiny king",
+   "Vishnu on lotus over ocean",
+   "boat boarding",
+   "lightning storm",
+   "Vasuki rope tow",
+   "Manu at dawn with people silhouettes"
+  ],
+  "new_kit": [
+   "cast.matsya (golden fish, horn, silhouette)",
+   "cast.naav (boat with sages + lamp)",
+   "cast.cuppedHands",
+   "cast.lightning",
+   "cast.rain"
+  ],
+  "title": "एक छोटी मछली ने पूरी दुनिया कैसे बचाई? | Vishnu's First Avatar #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#MatsyaAvatar",
+   "#Dashavatar",
+   "#BhagwanVishnu",
+   "#KartikPurnima",
+   "#PauranikKatha",
+   "#shorts"
+  ],
+  "youtube_id": "HfmVAtqrlrg",
+  "status": "uploaded private 14:11 IST with publishAt 2026-11-22T15:00+05:30 (YouTube schedules it; no PUT needed)",
+  "voice": "ElevenLabs Sahir (credits_left 38935 before voicing)",
+  "duration_s": 73.2,
+  "quality_gate": "PASS (2nd encode; first at crf 23 was 41 MB)",
+  "problems": [
+   "first -yt.mp4 at crf 23 was 41 MB (>35 MB): re-encoded at -b:v 3200k -> 29.5 MB"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "slot": "evening",
+  "slug": "hanuman-naam",
+  "topic": "Baby Hanuman mistakes the rising Sun for a fruit, flies to it; Surya does not burn him; Indra's vajra strikes his chin (hanu), he falls; Vayu withdraws into a cave and the world's breath stops; Brahma revives him, devas give boons, Indra names him Hanuman; the sages' curse to forget his power until reminded; Jambavan reminds him and he leaps the ocean",
+  "story": "Valmiki Ramayana, Kishkindha Kanda 66; Uttara Kanda 35-36",
+  "palette": [
+   "cosmic indigo + red sun",
+   "rose dawn Anjaneri hills",
+   "fire gold",
+   "storm slate + vajra blue",
+   "ash grey",
+   "Brahma gold",
+   "night indigo",
+   "ocean dawn"
+  ],
+  "scenes": [
+   "flight to the sun",
+   "temple arch name reveal",
+   "mother and child",
+   "sun-fruit with leaf",
+   "Surya blaze",
+   "Indra on storm cloud",
+   "vajra bolt (symbolic flash)",
+   "fall with light trail",
+   "Vayu wind swirl",
+   "cave mouth",
+   "breathless world",
+   "Brahma descent",
+   "devas boons",
+   "face close-up chin glow",
+   "ashram mischief",
+   "sages' curse aura drain",
+   "shore with Jamvant",
+   "ocean leap with gada"
+  ],
+  "new_kit": [
+   "cast.hanuman (child/adult, poses stand/reach/fly/limp/leap/sit, aura, gada, chinGlow)",
+   "cast.vajra",
+   "cast.jamvant",
+   "cast.wind"
+  ],
+  "title": "हनुमान जी अपनी शक्ति क्यों भूल गए? | How Hanuman Got His Name #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#Hanuman",
+   "#HanumanJi",
+   "#Ramayan",
+   "#BajrangBali",
+   "#JaiShreeRam",
+   "#shorts"
+  ],
+  "voice": "ElevenLabs Sahir",
+  "duration_s": 74.4,
+  "youtube": "A_kloXXdkZc",
+  "status": "uploaded private, publishAt 2026-11-22 20:00 IST (scheduled by YouTube)",
+  "quality_gate": "PASS (voice 11.2 dB above music, 29.9 MB)",
+  "problems": []
+ },
+ {
+  "date": "2026-11-23",
+  "slot": "morning",
+  "slug": "ravana-naam",
+  "topic": "How Ravana got his name (Ravana lifts Kailash)",
+  "story": "Valmiki Ramayana Uttara Kanda 16: Dashanan takes Pushpaka from Kubera, is stopped over Kailash by Nandi, mocks him and is cursed (vanaras will destroy his race), lifts Kailash, Shiva presses it with his toe, Ravana's cry shakes the three worlds, 1000 years of praise, Shiva names him Ravana; the curse comes true through the vanara army",
+  "palette": [
+   "blood-red night",
+   "Alaka gold",
+   "flight dusk violet",
+   "moonlit Kailash blue",
+   "curse crimson",
+   "quake slate",
+   "divine gold",
+   "cosmic indigo",
+   "Lanka dawn saffron"
+  ],
+  "scene_types": [
+   "ten-headed king hero shot",
+   "heads counting up",
+   "flying vimana",
+   "guardian with trident",
+   "mountain lift",
+   "Shiva on the peak pressing down",
+   "shockwave cry",
+   "star-wheel time lapse",
+   "name ribbon",
+   "vanara army silhouettes"
+  ],
+  "new_kit": [
+   "ravana (10 heads, poses stand/lift/strain/pray, laugh)",
+   "head (crowned)",
+   "pushpak (flying vimana)",
+   "nandi (gana with trident + horn crown)",
+   "kailashPeak",
+   "vanara silhouette",
+   "om glyph"
+  ],
+  "title": "रावण का नाम 'रावण' किसने रखा? | How Ravana Got His Name #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#Ravan",
+   "#Mahadev",
+   "#Kailash",
+   "#Ramayan",
+   "#Nandi",
+   "#shorts"
+  ],
+  "youtube_id": "lCaaC-I7PM8",
+  "status": "uploaded private ~07:06 IST with publishAt 2026-11-23 08:00 IST (scheduled by YouTube)",
+  "voice": "ElevenLabs Sahir (credits 38230 before voicing)",
+  "duration_s": 73.02,
+  "quality_gate": "PASS (voice 11.0 dB above music, 29.2 MB)",
+  "problems": []
+ },
+ {
+  "date": "2026-11-23",
+  "slot": "afternoon",
+  "slug": "nandi-vahan",
+  "topic": "How Nandi became Shiva's vahan / why people whisper in Nandi's ear",
+  "story": "Shiva Purana Shatarudra 6-7, Linga Purana 1.42-44: Shilada's ayonija son Nandi, Mitra-Varuna prophecy of one more year, tapas by the river, Shiva makes him immortal, lord of ganas and vahan",
+  "palette": [
+   "temple night amber",
+   "forest dusk",
+   "boon gold",
+   "rose dawn field",
+   "prophecy slate",
+   "grief rain indigo",
+   "river night teal",
+   "storm slate",
+   "Kailash moon blue",
+   "temple dusk saffron",
+   "cosmic gold"
+  ],
+  "scene_types": [
+   "temple sanctum + bull",
+   "child rising from earth",
+   "hourglass prophecy",
+   "river tapas",
+   "storm tapas",
+   "Shiva descends",
+   "bull materialises",
+   "whisper close-up",
+   "light thread to Kailash"
+  ],
+  "new_kit": [
+   "nandiBull (seated bull, garland, glowEar)",
+   "sanctum (arched doorway with Shivling)",
+   "hourglass",
+   "hut",
+   "plough/furrows",
+   "sound waves",
+   "gaze beam",
+   "petals"
+  ],
+  "title": "लोग नंदी के कान में क्या कहते हैं? | The Untold Story of Nandi #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#Nandi",
+   "#Mahadev",
+   "#ShivPuran",
+   "#HarHarMahadev",
+   "#KartikPurnima",
+   "#shorts"
+  ],
+  "youtube": "XNNllvIfBE0 (private, publishAt 2026-11-23 15:00 IST)",
+  "voice": "ElevenLabs Sahir",
+  "duration_s": 71.2,
+  "quality_gate": "PASS (voice +10.7 dB, 28.2 MB)",
+  "problems": []
+ },
+ {
+  "date": "2026-11-23",
+  "slot": "evening",
+  "slug": "shadanan",
+  "topic": "Why Kartikeya has six faces",
+  "story": "Tarakasura's boon, Shiva's tej carried by Agni and Ganga to the Saravana reeds, six babies on six lotuses, six Krittikas, Parvati embraces them into one: Shadanana Kartikeya, deva senapati; the month Kartik named after the Krittikas",
+  "palette": [
+   "cosmic saffron",
+   "asura blood-red",
+   "Kailash moon blue",
+   "fear slate",
+   "wedding rose gold",
+   "tej white-gold",
+   "Agni fire orange",
+   "Saravana night teal",
+   "lotus dawn pink",
+   "Krittika star violet",
+   "embrace gold",
+   "Kartik full-moon night"
+  ],
+  "scene_types": [
+   "six-faced hero",
+   "giant asura silhouette",
+   "samadhi on Kailash",
+   "three-worlds rings",
+   "wedding arch",
+   "tej orb burst",
+   "Agni with flame crown",
+   "reed lake",
+   "six lotuses birth",
+   "stars falling into maidens",
+   "6-to-1 spiral merge",
+   "vel light-wave dissolving shadow",
+   "full moon + Pleiades + diya ghat"
+  ],
+  "new_kit": [
+   "miniHead",
+   "kumar (six faces)",
+   "asura",
+   "krittikas",
+   "star",
+   "pleiades",
+   "reeds",
+   "flames",
+   "agniDev"
+  ],
+  "title": "महादेव के बेटे के छह मुख क्यों हैं? | Why Kartikeya Has Six Faces #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#Kartikeya",
+   "#Mahadev",
+   "#ShivParvati",
+   "#KartikPurnima",
+   "#पौराणिककथा",
+   "#shorts"
+  ],
+  "youtube": "0y5I88DFP-A (private, publishAt 2026-11-23 20:00 IST)",
+  "problems": null
+ },
+ {
+  "date": "2026-11-24",
+  "slot": "morning",
+  "slug": "barbarik-sheesh",
+  "topic": "Why Khatu Shyam is called 'Haare ka Sahara' (Barbarik)",
+  "story": "Barbarik, Bhima's grandson and Ghatotkacha's son, gets three infallible arrows from the Devi, vows to his mother to fight for the losing side; Krishna as a brahmin tests him with the peepal leaves (one hidden under his foot, the arrow stops there); realises he would keep switching sides until only he remained; asks for his head as daan; Barbarik gives it smiling; Krishna's boon: worshipped as Shyam in Kali Yuga; Khatu Shyam today",
+  "palette": [
+   "Kurukshetra ember dusk",
+   "arrow violet",
+   "forest dusk",
+   "Devi gold",
+   "war slate",
+   "lamp amber",
+   "scale crimson",
+   "night indigo",
+   "rose dawn road",
+   "peepal green-gold",
+   "Krishna blue-gold blaze",
+   "blood sun",
+   "sheesh-daan white-gold",
+   "Kaliyug cosmic",
+   "Khatu saffron night"
+  ],
+  "scene_types": [
+   "hero on ridge above two armies",
+   "orbiting arrows",
+   "ancestor silhouettes",
+   "Devi boon",
+   "arrow marking an army",
+   "mother and son over diya",
+   "golden scales",
+   "lone path",
+   "brahmin on road",
+   "peepal tree",
+   "close-up brahmin",
+   "arrow through leaves",
+   "brahmin to Krishna reveal",
+   "spark between armies",
+   "lone figure under red sun",
+   "symbolic sheesh daan (dissolve into light)",
+   "head on hilltop + name",
+   "Khatu temple with nishan flags"
+  ],
+  "new_kit": [
+   "baan",
+   "dhanush",
+   "barbarik",
+   "peepal + leaf (pierce/hide)",
+   "sheesh (Shyam head, open eyes, garland)",
+   "army",
+   "scales",
+   "temple (shikhara)",
+   "nishan"
+  ],
+  "title": "खाटू श्याम को 'हारे का सहारा' क्यों कहते हैं? | The Story of Barbarik #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#KhatuShyam",
+   "#Barbarik",
+   "#Mahabharat",
+   "#ShriKrishna",
+   "#HaareKaSahara",
+   "#shorts"
+  ],
+  "youtube": "rL-Vbjx9aQk (private, publishAt 2026-11-24 08:00 IST)",
+  "status": "uploaded private ~07:11 IST with publishAt (scheduled by YouTube)",
+  "problems": [
+   "setup.sh Kokoro model download failed (fallback voice unavailable; Sahir worked)",
+   "first voice pass 75.1 s: gaps -0.08 + outro 0.7 from cache = 73.3 s"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "slot": "afternoon",
+  "slug": "sudama-mutthi",
+  "topic": "Why Rukmini held Krishna's hand (Krishna & Sudama, the handful of flattened rice)",
+  "story": "Poor brahmin Sudama, Krishna's childhood friend; wife begs chivda from neighbours; Krishna embraces him, washes his feet, snatches the bundle, eats one handful; Rukmini holds his hand at the second; Sudama returns without asking and finds a golden palace (Bhagavata Purana 10.80-81)",
+  "palette": [
+   "Dwarka night gold",
+   "rice-light violet",
+   "village dawn rose",
+   "hut lamp amber",
+   "wife's dusk",
+   "neighbour lane grey-blue",
+   "potli amber",
+   "road sunset",
+   "Dwarka sea gold",
+   "embrace white-gold",
+   "palace turquoise",
+   "hidden-potli crimson",
+   "doubt slate",
+   "Krishna blue blaze",
+   "eating gold",
+   "grip crimson-gold",
+   "cosmic worlds",
+   "golden-palace reveal",
+   "friendship sunset"
+  ],
+  "scene_types": [
+   "hands close-up grip",
+   "rice swirl",
+   "village hut",
+   "palace scale shot",
+   "embrace run-in",
+   "feet washing close-up",
+   "scales symbol",
+   "hut-to-palace transform",
+   "cosmic worlds bloom"
+  ],
+  "new_kit": [
+   "grains",
+   "potli",
+   "jhopdi",
+   "mahal",
+   "handGrip",
+   "world (examples/sudama-mutthi/shots.js)"
+  ],
+  "title": "रुक्मिणी ने कृष्ण का हाथ क्यों पकड़ा? | Krishna & Sudama #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#KrishnaSudama",
+   "#ShriKrishna",
+   "#Rukmini",
+   "#KrishnaLeela",
+   "#Dosti",
+   "#shorts"
+  ],
+  "youtube_id": "MDydvRkZkBw",
+  "status": "uploaded private ~14:05 IST with publishAt 2026-11-24 15:00 IST (scheduled by YouTube)",
+  "problems": [
+   "setup.sh Kokoro download failed again (Sahir worked, no fallback needed)"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "slot": "evening",
+  "slug": "kaliya-garuda",
+  "topic": "Why Kaliya hid in the Yamuna: Saubhari's curse on Garuda",
+  "story": "Bhagavata Purana 10.16-17: Kaliya eats Garuda's offering at Ramanaka, is struck by Garuda's wing, flees to the Kalindi pool where Saubhari's curse bars Garuda; poisons the Yamuna; Krishna dances on his hoods, spares him, his footprints protect him from Garuda",
+  "palette": [
+   "poison-green night",
+   "ember dusk",
+   "ocean teal",
+   "full-moon violet",
+   "venom green",
+   "crimson",
+   "fire orange",
+   "slate night",
+   "rose dawn Yamuna",
+   "kund dusk",
+   "cosmic violet",
+   "underwater teal",
+   "noon gold",
+   "grief blue",
+   "curse crimson",
+   "seal storm",
+   "black poison",
+   "Krishna blue blaze",
+   "bowed indigo",
+   "footprint gold",
+   "dawn sea",
+   "Vrindavan ghat night"
+  ],
+  "scenes": [
+   "serpent rising from water",
+   "Garuda barred by a dome",
+   "island in the sea",
+   "moon offering altar",
+   "venom close-up",
+   "Garuda wing strike",
+   "river chase",
+   "forest pool",
+   "underwater sage + fish",
+   "Garuda catches fish",
+   "curse + seal circle",
+   "river turns black",
+   "Krishna dances on hoods",
+   "footprints of light",
+   "ghat with diyas"
+  ],
+  "new_kit": [
+   "kaliya (five hoods, bow, feet)",
+   "footprint",
+   "fish",
+   "kadamba",
+   "dome",
+   "smallNaga"
+  ],
+  "title": "कालिया नाग यमुना में ही क्यों छिपा था? | Kaliya's Secret #shorts",
+  "hashtags": [
+   "#IndianMythology",
+   "#HinduMythology",
+   "#KrishnaLeela",
+   "#KaliyaNaag",
+   "#Garuda",
+   "#Vrindavan",
+   "#KrishnaRahasya",
+   "#shorts"
+  ],
+  "youtube_id": "6B3sAwq3brA (private, publishAt 2026-11-24 20:00 IST)",
+  "voice": "ElevenLabs Sahir",
+  "duration_s": 68.8,
+  "problems": "none (full render + slow-preset encode exceeded one 10-min shell call; re-encoded with -preset fast)"
+ },
+ {
+  "date": "2026-11-25",
+  "slot": "morning",
+  "slug": "kumbhakarna-nidra",
+  "topic": "Kumbhakarna's slip of the tongue (Saraswati as his speech; asked for sleep, not Indra's throne)",
+  "story": "Valmiki Uttara Kanda 10 + Yuddha Kanda 60-63",
+  "palette": "Pattachitra: vermilion / cream / indigo / ochre (first video in the signature style)",
+  "scenes": [
+   "sleeping giant",
+   "throne cracking",
+   "tapas fire/water",
+   "devas on clouds",
+   "three-world panels",
+   "Brahma",
+   "Saraswati light stream",
+   "moon wheel",
+   "war banners rise",
+   "truth aura"
+  ],
+  "new_kit": [
+   "kit.STYLE.patta (ink outlines) + main.js pattaFrame/patta wash",
+   "examples/kumbhakarna-nidra: patta(), tree(), sunDisc(), moonDisc(), flames(), waves(), kumbha(), sleeper(rise), throne(crack), deva(), cloudBand(), saraswati(), stream(), petals()",
+   "tools/fix_words.py",
+   "tools/thumb.html + thumb_shot.cjs"
+  ],
+  "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी",
+  "title_lang": "hi",
+  "hashtags": [
+   "#Kumbhakarna",
+   "#Ramayana",
+   "#IndianMythology",
+   "#shorts"
+  ],
+  "duration": 99.9,
+  "youtube": null,
+  "status": "NOT POSTED: Zapier upload_video throttled; mp4 + thumb kept on branch media (media/kumbhakarna-nidra.mp4)",
+  "problems": [
+   "Zapier YouTube upload_video: 429 Too Many Requests x5 (07:13-07:22 IST), then 'This action has been throttled without retry' on every try until 08:05 (also without thumbnail, and as public). YouTube GET requests worked. Telegram alerts sent."
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "slot": "afternoon",
+  "slug": "kumbhakarna-nidra",
+  "topic": "(retry of the unposted morning video, no new video made)",
+  "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी",
+  "title_lang": "hi",
+  "youtube": null,
+  "status": "NOT POSTED: Zapier upload_video 'throttled without retry' at 13:47, 13:49 (YouTube #2 connection, same channel), 13:52, 14:22 IST. mp4 + thumb still on branch media.",
+  "problems": [
+   "Zapier YouTube upload_video throttled on both connections; YouTube GET and Telegram send_message worked. Telegram alerts sent 13:52 and 14:21 IST."
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "slot": "evening (20:00)",
+  "slug": "kumbhakarna-nidra",
+  "topic": "(retry of the unposted morning video, no new video made)",
+  "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी",
+  "title_lang": "hi",
+  "youtube": null,
+  "status": "NOT POSTED: Zapier upload_video 'throttled without retry' at 18:55 IST (1 try, default connection, publish_at 20:00). mp4 + thumb still on branch media.",
+  "problems": [
+   "Zapier upload throttled for the 4th run in a row; Telegram alert sent 18:51 IST. No new video made (would be unuploadable; saved ElevenLabs credits)."
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "slot": "manual (17:02 IST, uploaded by the user from his phone)",
+  "slug": "kumbhakarna-nidra",
+  "youtube": "https://youtube.com/shorts/nv-MdlZE2Zc",
+  "title": "कुम्भकर्ण ने नींद कभी माँगी ही नहीं थी!!! #indianmythology #facts #astrology #hindumythology #hindi",
+  "status": "PUBLIC. Best start on the channel: 826 views + 34 likes (4.1%) in under 4 h (Govardhan, our previous best, took days for 750). Added to Untold Ramayana playlist."
+ },
+ {
+  "date": "2026-11-25",
+  "slot": "prepared for 2026-11-26 16:30",
+  "slug": "ashwatthama-shraap",
+  "title": "श्रीकृष्ण ने एक योद्धा को मरने नहीं दिया",
+  "status": "made in chat (53.8 s, quality gate PASS, voice 20.2 dB over music), sent to user on Telegram",
+  "notes": "first 45-55 s crisp cut; hidden-identity reveal at 37.7 s; scary style; music tension"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "16:30 (scheduled by the user by hand)",
+  "slug": "ashwatthama-shraap",
+  "youtube": "https://youtube.com/shorts/px8hqGs2QXI",
+  "status": "private, publishAt 2026-11-26T11:00Z; added to Untold Mahabharata via own API"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "16:30 (run 14:45)",
+  "slug": "ashwatthama-shraap",
+  "youtube": "px8hqGs2QXI",
+  "status": "prepared slot: verified processed + private with publishAt 2026-11-26T11:00Z (16:30 IST); no new video made, no ElevenLabs credits used",
+  "problems": []
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "20:00 (run 18:45)",
+  "slug": "bhangarh-shraap",
+  "lane": "B",
+  "youtube": "gLr-hJj_qxw",
+  "title": "भानगढ़ में सूरज ढलने के बाद जाना मना है!!! 😱 #bhangarh #horrorstory #shorts",
+  "status": "prepared slot: uploaded by the user by hand; verified processed, 54 s, private with publishAt 2026-11-26T14:30Z (20:00 IST); no new video made, no ElevenLabs credits used; no playlist (Lane B has none)",
+  "problems": []
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "16:30 (run 14:45)",
+  "slug": "gandhari-shraap",
+  "lane": "C",
+  "youtube": "IW6tCInly0Y",
+  "title": "श्रीकृष्ण को भी एक श्राप मिला था!!! #mahabharat #krishna #shorts",
+  "status": "prepared slot: uploaded by the user by hand; verified processed, 56 s, private with publishAt 2026-11-27T11:00Z (16:30 IST); added to Mahabharata playlist; no new video, no ElevenLabs credits used",
+  "problems": []
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "16:30",
+  "slug": "yudhishthir-ardh-satya",
+  "topic": "Yudhishthira's half-truth 'Ashvatthama hatah' kills Drona; chariot touches ground; glimpse of hell",
+  "lane": "mythology",
+  "title": "जिसने कभी झूठ नहीं बोला, उसके आधे झूठ ने गुरु की जान ले ली!!!"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "20:00",
+  "slug": "kuldhara-gaon",
+  "topic": "Kuldhara: Paliwal village abandoned overnight (legend of Diwan Salim Singh, curse); historians: water, tax, earthquake",
+  "lane": "horror",
+  "title": "एक ही रात में पूरा गाँव गायब हो गया!!!"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "16:30",
+  "slug": "ram-lakshman-saza",
+  "topic": "Rama sentences Lakshmana: Kala's private audience, Durvasa's threat, the broken vow, Sarayu (Uttara Kanda)",
+  "lane": "mythology",
+  "length_s": 88.7,
+  "arm": "LONG",
+  "title": "राम ने अपने ही भाई को मौत की सज़ा दी थी!!!",
+  "youtube_id": "lfsYCiNkXhk",
+  "status": "public 16:30 IST via publishAt; Ramayana playlist; first comment posted; LONG arm 89 s"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "20:00",
+  "slug": "shaniwar-wada",
+  "topic": "Shaniwar Wada: Peshwa Narayanrao killed 1773, dhara->maara legend, 'Kaka mala vachva'",
+  "lane": "horror",
+  "length_s": 50.1,
+  "arm": "SHORT",
+  "title": "पुणे के इस महल में आज भी एक लड़का चीखता है!!!"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "16:30",
+  "slug": "hanuman-shakti",
+  "topic": "Hanuman cursed by sages to forget his strength until reminded; Jambavan (Uttara Kanda 36, Kishkindha 66)",
+  "lane": "mythology",
+  "length_s": 51.8,
+  "arm": "SHORT"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "20:00",
+  "slug": "roopkund-jheel",
+  "topic": "Roopkund skeleton lake; folk song + hail theory; 2019 DNA: ~800 CE South Asian and ~1800 CE Mediterranean groups",
+  "lane": "horror",
+  "length_s": 84.2,
+  "arm": "LONG"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "16:30",
+  "slug": "karna-shraap",
+  "topic": "Karna cursed by guru Parashurama",
+  "lane": "mythology",
+  "video_id": "oDQHGID7SoE"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "20:00",
+  "slug": "jatinga-pakshi",
+  "topic": "Jatinga bird phenomenon, Assam",
+  "lane": "horror",
+  "video_id": "q1y1BKCn4QI"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "16:30",
+  "slug": "ravana-ashirwad",
+  "topic": "Ravana as acharya blesses Rama at Rameshwaram",
+  "lane": "mythology",
+  "video_id": "4mlQtjLvcp4"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "20:00",
+  "slug": "talakadu",
+  "topic": "Talakadu curse of Alamelamma",
+  "lane": "horror",
+  "video_id": "M4quC0oV4QE"
+ },
+ {
+  "slug": "kalanemi",
+  "date": "2026-12-03",
+  "hook": "हनुमान जी की जान एक मगरमच्छ ने बचाई थी!!! #hanuman #ramayan #shorts",
+  "series": "अनकहा रामायण EP2",
+  "video_id": "wRg3woZ8gVg"
+ },
+ {
+  "slug": "kohinoor",
+  "date": "2026-12-03",
+  "hook": "कोहिनूर को आज तक किसी अंग्रेज़ राजा ने नहीं पहना!!! #kohinoor #history #shorts",
+  "series": "श्रापित हीरा (standalone)",
+  "video_id": null
+ }
 ]

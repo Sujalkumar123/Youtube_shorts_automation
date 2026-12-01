@@ -1,0 +1,115 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "हनुमान जी की जान, एक मगरमच्छ ने बचाई थी",
+ "cast": {
+  "N": "4LIpEnnggPcuL2KuRQIO",
+  "KAL": "x3I60lc1eeBSTsQ7sT6I",
+  "HAN": "HvtjkB4qXezhvD9lP84O",
+  "APS": "MF4J4IDTRo0AxOO4dpFR"
+ },
+ "sources": [
+  "Ramcharitmanas, Lanka Kand, doha 55-58 (Gita Press): Lakshmana struck by Meghnad's shakti; Sushena says the herb is needed before dawn; Ravana sends Kalanemi, who sets up a false ashram on Hanuman's path, chants Rama's name, sends him to bathe; a makari (crocodile) grabs his foot, Hanuman kills it, it becomes a divine woman who warns 'this is no muni but a fierce demon'; Kalanemi asks for guru-dakshina and Hanuman wraps him in his tail and dashes him down.",
+  "Adhyatma Ramayana, Yuddha Kanda 7; Wikipedia: Kalanemi (Ramayana) (the apsara cursed to be a crocodile, freed by Hanuman). The apsara's curse is told as कहा जाता है."
+ ],
+ "lines": [
+  {
+   "text": "हनुमान जी की जान, एक मगरमच्छ ने बचाई थी.",
+   "caps": "Hanuman ji ki *jaan | ek *magarmachh ne | bachai thi",
+   "speed": 1.04,
+   "gap": 0.1
+  },
+  {
+   "text": "और वो न होता, तो लक्ष्मण भी नहीं बचते.",
+   "caps": "Woh na hota | toh *Lakshman bhi | nahi bachte"
+  },
+  {
+   "text": "मेघनाद का बाण लगा. लक्ष्मण बेहोश. संजीवनी चाहिए थी, सूरज उगने से पहले.",
+   "caps": "Meghnad ka *baan | Lakshman *behosh | *Sanjeevani | suraj ugne se *pehle"
+  },
+  {
+   "text": "हनुमान जी उड़े… पर रावण को, ये खबर पहले ही मिल चुकी थी.",
+   "caps": "Hanuman ji *ude | par *Ravan ko | khabar *pehle hi | mil chuki thi"
+  },
+  {
+   "text": "रास्ते में एक आश्रम. एक साधु, राम राम जप रहा था.",
+   "caps": "Raaste mein | ek *aashram | ek *saadhu | Ram Ram jap raha tha"
+  },
+  {
+   "text": "बेटा, पहले तालाब में स्नान कर लो. फिर मंत्र दूँगा.",
+   "caps": "Beta | pehle *snaan kar lo | phir *mantra dunga",
+   "sp": "KAL",
+   "speed": 1.0
+  },
+  {
+   "text": "राम का नाम सुनकर, हनुमान जी रुक गए. और घड़ी चलती रही.",
+   "caps": "Ram ka naam sunkar | Hanuman ji *ruk gaye | aur *ghadi | chalti rahi"
+  },
+  {
+   "text": "वो पानी में उतरे… और किसी ने उनका पैर जकड़ लिया.",
+   "caps": "Paani mein utre | aur kisi ne | *pair | *jakad liya"
+  },
+  {
+   "text": "एक मगरमच्छ. हनुमान जी ने, एक झटके में उसे चीर दिया.",
+   "caps": "Ek *magarmachh | ek *jhatke mein | *cheer diya"
+  },
+  {
+   "text": "और तभी, पानी से रोशनी उठी. कहा जाता है, वहाँ एक अप्सरा खड़ी थी.",
+   "caps": "Aur tabhi | paani se *roshni | kaha jaata hai | ek *apsara"
+  },
+  {
+   "text": "हनुमान, वो साधु नहीं है. वो कालनेमि है, रावण का राक्षस.",
+   "caps": "Hanuman | woh saadhu *nahi hai | woh *Kalanemi hai | Ravan ka rakshas",
+   "sp": "APS",
+   "speed": 1.0
+  },
+  {
+   "text": "पूरा आश्रम एक जाल था. ताकि हनुमान जी वहीं अटके रहें, और सुबह हो जाए.",
+   "caps": "Poora aashram | ek *jaal tha | wahin *atke rahein | aur *subah ho jaaye"
+  },
+  {
+   "text": "स्नान हो गया? तो अब, गुरु दक्षिणा दो.",
+   "caps": "Snaan ho gaya? | toh ab | *guru dakshina do",
+   "sp": "KAL",
+   "speed": 1.0
+  },
+  {
+   "text": "ज़रूर, गुरुदेव. ये लीजिए.",
+   "caps": "Zaroor | *gurudev | ye lijiye",
+   "sp": "HAN",
+   "speed": 1.0
+  },
+  {
+   "text": "और पूँछ में लपेटकर, उसे ज़मीन पर पटक दिया.",
+   "caps": "*Poonchh mein lapetkar | *zameen par | patak diya"
+  },
+  {
+   "text": "जिस मगरमच्छ ने पैर पकड़ा, उसी ने लक्ष्मण को बचाया.",
+   "caps": "Jis magarmachh ne *pair pakda | usi ne *Lakshman ko | bachaya"
+  },
+  {
+   "text": "अब बताओ, असली दुश्मन कौन था? साधु, या मगरमच्छ?",
+   "caps": "Ab batao | asli *dushman kaun tha? | saadhu | ya *magarmachh?"
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories"
+  }
+ ]
+}

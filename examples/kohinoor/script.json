@@ -1,0 +1,125 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.3,
+ "gap": 0.2,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "कोहिनूर को आज तक किसी अंग्रेज़ राजा ने नहीं पहना",
+ "cast": {
+  "N": "4LIpEnnggPcuL2KuRQIO",
+  "NADIR": "PnaKthDVqB7PvUN6iU48",
+  "CURSE": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "sources": [
+  "William Dalrymple & Anita Anand, Koh-i-Noor: The History of the World's Most Infamous Diamond (2017): Nader Shah takes it from Delhi 1739 (the 'mountain of light' exclamation is anecdote); Nader assassinated by his own officers in his tent 1747; Shah Zaman blinded, Shah Shuja deposed and forced to give it to Ranjit Singh 1813; after Ranjit Singh (d. 1839) Kharak Singh dies 1840 (poison suspected), Nau Nihal Singh killed by a falling gateway returning from his father's cremation 1840, Sher Singh shot 1843; 10-year-old Duleep Singh surrenders it under the Treaty of Lahore 1849.",
+  "NPR / WNYC, 4-5 May 2023: since it reached Britain it has been worn only by women (Queen Alexandra 1902, Queen Mary, the Queen Mother 1937/1953); Camilla's 2023 coronation crown did not use it; it is on display in the Tower of London.",
+  "The 'only God or a woman can wear it' text is a 19th-century legend of doubtful origin (Canberra Times; Dalrymple & Anand) - told as कहा जाता है."
+ ],
+ "lines": [
+  {
+   "text": "कोहिनूर को आज तक, किसी अंग्रेज़ राजा ने नहीं पहना.",
+   "caps": "*Kohinoor ko | aaj tak | kisi angrez *raja ne | nahi pehna",
+   "speed": 1.04,
+   "gap": 0.1
+  },
+  {
+   "text": "वजह जानकर, आप भी इसे छूने से डरेंगे.",
+   "caps": "Wajah jaankar | ise *chhoone se | *darenge"
+  },
+  {
+   "text": "सत्रह सौ उनतालीस. नादिर शाह, दिल्ली का ख़ज़ाना लूट रहा था.",
+   "caps": "*1739 | *Nadir Shah | Dilli ka khazana | loot raha tha"
+  },
+  {
+   "text": "कहा जाता है, एक हीरा देखते ही, वो चीख पड़ा.",
+   "caps": "Kaha jaata hai | ek *heera dekhte hi | woh *cheekh pada"
+  },
+  {
+   "text": "कोह-ए-नूर! रोशनी का पहाड़!",
+   "caps": "*Koh-e-Noor! | roshni ka *pahaad!",
+   "sp": "NADIR",
+   "speed": 1.0
+  },
+  {
+   "text": "आठ साल बाद, उसके ही सिपाहियों ने, उसे तंबू में मार डाला.",
+   "caps": "8 saal baad | uske hi *sipahiyon ne | *tambu mein | maar daala"
+  },
+  {
+   "text": "फिर एक राजा अंधा हुआ. दूसरे का तख़्त गया.",
+   "caps": "Ek raja *andha hua | doosre ka *takht gaya"
+  },
+  {
+   "text": "फिर हीरा आया, रणजीत सिंह के पास. पर असली डर, अभी बाकी था.",
+   "caps": "Phir aaya | *Ranjit Singh ke paas | par asli *darr | abhi baaki tha"
+  },
+  {
+   "text": "उनके जाते ही, एक बेटा अचानक मरा. कहते हैं, ज़हर से.",
+   "caps": "Unke jaate hi | beta *achanak mara | kehte hain | *zehar se"
+  },
+  {
+   "text": "पोता, पिता की चिता से लौट रहा था, और एक दरवाज़ा उस पर गिर पड़ा.",
+   "caps": "Pota | *chita se laut raha tha | ek *darwaza | us par gir pada"
+  },
+  {
+   "text": "तीसरे को, सबके सामने गोली मार दी गई.",
+   "caps": "Teesre ko | sabke saamne | *goli maar di gayi"
+  },
+  {
+   "text": "चार साल में, तीन राजा.",
+   "caps": "*4 saal mein | *teen raja"
+  },
+  {
+   "text": "आख़िर में, एक दस साल के बच्चे से, अंग्रेज़ों ने हीरा भी ले लिया.",
+   "caps": "Aakhir mein | *das saal ke bachche se | angrezon ne | *heera bhi le liya"
+  },
+  {
+   "text": "पर कहा जाता है, इस हीरे पर, एक चेतावनी थी.",
+   "caps": "Par kaha jaata hai | is heere par | ek *chetavani thi"
+  },
+  {
+   "text": "जो इसे पहनेगा, दुनिया पर राज करेगा. और दुनिया का हर दुख भी भोगेगा.",
+   "caps": "Jo ise pehnega | duniya par *raaj karega | aur har *dukh bhi bhogega",
+   "sp": "CURSE",
+   "speed": 1.0
+  },
+  {
+   "text": "इसे सिर्फ़ भगवान, या एक औरत, सुरक्षित पहन सकती है.",
+   "caps": "Ise sirf *Bhagwan | ya ek *aurat | surakshit pehen sakti hai",
+   "sp": "CURSE",
+   "speed": 1.0
+  },
+  {
+   "text": "तब से, कोहिनूर सिर्फ़ रानियों के ताज में लगा.",
+   "caps": "Tab se | sirf *raniyon ke | *taaj mein laga"
+  },
+  {
+   "text": "दो हज़ार तेईस में, रानी कैमिला के ताज में भी, ये नहीं था.",
+   "caps": "*2023 mein | Rani *Camilla ke taaj mein bhi | ye nahi tha"
+  },
+  {
+   "text": "आज ये, लंदन के एक किले में बंद पड़ा है.",
+   "caps": "Aaj ye | London ke *qile mein | band pada hai"
+  },
+  {
+   "text": "अगर ये हीरा आपको मिल जाए, तो क्या आप इसे पहनेंगे? हाँ या ना?",
+   "caps": "Agar ye *heera | aapko mil jaaye | kya aap *pehnenge? | haan ya na?"
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories"
+  }
+ ]
+}
