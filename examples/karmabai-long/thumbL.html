@@ -1,0 +1,16 @@
+<html><head><style>@font-face{font-family:M;src:url(fonts/martel-devanagari-800-normal.woff2)}body{margin:0}</style></head><body><canvas id=c width=1280 height=720></canvas>
+<script>
+document.fonts.load('800 100px M','भगवान').then(()=>{const a=new Image(),b=new Image();let n=0;const go=()=>{if(++n<2)return;const c=document.getElementById('c').getContext('2d');
+c.drawImage(a,-300,-150,1280*1.05,720*1.05);
+// right panel: Karma Bai frame cropped
+c.save();c.beginPath();c.rect(800,0,480,720);c.clip();c.drawImage(b,800-1700*0.62+760*0.62,-80,1920*0.62*1.25,1080*0.62*1.25);c.restore();
+let g=c.createLinearGradient(700,0,860,0);g.addColorStop(0,'rgba(20,10,8,0)');g.addColorStop(1,'rgba(20,10,8,0.0)');
+c.fillStyle='rgba(0,0,0,0.25)';c.fillRect(796,0,8,720);
+g=c.createLinearGradient(0,470,0,720);g.addColorStop(0,'rgba(8,4,4,0)');g.addColorStop(0.5,'rgba(8,4,4,0.85)');g.addColorStop(1,'rgba(8,4,4,0.95)');c.fillStyle=g;c.fillRect(0,470,1280,250);
+// arrow to lips
+c.strokeStyle='#FFE14D';c.lineWidth=12;c.lineCap='round';c.beginPath();c.moveTo(80,330);c.quadraticCurveTo(110,430,215,455);c.stroke();c.beginPath();c.moveTo(215,455);c.lineTo(172,462);c.moveTo(215,455);c.lineTo(190,418);c.stroke();
+c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';
+const T=(t,x,y,s,col)=>{c.font=`800 ${s}px M`;c.lineWidth=s*0.2;c.strokeStyle='#000';c.strokeText(t,x,y);c.fillStyle=col;c.fillText(t,x,y)};
+T('भगवान के होठों पर',640,560,82,'#FFFFFF');T('खिचड़ी?!',640,660,96,'#FFE14D');
+document.title='done'};a.onload=go;b.onload=go;a.src='review/th/t21.50.jpg';b.src='review/th/t28.00.jpg'});
+</script></body></html>
