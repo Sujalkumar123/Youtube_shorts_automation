@@ -449,5 +449,94 @@
       "FE55DJNlJ2U (Shaniwar Wada, 51 s)": 122,
       "lfsYCiNkXhk (Ram, 89 s)": 20
     }
+  },
+  {
+    "date": "2026-12-01",
+    "run": "14:45",
+    "range": "2026-11-24..2026-12-01 (report lags 2-3 days; 29 Nov+ uploads not in it yet)",
+    "videos": [
+      {
+        "id": "nv-MdlZE2Zc",
+        "topic": "Kumbhakarna",
+        "len_s": 100,
+        "views": 2155,
+        "avg_pct": 78.3,
+        "avg_dur_s": 78,
+        "likes": 56,
+        "subs": 3
+      },
+      {
+        "id": "px8hqGs2QXI",
+        "topic": "Ashwatthama",
+        "len_s": 54,
+        "views": 1298,
+        "avg_pct": 58.53,
+        "avg_dur_s": 31,
+        "likes": 32,
+        "subs": 1
+      },
+      {
+        "id": "DbpIBrPFvTQ",
+        "topic": "Kuldhara",
+        "len_s": 54,
+        "views": 1197,
+        "avg_pct": 39.89,
+        "avg_dur_s": 21,
+        "likes": 6,
+        "subs": 1
+      },
+      {
+        "id": "pzAP2an7AGI",
+        "topic": "Bhangarh",
+        "len_s": 61,
+        "views": 958,
+        "avg_pct": 51.03,
+        "avg_dur_s": 31,
+        "likes": 12,
+        "subs": 1
+      },
+      {
+        "id": "flMB-JPMlhE",
+        "topic": "Yudhishthir",
+        "len_s": 53,
+        "views": 322,
+        "avg_pct": 45.43,
+        "avg_dur_s": 24,
+        "likes": 10,
+        "subs": 1
+      },
+      {
+        "id": "IW6tCInly0Y",
+        "topic": "Gandhari",
+        "len_s": 56,
+        "views": 202,
+        "avg_pct": 77.09,
+        "avg_dur_s": 43,
+        "likes": 7,
+        "subs": 0
+      },
+      {
+        "id": "6B3sAwq3brA",
+        "topic": "Kaliya",
+        "views": 189,
+        "avg_pct": 42.98
+      }
+    ],
+    "public_stats_14:48_IST": {
+      "nv-MdlZE2Zc (Kumbhakarna)": 2178,
+      "px8hqGs2QXI (Ashwatthama)": 1301,
+      "DbpIBrPFvTQ (Kuldhara)": 1233,
+      "eaG2TOjb03o (Hanuman, 52 s, user upload, ~27 h)": 1102,
+      "pzAP2an7AGI (Bhangarh)": 1013,
+      "flMB-JPMlhE (Yudhishthir)": 328,
+      "IW6tCInly0Y (Gandhari)": 209,
+      "FE55DJNlJ2U (Shaniwar Wada, 51 s)": 128,
+      "lfsYCiNkXhk (Ram, 89 s)": 37,
+      "lrmUlmvfXdI (Roopkund, 85 s, user upload, ~23.5 h)": 19
+    },
+    "scheduled_today": {
+      "oDQHGID7SoE (Karna, 92 s LONG)": "processed, private, publishAt 11:00Z",
+      "q1y1BKCn4QI (Jatinga, 52 s SHORT)": "processed, private, publishAt 14:30Z"
+    }
   }
 ]
