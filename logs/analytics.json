@@ -538,5 +538,83 @@
       "oDQHGID7SoE (Karna, 92 s LONG)": "processed, private, publishAt 11:00Z",
       "q1y1BKCn4QI (Jatinga, 52 s SHORT)": "processed, private, publishAt 14:30Z"
     }
+  },
+  {
+    "date": "2026-12-02",
+    "run": "14:45",
+    "range": "2026-11-25..2026-12-02 (report lags; 30 Nov+ uploads not in it)",
+    "videos": [
+      {
+        "id": "nv-MdlZE2Zc",
+        "topic": "Kumbhakarna",
+        "views": 2173,
+        "avg_pct": 78.1,
+        "avg_dur_s": 78,
+        "likes": 56,
+        "subs": 3
+      },
+      {
+        "id": "px8hqGs2QXI",
+        "topic": "Ashwatthama",
+        "views": 1298,
+        "avg_pct": 58.53,
+        "avg_dur_s": 31
+      },
+      {
+        "id": "DbpIBrPFvTQ",
+        "topic": "Kuldhara",
+        "views": 1220,
+        "avg_pct": 39.96,
+        "avg_dur_s": 21
+      },
+      {
+        "id": "pzAP2an7AGI",
+        "topic": "Bhangarh",
+        "views": 1007,
+        "avg_pct": 51.88,
+        "avg_dur_s": 31
+      },
+      {
+        "id": "flMB-JPMlhE",
+        "topic": "Yudhishthir",
+        "views": 329,
+        "avg_pct": 46.04
+      },
+      {
+        "id": "IW6tCInly0Y",
+        "topic": "Gandhari",
+        "views": 209,
+        "avg_pct": 77.47
+      },
+      {
+        "id": "FE55DJNlJ2U",
+        "topic": "Shaniwar Wada",
+        "views": 122,
+        "avg_pct": 51.9
+      },
+      {
+        "id": "lfsYCiNkXhk",
+        "topic": "Ram",
+        "views": 20,
+        "avg_pct": 48.9,
+        "avg_dur_s": 43
+      }
+    ],
+    "public_stats_14:50_IST": {
+      "nv-MdlZE2Zc (Kumbhakarna)": 2179,
+      "px8hqGs2QXI (Ashwatthama)": 1302,
+      "DbpIBrPFvTQ (Kuldhara)": 1252,
+      "eaG2TOjb03o (Hanuman, 52 s SHORT)": 1205,
+      "FE55DJNlJ2U (Shaniwar, 51 s SHORT)": 136,
+      "lfsYCiNkXhk (Ram, 89 s LONG)": 38,
+      "lrmUlmvfXdI (Roopkund, 85 s LONG)": 31,
+      "oDQHGID7SoE (Karna, 92 s LONG, ~27 h)": 18,
+      "q1y1BKCn4QI (Jatinga, 52 s SHORT, ~18 h)": 1
+    },
+    "scheduled": {
+      "4mlQtjLvcp4 (Ravana EP1, 67 s)": "processed, private, publishAt 2026-12-02T11:00Z",
+      "M4quC0oV4QE (Talakadu EP1, 71 s)": "processed, private, publishAt 2026-12-02T14:30Z",
+      "wRg3woZ8gVg (Kalanemi EP2, 67 s)": "processed, private, publishAt 2026-12-03T11:00Z"
+    }
   }
 ]
