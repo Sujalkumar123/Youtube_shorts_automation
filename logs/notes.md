@@ -127,3 +127,4 @@
 - Analytics report (25 Nov..2 Dec) still lags; 30 Nov+ not in it. Retention leaders: Kumbhakarna 78.1%, Gandhari 77.5%, Ashwatthama 58.5%.
 - Note: Ravana-as-acharya-at-Rameshwaram is on RULES section 3's Maya-already-posted list ("Ravana as priest at Rameshwaram"). Already scheduled, so it goes out; watch whether it underperforms and avoid that list in future picks.
 - Lane reweight (A/B/C): not yet, first on/after 3 Dec per notes. Telegram sent: 1 message (report + reach problem). Zapier calls: inspect x5, GET x1, get_report x2 (1 failed missing channel; pass dynamic_properties.channel = UCfCYsHOoAr5qzldDgRoXNsQ), Telegram x1.
+- 2026-12-02 16:33 IST: Ravana EP1 (4mlQtjLvcp4) public via publishAt; first comment posted 11:04Z ("क्या आपको पता था कि रावण ने खुद राम को आशीर्वाद दिया था? हाँ या ना 👇" + tease "आज रात 8 बजे: एक रानी का श्राप"). Jatinga still 2 views, Karna 18. Talakadu first comment is for the 18:45 run. No further Telegram.
