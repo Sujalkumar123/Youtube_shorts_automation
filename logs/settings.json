@@ -170,7 +170,8 @@
       "video_id": "M4quC0oV4QE",
       "uploaded": true,
       "scheduled_publishAt": "2026-12-02T14:30:00Z",
-      "duration_s": 70.9
+      "duration_s": 70.9,
+      "status": "verified 18:49 IST by the 18:45 run: processed, PT1M11S, private, publishAt 14:30Z; confirmed public 20:00 IST; first comment posted 14:30Z (UgypsadZli6HkAX66k94AaABAg)"
     }
   },
   "voice_engine": "elevenlabs",
