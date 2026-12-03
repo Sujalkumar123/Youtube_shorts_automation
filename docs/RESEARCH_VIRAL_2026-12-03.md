@@ -54,3 +54,44 @@ Also strong:
 - **Upload method:** fixed. The user now uploads manually.
 - **Visuals:** need cinematic AI images, or much better art.
 - **Topics:** Narasimha was too well known (38.9% stayed). We need "unknown why" topics.
+
+## CORRECTION (same day, after checking flops)
+I checked the low-performing Shorts of the SAME channels. They use the same cinematic AI art and the same "क्यों? 😱" titles, and still get only 2K-7K views (`research/same_channel_flops.jpg`).
+
+How each channel's own Shorts perform:
+
+| Channel | Median views | Shorts reaching 100K | Max views |
+|---|---|---|---|
+| BhaktiRas11 | 3,390 | 2% | 17.3M |
+| learnhub | 1,514 | 2% | 11.3M |
+| Sanatan Katha AI | 408 | 2% | 383K |
+| Divya Rahashya Ai | 881 | 12% | 3.6M |
+| Jiva Shorts | 14,127 | 24% | 12.1M |
+
+So **cinematic visuals are the niche NORM (table stakes), not the reason something goes viral.** Visual style stays constant inside a channel, while views vary 100-5000x. The difference is the TOPIC/QUESTION.
+
+Two channels that hit consistently (`research/consistent_channels.jpg`):
+
+**Itihas Shila** (median 388K, 94% of Shorts ≥100K): rituals and festivals the viewer is doing right now.
+
+| Short | Views |
+|---|---|
+| गया में ही पिंडदान क्यों? | 22.3M |
+| धनतेरस पर सोना क्यों? | 9.5M |
+| सावन में कांवड़ क्यों? | 3.8M |
+| सावन सोमवार क्यों पवित्र? | 1.2M |
+| Flop: जब महादेव को काशी छोड़नी पड़ी | 12K |
+
+**Real Yash** (median 45K): a top-tier character in a shocking situation, plus a "फिर जो हुआ…" cliffhanger.
+
+| Short | Views |
+|---|---|
+| जल-कन्या ने पकड़ा हनुमान जी का पैर, फिर जो हुआ… | 2.07M |
+| मरते कर्ण से ब्राह्मण ने ऐसा क्या मांगा कि कृष्ण रो पड़े? | 1.54M |
+| सहदेव ने कृष्ण को युद्ध में ही क्यों बांध दिया? | 1.34M |
+
+Its flops use minor characters: Kapil muni 11K, Janak 28K, Vaman 13K.
+
+Niche baseline (7,184 niche Shorts since 1 Sep): median 13,319 views, 25% reach 100K, 7% reach 1M. Our median is about 40, far below.
+
+The likely causes are the API upload issue and a low stayed-rate in the first seconds. Our cartoon look may hurt the stayed-rate, but that is UNPROVEN. Test it: 2 cartoon vs 2 AI-visual Shorts with similar topics, then compare "stayed to watch".
