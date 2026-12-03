@@ -138,3 +138,4 @@
 - LANE REWEIGHT (first, 7 days): C mythology avg 319 / median 124 (6 shorts), B horror avg 414 / median 89 (6), A kings no data. No B/C reweight (noise + upload-path confound). 16:30 alternates Lane A and C (C >= 3x/week), 20:00 stays B. Re-decide 10 Dec. Logged in settings.lane_reweight_2026_12_03.
 - Analytics report (26 Nov..3 Dec): retention leaders Kumbhakarna 114%, Gandhari 77.5%, Ashwatthama 58.5%; Hanuman 46.3% with 4 subs (best subscriber driver this week).
 - Zapier calls: inspect x5, GET x4, get_report x1, Telegram x1.
+- 2026-12-03 16:31 IST: Kalanemi (wRg3woZ8gVg) public via publishAt; first comment posted 11:01Z ("क्या आपको ये कहानी पहले से पता थी? हाँ या ना 👇" + tease "आज रात: एक असुर जिसे न इंसान मार सकता था, न जानवर...", matches the user's Narasimha at 20:33). Ravana EP1 still 1 view, Talakadu 41. No further Telegram.
