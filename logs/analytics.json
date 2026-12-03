@@ -616,5 +616,99 @@
       "M4quC0oV4QE (Talakadu EP1, 71 s)": "processed, private, publishAt 2026-12-02T14:30Z",
       "wRg3woZ8gVg (Kalanemi EP2, 67 s)": "processed, private, publishAt 2026-12-03T11:00Z"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "run": "14:45",
+    "window": "2026-11-26..2026-12-03 (report lags; 30 Nov+ partial)",
+    "report_video_top": [
+      {
+        "id": "px8hqGs2QXI",
+        "topic": "Ashwatthama",
+        "views": 1301,
+        "avg_pct": 58.53,
+        "avg_dur_s": 31,
+        "subs": 1
+      },
+      {
+        "id": "DbpIBrPFvTQ",
+        "topic": "Kuldhara",
+        "views": 1236,
+        "avg_pct": 40.01,
+        "avg_dur_s": 21,
+        "subs": 1
+      },
+      {
+        "id": "eaG2TOjb03o",
+        "topic": "Hanuman",
+        "views": 1111,
+        "avg_pct": 46.32,
+        "avg_dur_s": 24,
+        "subs": 4
+      },
+      {
+        "id": "pzAP2an7AGI",
+        "topic": "Bhangarh",
+        "views": 1014,
+        "avg_pct": 51.66,
+        "avg_dur_s": 31,
+        "subs": 1
+      },
+      {
+        "id": "nv-MdlZE2Zc",
+        "topic": "Kumbhakarna",
+        "views": 788,
+        "avg_pct": 114.08,
+        "avg_dur_s": 114,
+        "subs": 1
+      },
+      {
+        "id": "flMB-JPMlhE",
+        "topic": "Yudhishthir",
+        "views": 328,
+        "avg_pct": 46.04,
+        "avg_dur_s": 24,
+        "subs": 1
+      },
+      {
+        "id": "IW6tCInly0Y",
+        "topic": "Gandhari",
+        "views": 209,
+        "avg_pct": 77.47,
+        "avg_dur_s": 43
+      },
+      {
+        "id": "FE55DJNlJ2U",
+        "topic": "Shaniwar Wada",
+        "views": 128,
+        "avg_pct": 54.08,
+        "avg_dur_s": 27
+      },
+      {
+        "id": "6B3sAwq3brA",
+        "topic": "Kaliya",
+        "views": 101,
+        "avg_pct": 44.47,
+        "avg_dur_s": 30
+      }
+    ],
+    "public_stats_14:50_IST": {
+      "nv-MdlZE2Zc (Kumbhakarna)": 2179,
+      "eaG2TOjb03o (Hanuman, user upload)": 1318,
+      "px8hqGs2QXI (Ashwatthama)": 1302,
+      "DbpIBrPFvTQ (Kuldhara, user upload)": 1257,
+      "FE55DJNlJ2U (Shaniwar)": 137,
+      "M4quC0oV4QE (Talakadu EP1, ~18.5 h)": 41,
+      "lfsYCiNkXhk (Ram)": 38,
+      "lrmUlmvfXdI (Roopkund)": 32,
+      "oDQHGID7SoE (Karna)": 19,
+      "q1y1BKCn4QI (Jatinga, ~42 h)": 4,
+      "4mlQtjLvcp4 (Ravana EP1, ~28 h)": 1,
+      "CpnV27oyfC8 (Karma Bai long 8:17)": 1
+    },
+    "scheduled": {
+      "wRg3woZ8gVg (Kalanemi EP2, 67 s)": "processed, private, publishAt 2026-12-03T11:00Z, in Ramayana playlist",
+      "5W1JtE7b2gM (Narasimha, 34 s, user upload 2 Dec 12:27Z)": "processed, private, publishAt 2026-12-03T15:03Z (20:33 IST)"
+    }
   }
 ]

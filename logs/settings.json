@@ -172,6 +172,17 @@
       "scheduled_publishAt": "2026-12-02T14:30:00Z",
       "duration_s": 70.9,
       "status": "verified 18:49 IST by the 18:45 run: processed, PT1M11S, private, publishAt 14:30Z; confirmed public 20:00 IST; first comment posted 14:30Z (UgypsadZli6HkAX66k94AaABAg)"
+    },
+    "2026-12-03 16:30": {
+      "lane": "mythology (C)",
+      "series": "अनकहा रामायण EP2",
+      "slug": "kalanemi",
+      "video_id": "wRg3woZ8gVg",
+      "made_in_chat": true,
+      "upload_by": "CHAT (Zapier upload + own-API publishAt)",
+      "scheduled_publishAt": "2026-12-03T11:00:00Z",
+      "duration_s": 66.4,
+      "status": "verified 14:50 IST by the 14:45 run: processed, PT1M7S, private, publishAt 11:00Z, already in Ramayana playlist"
     }
   },
   "voice_engine": "elevenlabs",
@@ -201,7 +212,9 @@
     "ramayana": "PLaQlNFDMLkcc",
     "shiva": "PLIhI3Ztc688g",
     "krishna_vishnu": "PLMA3gKa2CC9s",
-    "mahabharata": "PLX5-yEeFca54"
+    "mahabharata": "PLX5-yEeFca54",
+    "cursed_places": "PLVbl_FIFsGOM",
+    "bhakt_kathayein": "PLHcR7rSqGSbQ"
   },
   "pending_uploads": {},
   "short_length_s": [
@@ -331,5 +344,32 @@
       "rule": "cursed real place; Bhangarh/Kuldhara count as earlier eps for playlist"
     },
     "thumbnail": "thumb2.html style: series pill + EP badge top, max 3 words big at bottom, character big"
+  },
+  "lane_reweight_2026_12_03": {
+    "data_7d_public_views": {
+      "C_mythology_27Nov_2Dec": {
+        "Gandhari": 209,
+        "Yudhishthir": 328,
+        "Ram": 38,
+        "Hanuman": 1318,
+        "Karna": 19,
+        "Ravana": 1,
+        "avg": 319,
+        "median": 124
+      },
+      "B_horror": {
+        "Bhangarh": 1014,
+        "Kuldhara": 1257,
+        "Shaniwar": 137,
+        "Roopkund": 32,
+        "Jatinga": 4,
+        "Talakadu": 41,
+        "avg": 414,
+        "median": 89
+      },
+      "A_kings": "no public short yet (Kohinoor first)"
+    },
+    "decision": "No reweight between B and C: averages are within noise, each lane is carried by one hit, and the upload path (Zapier+API schedule vs user upload) is a bigger confound than the lane. Lane A gets its first data: 16:30 alternates A and C (C at least 3x/week), 20:00 stays B. Re-decide on 2026-12-10 with >=3 Lane A shorts.",
+    "next": "16:30 slot 2026-12-04 = Lane A if no prepared slot"
   }
 }
