@@ -183,6 +183,15 @@
       "scheduled_publishAt": "2026-12-03T11:00:00Z",
       "duration_s": 66.4,
       "status": "verified 14:50 IST by the 14:45 run: processed, PT1M7S, private, publishAt 11:00Z, already in Ramayana playlist; confirmed public 16:31 IST; first comment posted 11:01Z (Ugypfu5rVs4AE9ntzFV4AaABAg)"
+    },
+    "2026-12-03 20:00": {
+      "lane": "C (user's own pick)",
+      "slug": "narasimha-user",
+      "video_id": "5W1JtE7b2gM",
+      "upload_by": "USER (by hand, 2 Dec)",
+      "scheduled_publishAt": "2026-12-03T15:03:00Z",
+      "duration_s": 34,
+      "status": "verified 18:48 IST by the 18:45 run: processed, PT34S, private, publishAt 15:03Z (20:33 IST); added to Krishna & Vishnu playlist (PLMA3gKa2CC9s) 13:17Z. No new video made (14:45 run rule: no second evening video on top of the user's upload). Kohinoor still not on the channel."
     }
   },
   "voice_engine": "elevenlabs",
