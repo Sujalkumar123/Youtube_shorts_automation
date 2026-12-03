@@ -1,0 +1,125 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "एकादशी को चावल क्यों नहीं खाते? 😱",
+ "sources": [
+  "Padma Purana, Uttara Khanda (Utpanna Ekadashi: Mura demon, Ekadashi devi born from Vishnu)",
+  "Folk belief (Maharshi Medha, rice and barley) told as कहा जाता है",
+  "Utpanna Ekadashi 4 Dec 2026 (GaneshaSpeaks December 2026 calendar)"
+ ],
+ "lines": [
+  {
+   "text": "एकादशी को चावल क्यों नहीं खाते?",
+   "sp": "N",
+   "caps": "Ekadashi ko *chawal | kyun nahi khaate?",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "इसके पीछे है एक राक्षस, और एक देवी, जो विष्णु जी के शरीर से प्रकट हुई.",
+   "sp": "N",
+   "caps": "Ek *rakshas | aur ek *devi",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "सतयुग में, मुर नाम के राक्षस ने, देवताओं को स्वर्ग से भगा दिया.",
+   "sp": "N",
+   "caps": "Rakshas *Mur | devta *bhaage",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "विष्णु जी ने उससे हज़ारों साल युद्ध किया, और थककर एक गुफा में सो गए.",
+   "sp": "N",
+   "caps": "*Hazaaron saal | yuddh | gufa mein *so gaye",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "अब विष्णु सो रहा है! आज इसका अंत करूँगा!",
+   "sp": "MURA",
+   "caps": "Aaj iska *ant | karunga!",
+   "speed": 1.0,
+   "gap": 0.04
+  },
+  {
+   "text": "मुर ने तलवार उठाई. तभी विष्णु जी के शरीर से, एक तेज़ रोशनी निकली.",
+   "sp": "N",
+   "caps": "Talwaar uthaai | tabhi *roshni",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "और प्रकट हुई एक दिव्य कन्या. एक ही हुंकार से, उसने मुर को भस्म कर दिया.",
+   "sp": "N",
+   "caps": "Divya *kanya | Mur *bhasm",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "तुम एकादशी तिथि को प्रकट हुई हो. आज से तुम्हारा नाम एकादशी होगा.",
+   "sp": "VISHNU",
+   "caps": "Tumhara naam | *Ekadashi",
+   "speed": 1.0,
+   "gap": 0.04
+  },
+  {
+   "text": "पर चावल का क्या? कहा जाता है, महर्षि मेधा ने माँ शक्ति के क्रोध से बचने के लिए, शरीर त्याग दिया.",
+   "sp": "N",
+   "caps": "Maharshi *Medha | sharir *tyaag",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "उनका शरीर धरती में समा गया, और वहाँ उगे चावल और जौ. वो दिन था, एकादशी.",
+   "sp": "N",
+   "caps": "Ugey *chawal | aur *jau",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "इसीलिए माना जाता है, एकादशी पर चावल खाना, महर्षि के शरीर को खाने जैसा है.",
+   "sp": "N",
+   "caps": "Chawal = | maharshi ka *sharir",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "और आज, चार दिसंबर को है उत्पन्ना एकादशी. इसी दिन वो देवी प्रकट हुई थीं.",
+   "sp": "N",
+   "caps": "Aaj *4 December | *Utpanna Ekadashi",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "क्या आप एकादशी का व्रत रखते हैं? कमेंट में लिखो, जय श्री हरि.",
+   "sp": "N",
+   "caps": "Comment karo | *Jai Shri Hari",
+   "speed": 1.08,
+   "gap": 0.04
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "MURA": "x3I60lc1eeBSTsQ7sT6I",
+  "VISHNU": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1
+}
