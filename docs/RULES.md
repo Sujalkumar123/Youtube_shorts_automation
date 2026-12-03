@@ -209,3 +209,30 @@ Their hits (2-4M each) are 1:20-3:00 long, so length is NOT the limit. Every hit
 Our own data agrees: Kumbhakarna (100 s, paradox) = 65.6% stayed, 2,178 views; Roopkund (85 s, unknown name, calm first frame) = 40.9% stayed, 19 views.
 RULE: line 1 = famous name + contradiction, said within 1.5 s; frame 1 shows that character big; target Stayed-to-watch >= 60%.
 Also copy: recurring series (Episode 01, 02...) and community-tab polls after each story. Never copy their scripts, art or titles.
+
+## 0p. STOP own-API scheduling (3 Dec 2026 finding)
+
+Every short that our own unaudited OAuth project touched (videos.update with publishAt) got near-zero views:
+
+| Short | Views |
+|---|---|
+| Ram-Lakshman | 38 |
+| Shaniwar | 137 |
+| Karna | 24 |
+| Jatinga | 4 |
+| Ravana EP1 | 1 |
+| Talakadu EP1 | 41 |
+| Hanuman-croc | 2 |
+
+Shorts the user uploaded himself from the YouTube app did much better:
+
+| Short | Views |
+|---|---|
+| Hanuman | 1,321 |
+| Narasimha | 421 in ~1.5 h |
+| Roopkund | 32 (weak content) |
+
+Not proven, but the pattern is strong. Until a test says otherwise:
+- Do NOT call videos.update / videos.insert from our own API project.
+- Deliver the file + title + description + thumbnail via Telegram.
+- The user uploads and schedules from the YouTube app or Studio.
