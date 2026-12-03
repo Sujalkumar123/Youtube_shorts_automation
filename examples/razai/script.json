@@ -1,0 +1,118 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "भगवान को भी ठंड लगती है? 🥶",
+ "sources": [
+  "Vrindavan temples (e.g. Banke Bihari) winter seva: warm clothes, angithi, razai; summer phool bangla — widely reported temple practice",
+  "Pushtimarg (Vallabhacharya): Thakur ji served in bal-bhav, seasonal seva",
+  "Told as भाव/मान्यता, not as a miracle claim"
+ ],
+ "lines": [
+  {
+   "text": "क्या भगवान को भी ठंड लगती है?",
+   "sp": "N",
+   "caps": "Bhagwan ko bhi | *thand?",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "सर्दी आते ही, वृंदावन के मंदिरों में ठाकुर जी को रजाई ओढ़ाई जाती है.",
+   "sp": "N",
+   "caps": "Thakur ji ko | *razai",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "ऊनी कपड़े पहनाए जाते हैं, और पास में अंगीठी जलाई जाती है.",
+   "sp": "N",
+   "caps": "Garam *kapde | *Angithi",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "भोग में गोंद के लड्डू, और केसर वाला गरम दूध.",
+   "sp": "N",
+   "caps": "Gond ke *laddoo | kesar *doodh",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "अरे, ये तो पत्थर की मूर्ति है! इसे ठंड कैसे लगेगी?",
+   "sp": "SKEP",
+   "caps": "Ye toh *murti hai! | thand *kaise?",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "लेकिन भक्तों के लिए वो मूर्ति नहीं, नन्हे गोपाल हैं.",
+   "sp": "N",
+   "caps": "Murti *nahi | nanhe *Gopal",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "पुष्टिमार्ग में ठाकुर जी की सेवा, एक छोटे बच्चे की तरह होती है.",
+   "sp": "N",
+   "caps": "Ek chhote *bachche | ki tarah",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "सो जाओ मेरे लाला, बाहर बहुत ठंड है.",
+   "sp": "MAA",
+   "caps": "So jao *lala",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "जैसे माँ बच्चे को कंबल ओढ़ाती है, वैसे ही भक्त ठाकुर जी को ओढ़ाते हैं.",
+   "sp": "N",
+   "caps": "Jaise *maa | vaise *bhakt",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "और गर्मी में? चंदन का लेप, और फूलों का बंगला.",
+   "sp": "N",
+   "caps": "Garmi mein? | *Phool bangla",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "इसे कहते हैं भाव सेवा. ठंड लगे या ना लगे, प्रेम तो लगता है.",
+   "sp": "N",
+   "caps": "*Bhaav seva | *Prem toh lagta hai",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "क्या आपके घर में भी लड्डू गोपाल हैं? कमेंट में लिखो, जय श्री कृष्ण.",
+   "sp": "N",
+   "caps": "Laddoo *Gopal? | *Jai Shri Krishna",
+   "speed": 1.08,
+   "gap": 0.04
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "SKEP": "PboFIQ6kckfADmG3UQYF",
+  "MAA": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1
+}
