@@ -192,6 +192,16 @@
       "scheduled_publishAt": "2026-12-03T15:03:00Z",
       "duration_s": 34,
       "status": "verified 18:48 IST by the 18:45 run: processed, PT34S, private, publishAt 15:03Z (20:33 IST); added to Krishna & Vishnu playlist (PLMA3gKa2CC9s) 13:17Z. No new video made (14:45 run rule: no second evening video on top of the user's upload). Kohinoor still not on the channel. Confirmed public 20:36 IST (25 views at ~3 min); first comment posted 15:06Z (UgzVZqHDFRF_ZCOgXi54AaABAg)."
+    },
+    "2026-12-04 16:30": {
+      "lane": "seasonal (user's own pick, series त्योहार का रहस्य)",
+      "slug": "razai",
+      "video_id": "w4xpqGI3Ofo",
+      "upload_by": "USER (by hand, made in chat 3 Dec night)",
+      "scheduled_publishAt": "2026-12-04T11:03:00Z",
+      "duration_s": 40,
+      "title": "भगवान को भी ठंड लगती है? 🥶 #shorts",
+      "status": "verified 14:50 IST by the 14:45 run: processed, PT40S, private, publishAt 11:03Z (16:33 IST). No new video made."
     }
   },
   "voice_engine": "elevenlabs",
@@ -380,5 +390,9 @@
     },
     "decision": "No reweight between B and C: averages are within noise, each lane is carried by one hit, and the upload path (Zapier+API schedule vs user upload) is a bigger confound than the lane. Lane A gets its first data: 16:30 alternates A and C (C at least 3x/week), 20:00 stays B. Re-decide on 2026-12-10 with >=3 Lane A shorts.",
     "next": "16:30 slot 2026-12-04 = Lane A if no prepared slot"
+  },
+  "upload_path_test_2026_12_04": {
+    "result": "USER upload wins: Narasimha 5W1JtE7b2gM 1,347 views at ~18 h vs Kalanemi wRg3woZ8gVg (Zapier upload + own-API publishAt) 3 views at ~22 h",
+    "decision": "RULES 0p stands: never upload via Zapier/own API; deliver the file on Telegram and the user uploads."
   }
 }

@@ -1,714 +1,818 @@
 [
-  {
-    "date": "2026-11-25",
-    "range": "2026-11-20..24",
-    "rows": [
-      {
-        "id": "TYtIlrzNMhM",
-        "topic": "Govardhan",
-        "views": 699,
-        "avg_pct": 59.9
-      },
-      {
-        "id": "QmWmgymDXBU",
-        "topic": "Trishul",
-        "views": 360,
-        "avg_pct": 47.8
-      },
-      {
-        "id": "WZL7iiv6jno",
-        "topic": "Tripura",
-        "views": 174,
-        "avg_pct": 44.8
-      },
-      {
-        "id": "lCaaC-I7PM8",
-        "topic": "Ravana name",
-        "views": 53,
-        "avg_pct": 65.6
-      },
-      {
-        "id": "A_kloXXdkZc",
-        "topic": "Hanuman",
-        "views": 48,
-        "avg_pct": 43.9
-      },
-      {
-        "id": "wpOev47bmls",
-        "topic": "Aruna",
-        "views": 39,
-        "avg_pct": 58.6
-      },
-      {
-        "id": "fNmMlvHxxBk",
-        "topic": "Vishnu eye",
-        "views": 29,
-        "avg_pct": 37.2
-      },
-      {
-        "id": "HfmVAtqrlrg",
-        "topic": "Matsya",
-        "views": 14,
-        "avg_pct": 49.9
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "range": "2026-11-19..26 (Analytics API latency: Kumbhakarna not in report yet)",
-    "rows": [
-      {
-        "id": "TYtIlrzNMhM",
-        "topic": "Govardhan",
-        "views": 747,
-        "avg_pct": 60.6,
-        "likes": 24
-      },
-      {
-        "id": "QmWmgymDXBU",
-        "topic": "Trishul",
-        "views": 364,
-        "avg_pct": 47.8,
-        "likes": 13
-      },
-      {
-        "id": "XNNllvIfBE0",
-        "topic": "Nandi",
-        "views": 214,
-        "avg_pct": 49.9,
-        "likes": 17,
-        "subs": 1
-      },
-      {
-        "id": "WZL7iiv6jno",
-        "topic": "Tripura",
-        "views": 174,
-        "avg_pct": 44.8
-      },
-      {
-        "id": "lCaaC-I7PM8",
-        "topic": "Ravana name",
-        "views": 93,
-        "avg_pct": 64.7
-      },
-      {
-        "id": "A_kloXXdkZc",
-        "topic": "Hanuman",
-        "views": 64,
-        "avg_pct": 48.2
-      },
-      {
-        "id": "wpOev47bmls",
-        "topic": "Aruna",
-        "views": 39,
-        "avg_pct": 58.6
-      },
-      {
-        "id": "fNmMlvHxxBk",
-        "topic": "Vishnu eye",
-        "views": 32,
-        "avg_pct": 35.7
-      },
-      {
-        "id": "0y5I88DFP-A",
-        "topic": "Kartikeya",
-        "views": 18,
-        "avg_pct": 36.2
-      },
-      {
-        "id": "HfmVAtqrlrg",
-        "topic": "Matsya",
-        "views": 17,
-        "avg_pct": 58.3
-      },
-      {
-        "id": "rL-Vbjx9aQk",
-        "topic": "Barbarik",
-        "views": 6,
-        "avg_pct": 10.8
-      }
-    ],
-    "public_stats": {
-      "nv-MdlZE2Zc (Kumbhakarna, RULES.md format, 25 Nov)": {
-        "views": 1372,
-        "likes": 40
-      }
-    }
-  },
-  {
-    "date": "2026-11-27",
-    "range": "2026-11-20..27 (Analytics latency: Kumbhakarna/Ashwatthama not in report yet)",
-    "rows": [
-      {
-        "id": "TYtIlrzNMhM",
-        "topic": "Govardhan",
-        "views": 750,
-        "avg_pct": 60.3,
-        "likes": 24
-      },
-      {
-        "id": "QmWmgymDXBU",
-        "topic": "Trishul",
-        "views": 368,
-        "avg_pct": 54.7,
-        "likes": 13
-      },
-      {
-        "id": "XNNllvIfBE0",
-        "topic": "Nandi",
-        "views": 218,
-        "avg_pct": 51.1,
-        "likes": 18,
-        "subs": 1
-      },
-      {
-        "id": "WZL7iiv6jno",
-        "topic": "Tripura",
-        "views": 176,
-        "avg_pct": 45.4
-      },
-      {
-        "id": "lCaaC-I7PM8",
-        "topic": "Ravana name",
-        "views": 105,
-        "avg_pct": 61.1
-      },
-      {
-        "id": "A_kloXXdkZc",
-        "topic": "Hanuman",
-        "views": 69,
-        "avg_pct": 47.7
-      },
-      {
-        "id": "wpOev47bmls",
-        "topic": "Aruna",
-        "views": 41,
-        "avg_pct": 56.3
-      },
-      {
-        "id": "0y5I88DFP-A",
-        "topic": "Kartikeya",
-        "views": 35,
-        "avg_pct": 38.6
-      },
-      {
-        "id": "fNmMlvHxxBk",
-        "topic": "Vishnu eye",
-        "views": 33,
-        "avg_pct": 34.7
-      },
-      {
-        "id": "HfmVAtqrlrg",
-        "topic": "Matsya",
-        "views": 21,
-        "avg_pct": 57.5
-      },
-      {
-        "id": "rL-Vbjx9aQk",
-        "topic": "Barbarik",
-        "views": 17,
-        "avg_pct": 45.3
-      },
-      {
-        "id": "6B3sAwq3brA",
-        "topic": "Kaliya",
-        "views": 11,
-        "avg_pct": 20.0
-      },
-      {
-        "id": "MDydvRkZkBw",
-        "topic": "Sudama",
-        "views": 7,
-        "avg_pct": 38.2
-      }
-    ],
-    "public_stats": {
-      "nv-MdlZE2Zc (Kumbhakarna, 25 Nov)": {
-        "views": 1754,
-        "likes": 53
-      },
-      "px8hqGs2QXI (Ashwatthama, 26 Nov)": {
-        "views": 1283,
-        "likes": 33
-      }
-    }
-  },
-  {
-    "date": "2026-11-28",
-    "run": "14:45",
-    "report_range": "2026-11-21..2026-11-28 (Analytics lags; Gandhari/Bhangarh/Ashwatthama not in report yet)",
-    "top": [
-      {
-        "id": "nv-MdlZE2Zc",
-        "topic": "Kumbhakarna",
-        "views": 1390,
-        "avg_pct": 58.15,
-        "likes": 39,
-        "subs": 2
-      },
-      {
-        "id": "TYtIlrzNMhM",
-        "topic": "Govardhan",
-        "views": 751,
-        "avg_pct": 60.18
-      },
-      {
-        "id": "QmWmgymDXBU",
-        "topic": "Trishul",
-        "views": 368,
-        "avg_pct": 54.66
-      },
-      {
-        "id": "XNNllvIfBE0",
-        "topic": "Nandi",
-        "views": 222,
-        "avg_pct": 50.88
-      },
-      {
-        "id": "lCaaC-I7PM8",
-        "topic": "Ravana name",
-        "views": 105,
-        "avg_pct": 61.12
-      },
-      {
-        "id": "6B3sAwq3brA",
-        "topic": "Kaliya",
-        "views": 89,
-        "avg_pct": 40.89
-      }
-    ],
-    "public_stats": {
-      "nv-MdlZE2Zc (Kumbhakarna, 25 Nov)": {
-        "views": 2076,
-        "likes": 55
-      },
-      "px8hqGs2QXI (Ashwatthama, 26 Nov)": {
-        "views": 1289,
-        "likes": 33
-      },
-      "IW6tCInly0Y (Gandhari, 27 Nov 16:30)": {
-        "views": 168,
-        "likes": 6
-      },
-      "pzAP2an7AGI (Bhangarh re-upload, 27 Nov 20:15)": {
-        "views": 846,
-        "likes": 12
-      }
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "run": "14:45",
-    "range": "2026-11-22..2026-11-29 (report lags 2-3 days)",
-    "videos": [
-      {
-        "id": "nv-MdlZE2Zc",
-        "topic": "Kumbhakarna",
-        "len_s": 100,
-        "views": 1770,
-        "avg_pct": 81.09,
-        "avg_dur_s": 81,
-        "likes": 50,
-        "subs": 2
-      },
-      {
-        "id": "px8hqGs2QXI",
-        "topic": "Ashwatthama",
-        "len_s": 54,
-        "views": 1285,
-        "avg_pct": 58.64,
-        "avg_dur_s": 31,
-        "likes": 33,
-        "subs": 1
-      },
-      {
-        "id": "TYtIlrzNMhM",
-        "topic": "Govardhan",
-        "views": 228,
-        "avg_pct": 64.01
-      },
-      {
-        "id": "XNNllvIfBE0",
-        "topic": "Nandi",
-        "views": 225,
-        "avg_pct": 50.33
-      },
-      {
-        "id": "6B3sAwq3brA",
-        "topic": "Kaliya",
-        "views": 186,
-        "avg_pct": 43.36
-      }
-    ],
-    "public_stats_14:50_IST": {
-      "nv-MdlZE2Zc": 2153,
-      "px8hqGs2QXI": 1297,
-      "DbpIBrPFvTQ (Kuldhara)": 1195,
-      "pzAP2an7AGI (Bhangarh, 1920x1080)": 949,
-      "flMB-JPMlhE (Yudhishthir)": 319,
-      "IW6tCInly0Y (Gandhari)": 201
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "run": "14:45",
-    "range": "2026-11-23..2026-11-30 (report lags 2-3 days; 28-29 Nov uploads not in it yet)",
-    "videos": [
-      {
-        "id": "nv-MdlZE2Zc",
-        "topic": "Kumbhakarna",
-        "len_s": 100,
-        "views": 2082,
-        "avg_pct": 79.07,
-        "avg_dur_s": 79,
-        "likes": 55,
-        "subs": 3
-      },
-      {
-        "id": "px8hqGs2QXI",
-        "topic": "Ashwatthama",
-        "len_s": 54,
-        "views": 1290,
-        "avg_pct": 58.62,
-        "avg_dur_s": 31,
-        "likes": 33,
-        "subs": 1
-      },
-      {
-        "id": "pzAP2an7AGI",
-        "topic": "Bhangarh",
-        "len_s": 61,
-        "views": 865,
-        "avg_pct": 50.89,
-        "avg_dur_s": 31,
-        "likes": 12,
-        "subs": 1
-      },
-      {
-        "id": "XNNllvIfBE0",
-        "topic": "Nandi",
-        "views": 225,
-        "avg_pct": 50.33,
-        "avg_dur_s": 36
-      },
-      {
-        "id": "6B3sAwq3brA",
-        "topic": "Kaliya",
-        "views": 186,
-        "avg_pct": 43.36,
-        "avg_dur_s": 29
-      },
-      {
-        "id": "IW6tCInly0Y",
-        "topic": "Gandhari",
-        "len_s": 56,
-        "views": 168,
-        "avg_pct": 81.7,
-        "avg_dur_s": 45,
-        "likes": 6,
-        "subs": 0
-      },
-      {
-        "id": "lCaaC-I7PM8",
-        "topic": "Ravana name",
-        "views": 55,
-        "avg_pct": 54.3
-      },
-      {
-        "id": "TYtIlrzNMhM",
-        "topic": "Govardhan",
-        "views": 53,
-        "avg_pct": 62.39
-      },
-      {
-        "id": "0y5I88DFP-A",
-        "topic": "Kartikeya",
-        "views": 52,
-        "avg_pct": 38.59
-      },
-      {
-        "id": "rL-Vbjx9aQk",
-        "topic": "Barbarik",
-        "views": 46,
-        "avg_pct": 36.73
-      },
-      {
-        "id": "MDydvRkZkBw",
-        "topic": "Sudama",
-        "views": 24,
-        "avg_pct": 45.74
-      }
-    ],
-    "public_stats_14:50_IST": {
-      "nv-MdlZE2Zc (Kumbhakarna)": 2172,
-      "px8hqGs2QXI (Ashwatthama)": 1298,
-      "DbpIBrPFvTQ (Kuldhara)": 1215,
-      "pzAP2an7AGI (Bhangarh, 1920x1080)": 1004,
-      "flMB-JPMlhE (Yudhishthir)": 327,
-      "IW6tCInly0Y (Gandhari)": 209,
-      "FE55DJNlJ2U (Shaniwar Wada, 51 s)": 122,
-      "lfsYCiNkXhk (Ram, 89 s)": 20
-    }
-  },
-  {
-    "date": "2026-12-01",
-    "run": "14:45",
-    "range": "2026-11-24..2026-12-01 (report lags 2-3 days; 29 Nov+ uploads not in it yet)",
-    "videos": [
-      {
-        "id": "nv-MdlZE2Zc",
-        "topic": "Kumbhakarna",
-        "len_s": 100,
-        "views": 2155,
-        "avg_pct": 78.3,
-        "avg_dur_s": 78,
-        "likes": 56,
-        "subs": 3
-      },
-      {
-        "id": "px8hqGs2QXI",
-        "topic": "Ashwatthama",
-        "len_s": 54,
-        "views": 1298,
-        "avg_pct": 58.53,
-        "avg_dur_s": 31,
-        "likes": 32,
-        "subs": 1
-      },
-      {
-        "id": "DbpIBrPFvTQ",
-        "topic": "Kuldhara",
-        "len_s": 54,
-        "views": 1197,
-        "avg_pct": 39.89,
-        "avg_dur_s": 21,
-        "likes": 6,
-        "subs": 1
-      },
-      {
-        "id": "pzAP2an7AGI",
-        "topic": "Bhangarh",
-        "len_s": 61,
-        "views": 958,
-        "avg_pct": 51.03,
-        "avg_dur_s": 31,
-        "likes": 12,
-        "subs": 1
-      },
-      {
-        "id": "flMB-JPMlhE",
-        "topic": "Yudhishthir",
-        "len_s": 53,
-        "views": 322,
-        "avg_pct": 45.43,
-        "avg_dur_s": 24,
-        "likes": 10,
-        "subs": 1
-      },
-      {
-        "id": "IW6tCInly0Y",
-        "topic": "Gandhari",
-        "len_s": 56,
-        "views": 202,
-        "avg_pct": 77.09,
-        "avg_dur_s": 43,
-        "likes": 7,
-        "subs": 0
-      },
-      {
-        "id": "6B3sAwq3brA",
-        "topic": "Kaliya",
-        "views": 189,
-        "avg_pct": 42.98
-      }
-    ],
-    "public_stats_14:48_IST": {
-      "nv-MdlZE2Zc (Kumbhakarna)": 2178,
-      "px8hqGs2QXI (Ashwatthama)": 1301,
-      "DbpIBrPFvTQ (Kuldhara)": 1233,
-      "eaG2TOjb03o (Hanuman, 52 s, user upload, ~27 h)": 1102,
-      "pzAP2an7AGI (Bhangarh)": 1013,
-      "flMB-JPMlhE (Yudhishthir)": 328,
-      "IW6tCInly0Y (Gandhari)": 209,
-      "FE55DJNlJ2U (Shaniwar Wada, 51 s)": 128,
-      "lfsYCiNkXhk (Ram, 89 s)": 37,
-      "lrmUlmvfXdI (Roopkund, 85 s, user upload, ~23.5 h)": 19
-    },
-    "scheduled_today": {
-      "oDQHGID7SoE (Karna, 92 s LONG)": "processed, private, publishAt 11:00Z",
-      "q1y1BKCn4QI (Jatinga, 52 s SHORT)": "processed, private, publishAt 14:30Z"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "run": "14:45",
-    "range": "2026-11-25..2026-12-02 (report lags; 30 Nov+ uploads not in it)",
-    "videos": [
-      {
-        "id": "nv-MdlZE2Zc",
-        "topic": "Kumbhakarna",
-        "views": 2173,
-        "avg_pct": 78.1,
-        "avg_dur_s": 78,
-        "likes": 56,
-        "subs": 3
-      },
-      {
-        "id": "px8hqGs2QXI",
-        "topic": "Ashwatthama",
-        "views": 1298,
-        "avg_pct": 58.53,
-        "avg_dur_s": 31
-      },
-      {
-        "id": "DbpIBrPFvTQ",
-        "topic": "Kuldhara",
-        "views": 1220,
-        "avg_pct": 39.96,
-        "avg_dur_s": 21
-      },
-      {
-        "id": "pzAP2an7AGI",
-        "topic": "Bhangarh",
-        "views": 1007,
-        "avg_pct": 51.88,
-        "avg_dur_s": 31
-      },
-      {
-        "id": "flMB-JPMlhE",
-        "topic": "Yudhishthir",
-        "views": 329,
-        "avg_pct": 46.04
-      },
-      {
-        "id": "IW6tCInly0Y",
-        "topic": "Gandhari",
-        "views": 209,
-        "avg_pct": 77.47
-      },
-      {
-        "id": "FE55DJNlJ2U",
-        "topic": "Shaniwar Wada",
-        "views": 122,
-        "avg_pct": 51.9
-      },
-      {
-        "id": "lfsYCiNkXhk",
-        "topic": "Ram",
-        "views": 20,
-        "avg_pct": 48.9,
-        "avg_dur_s": 43
-      }
-    ],
-    "public_stats_14:50_IST": {
-      "nv-MdlZE2Zc (Kumbhakarna)": 2179,
-      "px8hqGs2QXI (Ashwatthama)": 1302,
-      "DbpIBrPFvTQ (Kuldhara)": 1252,
-      "eaG2TOjb03o (Hanuman, 52 s SHORT)": 1205,
-      "FE55DJNlJ2U (Shaniwar, 51 s SHORT)": 136,
-      "lfsYCiNkXhk (Ram, 89 s LONG)": 38,
-      "lrmUlmvfXdI (Roopkund, 85 s LONG)": 31,
-      "oDQHGID7SoE (Karna, 92 s LONG, ~27 h)": 18,
-      "q1y1BKCn4QI (Jatinga, 52 s SHORT, ~18 h)": 1
-    },
-    "scheduled": {
-      "4mlQtjLvcp4 (Ravana EP1, 67 s)": "processed, private, publishAt 2026-12-02T11:00Z",
-      "M4quC0oV4QE (Talakadu EP1, 71 s)": "processed, private, publishAt 2026-12-02T14:30Z",
-      "wRg3woZ8gVg (Kalanemi EP2, 67 s)": "processed, private, publishAt 2026-12-03T11:00Z"
-    }
-  },
-  {
-    "date": "2026-12-03",
-    "run": "14:45",
-    "window": "2026-11-26..2026-12-03 (report lags; 30 Nov+ partial)",
-    "report_video_top": [
-      {
-        "id": "px8hqGs2QXI",
-        "topic": "Ashwatthama",
-        "views": 1301,
-        "avg_pct": 58.53,
-        "avg_dur_s": 31,
-        "subs": 1
-      },
-      {
-        "id": "DbpIBrPFvTQ",
-        "topic": "Kuldhara",
-        "views": 1236,
-        "avg_pct": 40.01,
-        "avg_dur_s": 21,
-        "subs": 1
-      },
-      {
-        "id": "eaG2TOjb03o",
-        "topic": "Hanuman",
-        "views": 1111,
-        "avg_pct": 46.32,
-        "avg_dur_s": 24,
-        "subs": 4
-      },
-      {
-        "id": "pzAP2an7AGI",
-        "topic": "Bhangarh",
-        "views": 1014,
-        "avg_pct": 51.66,
-        "avg_dur_s": 31,
-        "subs": 1
-      },
-      {
-        "id": "nv-MdlZE2Zc",
-        "topic": "Kumbhakarna",
-        "views": 788,
-        "avg_pct": 114.08,
-        "avg_dur_s": 114,
-        "subs": 1
-      },
-      {
-        "id": "flMB-JPMlhE",
-        "topic": "Yudhishthir",
-        "views": 328,
-        "avg_pct": 46.04,
-        "avg_dur_s": 24,
-        "subs": 1
-      },
-      {
-        "id": "IW6tCInly0Y",
-        "topic": "Gandhari",
-        "views": 209,
-        "avg_pct": 77.47,
-        "avg_dur_s": 43
-      },
-      {
-        "id": "FE55DJNlJ2U",
-        "topic": "Shaniwar Wada",
-        "views": 128,
-        "avg_pct": 54.08,
-        "avg_dur_s": 27
-      },
-      {
-        "id": "6B3sAwq3brA",
-        "topic": "Kaliya",
-        "views": 101,
-        "avg_pct": 44.47,
-        "avg_dur_s": 30
-      }
-    ],
-    "public_stats_14:50_IST": {
-      "nv-MdlZE2Zc (Kumbhakarna)": 2179,
-      "eaG2TOjb03o (Hanuman, user upload)": 1318,
-      "px8hqGs2QXI (Ashwatthama)": 1302,
-      "DbpIBrPFvTQ (Kuldhara, user upload)": 1257,
-      "FE55DJNlJ2U (Shaniwar)": 137,
-      "M4quC0oV4QE (Talakadu EP1, ~18.5 h)": 41,
-      "lfsYCiNkXhk (Ram)": 38,
-      "lrmUlmvfXdI (Roopkund)": 32,
-      "oDQHGID7SoE (Karna)": 19,
-      "q1y1BKCn4QI (Jatinga, ~42 h)": 4,
-      "4mlQtjLvcp4 (Ravana EP1, ~28 h)": 1,
-      "CpnV27oyfC8 (Karma Bai long 8:17)": 1
-    },
-    "scheduled": {
-      "wRg3woZ8gVg (Kalanemi EP2, 67 s)": "processed, private, publishAt 2026-12-03T11:00Z, in Ramayana playlist",
-      "5W1JtE7b2gM (Narasimha, 34 s, user upload 2 Dec 12:27Z)": "processed, private, publishAt 2026-12-03T15:03Z (20:33 IST)"
-    }
+ {
+  "date": "2026-11-25",
+  "range": "2026-11-20..24",
+  "rows": [
+   {
+    "id": "TYtIlrzNMhM",
+    "topic": "Govardhan",
+    "views": 699,
+    "avg_pct": 59.9
+   },
+   {
+    "id": "QmWmgymDXBU",
+    "topic": "Trishul",
+    "views": 360,
+    "avg_pct": 47.8
+   },
+   {
+    "id": "WZL7iiv6jno",
+    "topic": "Tripura",
+    "views": 174,
+    "avg_pct": 44.8
+   },
+   {
+    "id": "lCaaC-I7PM8",
+    "topic": "Ravana name",
+    "views": 53,
+    "avg_pct": 65.6
+   },
+   {
+    "id": "A_kloXXdkZc",
+    "topic": "Hanuman",
+    "views": 48,
+    "avg_pct": 43.9
+   },
+   {
+    "id": "wpOev47bmls",
+    "topic": "Aruna",
+    "views": 39,
+    "avg_pct": 58.6
+   },
+   {
+    "id": "fNmMlvHxxBk",
+    "topic": "Vishnu eye",
+    "views": 29,
+    "avg_pct": 37.2
+   },
+   {
+    "id": "HfmVAtqrlrg",
+    "topic": "Matsya",
+    "views": 14,
+    "avg_pct": 49.9
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "range": "2026-11-19..26 (Analytics API latency: Kumbhakarna not in report yet)",
+  "rows": [
+   {
+    "id": "TYtIlrzNMhM",
+    "topic": "Govardhan",
+    "views": 747,
+    "avg_pct": 60.6,
+    "likes": 24
+   },
+   {
+    "id": "QmWmgymDXBU",
+    "topic": "Trishul",
+    "views": 364,
+    "avg_pct": 47.8,
+    "likes": 13
+   },
+   {
+    "id": "XNNllvIfBE0",
+    "topic": "Nandi",
+    "views": 214,
+    "avg_pct": 49.9,
+    "likes": 17,
+    "subs": 1
+   },
+   {
+    "id": "WZL7iiv6jno",
+    "topic": "Tripura",
+    "views": 174,
+    "avg_pct": 44.8
+   },
+   {
+    "id": "lCaaC-I7PM8",
+    "topic": "Ravana name",
+    "views": 93,
+    "avg_pct": 64.7
+   },
+   {
+    "id": "A_kloXXdkZc",
+    "topic": "Hanuman",
+    "views": 64,
+    "avg_pct": 48.2
+   },
+   {
+    "id": "wpOev47bmls",
+    "topic": "Aruna",
+    "views": 39,
+    "avg_pct": 58.6
+   },
+   {
+    "id": "fNmMlvHxxBk",
+    "topic": "Vishnu eye",
+    "views": 32,
+    "avg_pct": 35.7
+   },
+   {
+    "id": "0y5I88DFP-A",
+    "topic": "Kartikeya",
+    "views": 18,
+    "avg_pct": 36.2
+   },
+   {
+    "id": "HfmVAtqrlrg",
+    "topic": "Matsya",
+    "views": 17,
+    "avg_pct": 58.3
+   },
+   {
+    "id": "rL-Vbjx9aQk",
+    "topic": "Barbarik",
+    "views": 6,
+    "avg_pct": 10.8
+   }
+  ],
+  "public_stats": {
+   "nv-MdlZE2Zc (Kumbhakarna, RULES.md format, 25 Nov)": {
+    "views": 1372,
+    "likes": 40
+   }
   }
+ },
+ {
+  "date": "2026-11-27",
+  "range": "2026-11-20..27 (Analytics latency: Kumbhakarna/Ashwatthama not in report yet)",
+  "rows": [
+   {
+    "id": "TYtIlrzNMhM",
+    "topic": "Govardhan",
+    "views": 750,
+    "avg_pct": 60.3,
+    "likes": 24
+   },
+   {
+    "id": "QmWmgymDXBU",
+    "topic": "Trishul",
+    "views": 368,
+    "avg_pct": 54.7,
+    "likes": 13
+   },
+   {
+    "id": "XNNllvIfBE0",
+    "topic": "Nandi",
+    "views": 218,
+    "avg_pct": 51.1,
+    "likes": 18,
+    "subs": 1
+   },
+   {
+    "id": "WZL7iiv6jno",
+    "topic": "Tripura",
+    "views": 176,
+    "avg_pct": 45.4
+   },
+   {
+    "id": "lCaaC-I7PM8",
+    "topic": "Ravana name",
+    "views": 105,
+    "avg_pct": 61.1
+   },
+   {
+    "id": "A_kloXXdkZc",
+    "topic": "Hanuman",
+    "views": 69,
+    "avg_pct": 47.7
+   },
+   {
+    "id": "wpOev47bmls",
+    "topic": "Aruna",
+    "views": 41,
+    "avg_pct": 56.3
+   },
+   {
+    "id": "0y5I88DFP-A",
+    "topic": "Kartikeya",
+    "views": 35,
+    "avg_pct": 38.6
+   },
+   {
+    "id": "fNmMlvHxxBk",
+    "topic": "Vishnu eye",
+    "views": 33,
+    "avg_pct": 34.7
+   },
+   {
+    "id": "HfmVAtqrlrg",
+    "topic": "Matsya",
+    "views": 21,
+    "avg_pct": 57.5
+   },
+   {
+    "id": "rL-Vbjx9aQk",
+    "topic": "Barbarik",
+    "views": 17,
+    "avg_pct": 45.3
+   },
+   {
+    "id": "6B3sAwq3brA",
+    "topic": "Kaliya",
+    "views": 11,
+    "avg_pct": 20.0
+   },
+   {
+    "id": "MDydvRkZkBw",
+    "topic": "Sudama",
+    "views": 7,
+    "avg_pct": 38.2
+   }
+  ],
+  "public_stats": {
+   "nv-MdlZE2Zc (Kumbhakarna, 25 Nov)": {
+    "views": 1754,
+    "likes": 53
+   },
+   "px8hqGs2QXI (Ashwatthama, 26 Nov)": {
+    "views": 1283,
+    "likes": 33
+   }
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "run": "14:45",
+  "report_range": "2026-11-21..2026-11-28 (Analytics lags; Gandhari/Bhangarh/Ashwatthama not in report yet)",
+  "top": [
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "views": 1390,
+    "avg_pct": 58.15,
+    "likes": 39,
+    "subs": 2
+   },
+   {
+    "id": "TYtIlrzNMhM",
+    "topic": "Govardhan",
+    "views": 751,
+    "avg_pct": 60.18
+   },
+   {
+    "id": "QmWmgymDXBU",
+    "topic": "Trishul",
+    "views": 368,
+    "avg_pct": 54.66
+   },
+   {
+    "id": "XNNllvIfBE0",
+    "topic": "Nandi",
+    "views": 222,
+    "avg_pct": 50.88
+   },
+   {
+    "id": "lCaaC-I7PM8",
+    "topic": "Ravana name",
+    "views": 105,
+    "avg_pct": 61.12
+   },
+   {
+    "id": "6B3sAwq3brA",
+    "topic": "Kaliya",
+    "views": 89,
+    "avg_pct": 40.89
+   }
+  ],
+  "public_stats": {
+   "nv-MdlZE2Zc (Kumbhakarna, 25 Nov)": {
+    "views": 2076,
+    "likes": 55
+   },
+   "px8hqGs2QXI (Ashwatthama, 26 Nov)": {
+    "views": 1289,
+    "likes": 33
+   },
+   "IW6tCInly0Y (Gandhari, 27 Nov 16:30)": {
+    "views": 168,
+    "likes": 6
+   },
+   "pzAP2an7AGI (Bhangarh re-upload, 27 Nov 20:15)": {
+    "views": 846,
+    "likes": 12
+   }
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "run": "14:45",
+  "range": "2026-11-22..2026-11-29 (report lags 2-3 days)",
+  "videos": [
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "len_s": 100,
+    "views": 1770,
+    "avg_pct": 81.09,
+    "avg_dur_s": 81,
+    "likes": 50,
+    "subs": 2
+   },
+   {
+    "id": "px8hqGs2QXI",
+    "topic": "Ashwatthama",
+    "len_s": 54,
+    "views": 1285,
+    "avg_pct": 58.64,
+    "avg_dur_s": 31,
+    "likes": 33,
+    "subs": 1
+   },
+   {
+    "id": "TYtIlrzNMhM",
+    "topic": "Govardhan",
+    "views": 228,
+    "avg_pct": 64.01
+   },
+   {
+    "id": "XNNllvIfBE0",
+    "topic": "Nandi",
+    "views": 225,
+    "avg_pct": 50.33
+   },
+   {
+    "id": "6B3sAwq3brA",
+    "topic": "Kaliya",
+    "views": 186,
+    "avg_pct": 43.36
+   }
+  ],
+  "public_stats_14:50_IST": {
+   "nv-MdlZE2Zc": 2153,
+   "px8hqGs2QXI": 1297,
+   "DbpIBrPFvTQ (Kuldhara)": 1195,
+   "pzAP2an7AGI (Bhangarh, 1920x1080)": 949,
+   "flMB-JPMlhE (Yudhishthir)": 319,
+   "IW6tCInly0Y (Gandhari)": 201
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "run": "14:45",
+  "range": "2026-11-23..2026-11-30 (report lags 2-3 days; 28-29 Nov uploads not in it yet)",
+  "videos": [
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "len_s": 100,
+    "views": 2082,
+    "avg_pct": 79.07,
+    "avg_dur_s": 79,
+    "likes": 55,
+    "subs": 3
+   },
+   {
+    "id": "px8hqGs2QXI",
+    "topic": "Ashwatthama",
+    "len_s": 54,
+    "views": 1290,
+    "avg_pct": 58.62,
+    "avg_dur_s": 31,
+    "likes": 33,
+    "subs": 1
+   },
+   {
+    "id": "pzAP2an7AGI",
+    "topic": "Bhangarh",
+    "len_s": 61,
+    "views": 865,
+    "avg_pct": 50.89,
+    "avg_dur_s": 31,
+    "likes": 12,
+    "subs": 1
+   },
+   {
+    "id": "XNNllvIfBE0",
+    "topic": "Nandi",
+    "views": 225,
+    "avg_pct": 50.33,
+    "avg_dur_s": 36
+   },
+   {
+    "id": "6B3sAwq3brA",
+    "topic": "Kaliya",
+    "views": 186,
+    "avg_pct": 43.36,
+    "avg_dur_s": 29
+   },
+   {
+    "id": "IW6tCInly0Y",
+    "topic": "Gandhari",
+    "len_s": 56,
+    "views": 168,
+    "avg_pct": 81.7,
+    "avg_dur_s": 45,
+    "likes": 6,
+    "subs": 0
+   },
+   {
+    "id": "lCaaC-I7PM8",
+    "topic": "Ravana name",
+    "views": 55,
+    "avg_pct": 54.3
+   },
+   {
+    "id": "TYtIlrzNMhM",
+    "topic": "Govardhan",
+    "views": 53,
+    "avg_pct": 62.39
+   },
+   {
+    "id": "0y5I88DFP-A",
+    "topic": "Kartikeya",
+    "views": 52,
+    "avg_pct": 38.59
+   },
+   {
+    "id": "rL-Vbjx9aQk",
+    "topic": "Barbarik",
+    "views": 46,
+    "avg_pct": 36.73
+   },
+   {
+    "id": "MDydvRkZkBw",
+    "topic": "Sudama",
+    "views": 24,
+    "avg_pct": 45.74
+   }
+  ],
+  "public_stats_14:50_IST": {
+   "nv-MdlZE2Zc (Kumbhakarna)": 2172,
+   "px8hqGs2QXI (Ashwatthama)": 1298,
+   "DbpIBrPFvTQ (Kuldhara)": 1215,
+   "pzAP2an7AGI (Bhangarh, 1920x1080)": 1004,
+   "flMB-JPMlhE (Yudhishthir)": 327,
+   "IW6tCInly0Y (Gandhari)": 209,
+   "FE55DJNlJ2U (Shaniwar Wada, 51 s)": 122,
+   "lfsYCiNkXhk (Ram, 89 s)": 20
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "run": "14:45",
+  "range": "2026-11-24..2026-12-01 (report lags 2-3 days; 29 Nov+ uploads not in it yet)",
+  "videos": [
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "len_s": 100,
+    "views": 2155,
+    "avg_pct": 78.3,
+    "avg_dur_s": 78,
+    "likes": 56,
+    "subs": 3
+   },
+   {
+    "id": "px8hqGs2QXI",
+    "topic": "Ashwatthama",
+    "len_s": 54,
+    "views": 1298,
+    "avg_pct": 58.53,
+    "avg_dur_s": 31,
+    "likes": 32,
+    "subs": 1
+   },
+   {
+    "id": "DbpIBrPFvTQ",
+    "topic": "Kuldhara",
+    "len_s": 54,
+    "views": 1197,
+    "avg_pct": 39.89,
+    "avg_dur_s": 21,
+    "likes": 6,
+    "subs": 1
+   },
+   {
+    "id": "pzAP2an7AGI",
+    "topic": "Bhangarh",
+    "len_s": 61,
+    "views": 958,
+    "avg_pct": 51.03,
+    "avg_dur_s": 31,
+    "likes": 12,
+    "subs": 1
+   },
+   {
+    "id": "flMB-JPMlhE",
+    "topic": "Yudhishthir",
+    "len_s": 53,
+    "views": 322,
+    "avg_pct": 45.43,
+    "avg_dur_s": 24,
+    "likes": 10,
+    "subs": 1
+   },
+   {
+    "id": "IW6tCInly0Y",
+    "topic": "Gandhari",
+    "len_s": 56,
+    "views": 202,
+    "avg_pct": 77.09,
+    "avg_dur_s": 43,
+    "likes": 7,
+    "subs": 0
+   },
+   {
+    "id": "6B3sAwq3brA",
+    "topic": "Kaliya",
+    "views": 189,
+    "avg_pct": 42.98
+   }
+  ],
+  "public_stats_14:48_IST": {
+   "nv-MdlZE2Zc (Kumbhakarna)": 2178,
+   "px8hqGs2QXI (Ashwatthama)": 1301,
+   "DbpIBrPFvTQ (Kuldhara)": 1233,
+   "eaG2TOjb03o (Hanuman, 52 s, user upload, ~27 h)": 1102,
+   "pzAP2an7AGI (Bhangarh)": 1013,
+   "flMB-JPMlhE (Yudhishthir)": 328,
+   "IW6tCInly0Y (Gandhari)": 209,
+   "FE55DJNlJ2U (Shaniwar Wada, 51 s)": 128,
+   "lfsYCiNkXhk (Ram, 89 s)": 37,
+   "lrmUlmvfXdI (Roopkund, 85 s, user upload, ~23.5 h)": 19
+  },
+  "scheduled_today": {
+   "oDQHGID7SoE (Karna, 92 s LONG)": "processed, private, publishAt 11:00Z",
+   "q1y1BKCn4QI (Jatinga, 52 s SHORT)": "processed, private, publishAt 14:30Z"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "run": "14:45",
+  "range": "2026-11-25..2026-12-02 (report lags; 30 Nov+ uploads not in it)",
+  "videos": [
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "views": 2173,
+    "avg_pct": 78.1,
+    "avg_dur_s": 78,
+    "likes": 56,
+    "subs": 3
+   },
+   {
+    "id": "px8hqGs2QXI",
+    "topic": "Ashwatthama",
+    "views": 1298,
+    "avg_pct": 58.53,
+    "avg_dur_s": 31
+   },
+   {
+    "id": "DbpIBrPFvTQ",
+    "topic": "Kuldhara",
+    "views": 1220,
+    "avg_pct": 39.96,
+    "avg_dur_s": 21
+   },
+   {
+    "id": "pzAP2an7AGI",
+    "topic": "Bhangarh",
+    "views": 1007,
+    "avg_pct": 51.88,
+    "avg_dur_s": 31
+   },
+   {
+    "id": "flMB-JPMlhE",
+    "topic": "Yudhishthir",
+    "views": 329,
+    "avg_pct": 46.04
+   },
+   {
+    "id": "IW6tCInly0Y",
+    "topic": "Gandhari",
+    "views": 209,
+    "avg_pct": 77.47
+   },
+   {
+    "id": "FE55DJNlJ2U",
+    "topic": "Shaniwar Wada",
+    "views": 122,
+    "avg_pct": 51.9
+   },
+   {
+    "id": "lfsYCiNkXhk",
+    "topic": "Ram",
+    "views": 20,
+    "avg_pct": 48.9,
+    "avg_dur_s": 43
+   }
+  ],
+  "public_stats_14:50_IST": {
+   "nv-MdlZE2Zc (Kumbhakarna)": 2179,
+   "px8hqGs2QXI (Ashwatthama)": 1302,
+   "DbpIBrPFvTQ (Kuldhara)": 1252,
+   "eaG2TOjb03o (Hanuman, 52 s SHORT)": 1205,
+   "FE55DJNlJ2U (Shaniwar, 51 s SHORT)": 136,
+   "lfsYCiNkXhk (Ram, 89 s LONG)": 38,
+   "lrmUlmvfXdI (Roopkund, 85 s LONG)": 31,
+   "oDQHGID7SoE (Karna, 92 s LONG, ~27 h)": 18,
+   "q1y1BKCn4QI (Jatinga, 52 s SHORT, ~18 h)": 1
+  },
+  "scheduled": {
+   "4mlQtjLvcp4 (Ravana EP1, 67 s)": "processed, private, publishAt 2026-12-02T11:00Z",
+   "M4quC0oV4QE (Talakadu EP1, 71 s)": "processed, private, publishAt 2026-12-02T14:30Z",
+   "wRg3woZ8gVg (Kalanemi EP2, 67 s)": "processed, private, publishAt 2026-12-03T11:00Z"
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "run": "14:45",
+  "window": "2026-11-26..2026-12-03 (report lags; 30 Nov+ partial)",
+  "report_video_top": [
+   {
+    "id": "px8hqGs2QXI",
+    "topic": "Ashwatthama",
+    "views": 1301,
+    "avg_pct": 58.53,
+    "avg_dur_s": 31,
+    "subs": 1
+   },
+   {
+    "id": "DbpIBrPFvTQ",
+    "topic": "Kuldhara",
+    "views": 1236,
+    "avg_pct": 40.01,
+    "avg_dur_s": 21,
+    "subs": 1
+   },
+   {
+    "id": "eaG2TOjb03o",
+    "topic": "Hanuman",
+    "views": 1111,
+    "avg_pct": 46.32,
+    "avg_dur_s": 24,
+    "subs": 4
+   },
+   {
+    "id": "pzAP2an7AGI",
+    "topic": "Bhangarh",
+    "views": 1014,
+    "avg_pct": 51.66,
+    "avg_dur_s": 31,
+    "subs": 1
+   },
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "views": 788,
+    "avg_pct": 114.08,
+    "avg_dur_s": 114,
+    "subs": 1
+   },
+   {
+    "id": "flMB-JPMlhE",
+    "topic": "Yudhishthir",
+    "views": 328,
+    "avg_pct": 46.04,
+    "avg_dur_s": 24,
+    "subs": 1
+   },
+   {
+    "id": "IW6tCInly0Y",
+    "topic": "Gandhari",
+    "views": 209,
+    "avg_pct": 77.47,
+    "avg_dur_s": 43
+   },
+   {
+    "id": "FE55DJNlJ2U",
+    "topic": "Shaniwar Wada",
+    "views": 128,
+    "avg_pct": 54.08,
+    "avg_dur_s": 27
+   },
+   {
+    "id": "6B3sAwq3brA",
+    "topic": "Kaliya",
+    "views": 101,
+    "avg_pct": 44.47,
+    "avg_dur_s": 30
+   }
+  ],
+  "public_stats_14:50_IST": {
+   "nv-MdlZE2Zc (Kumbhakarna)": 2179,
+   "eaG2TOjb03o (Hanuman, user upload)": 1318,
+   "px8hqGs2QXI (Ashwatthama)": 1302,
+   "DbpIBrPFvTQ (Kuldhara, user upload)": 1257,
+   "FE55DJNlJ2U (Shaniwar)": 137,
+   "M4quC0oV4QE (Talakadu EP1, ~18.5 h)": 41,
+   "lfsYCiNkXhk (Ram)": 38,
+   "lrmUlmvfXdI (Roopkund)": 32,
+   "oDQHGID7SoE (Karna)": 19,
+   "q1y1BKCn4QI (Jatinga, ~42 h)": 4,
+   "4mlQtjLvcp4 (Ravana EP1, ~28 h)": 1,
+   "CpnV27oyfC8 (Karma Bai long 8:17)": 1
+  },
+  "scheduled": {
+   "wRg3woZ8gVg (Kalanemi EP2, 67 s)": "processed, private, publishAt 2026-12-03T11:00Z, in Ramayana playlist",
+   "5W1JtE7b2gM (Narasimha, 34 s, user upload 2 Dec 12:27Z)": "processed, private, publishAt 2026-12-03T15:03Z (20:33 IST)"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "run": "14:45",
+  "window": "2026-11-27..2026-12-04 (report lags; 2 Dec+ partial)",
+  "report_video_top": [
+   {
+    "id": "DbpIBrPFvTQ",
+    "topic": "Kuldhara",
+    "views": 1252,
+    "avg_pct": 40.34,
+    "avg_dur_s": 21,
+    "subs": 1
+   },
+   {
+    "id": "eaG2TOjb03o",
+    "topic": "Hanuman",
+    "views": 1238,
+    "avg_pct": 48.46,
+    "avg_dur_s": 25,
+    "subs": 4
+   },
+   {
+    "id": "pzAP2an7AGI",
+    "topic": "Bhangarh",
+    "views": 1019,
+    "avg_pct": 51.52,
+    "avg_dur_s": 31,
+    "subs": 1
+   },
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "views": 409,
+    "avg_pct": 66.39,
+    "avg_dur_s": 66,
+    "subs": 1
+   },
+   {
+    "id": "flMB-JPMlhE",
+    "topic": "Yudhishthir",
+    "views": 333,
+    "avg_pct": 46.04,
+    "avg_dur_s": 24,
+    "subs": 1
+   },
+   {
+    "id": "IW6tCInly0Y",
+    "topic": "Gandhari",
+    "views": 209,
+    "avg_pct": 77.47,
+    "avg_dur_s": 43,
+    "subs": 0
+   },
+   {
+    "id": "FE55DJNlJ2U",
+    "topic": "Shaniwar",
+    "views": 137,
+    "avg_pct": 53.9,
+    "avg_dur_s": 27,
+    "subs": 0
+   },
+   {
+    "id": "lfsYCiNkXhk",
+    "topic": "Ram-Lakshman",
+    "views": 38,
+    "avg_pct": 47.04,
+    "avg_dur_s": 41,
+    "subs": 0
+   },
+   {
+    "id": "lrmUlmvfXdI",
+    "topic": "Roopkund",
+    "views": 31,
+    "avg_pct": 32.9,
+    "avg_dur_s": 27,
+    "subs": 0
+   },
+   {
+    "id": "oDQHGID7SoE",
+    "topic": "Karna",
+    "views": 18,
+    "avg_pct": 54.44,
+    "avg_dur_s": 50,
+    "subs": 0
+   },
+   {
+    "id": "px8hqGs2QXI",
+    "topic": "Ashwatthama",
+    "views": 18,
+    "avg_pct": 54.69,
+    "avg_dur_s": 29,
+    "subs": 0
+   }
+  ],
+  "public_now": {
+   "5W1JtE7b2gM Narasimha (USER upload, 34 s)": "1,347 views / 11 likes at ~18 h",
+   "wRg3woZ8gVg Kalanemi (Zapier path)": "3 at ~22 h",
+   "4mlQtjLvcp4 Ravana EP1 (Zapier)": "2 at ~2 days",
+   "M4quC0oV4QE Talakadu (Zapier)": "49",
+   "q1y1BKCn4QI Jatinga (Zapier)": "6",
+   "eaG2TOjb03o Hanuman (USER)": "1,323 / 40 likes"
+  },
+  "lesson": "Upload-path test decided: user upload Narasimha 1,347 vs Zapier+own-API Kalanemi 3 in the same 24 h. Every Zapier/own-API short since 30 Nov is near zero. RULES 0p (user uploads by hand) confirmed."
+ }
 ]
