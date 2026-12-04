@@ -1,0 +1,138 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "3 बाण में महाभारत खत्म कर देता ये योद्धा! 😱",
+ "sources": [
+  "Skanda Purana (Maheshwara Khanda, Kaumarika Khanda) — Barbarika/Barbarik legend",
+  "Khatu Shyam tradition, Sikar, Rajasthan (popular telling: three arrows, peepal leaves, head donated, boon of worship in Kaliyuga)"
+ ],
+ "lines": [
+  {
+   "text": "एक योद्धा, जो सिर्फ तीन बाणों में पूरा महाभारत खत्म कर सकता था!",
+   "sp": "N",
+   "caps": "Sirf *3 baan | *Mahabharat khatam",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "उसका नाम था बर्बरीक. भीम का पोता, घटोत्कच का बेटा.",
+   "sp": "N",
+   "caps": "Naam tha *Barbarik | Bheem ka *pota",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "तपस्या से उसे तीन अचूक बाण मिले थे.",
+   "sp": "N",
+   "caps": "Teen *achook | baan",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "पहला बाण निशाने चिह्नित करता, और तीसरा, सबको खत्म कर देता.",
+   "sp": "N",
+   "caps": "Pehla *nishana | teesra *khatam",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "माँ, मैं वचन देता हूँ. जो पक्ष हारेगा, मैं उसी की तरफ से लड़ूँगा.",
+   "sp": "BAR",
+   "caps": "Jo *haarega | usi ki taraf",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "श्री कृष्ण समझ गए, ऐसे तो युद्ध कभी खत्म ही नहीं होगा.",
+   "sp": "N",
+   "caps": "Yuddh kabhi | *khatam nahi",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "वो ब्राह्मण बनकर उसकी परीक्षा लेने आए.",
+   "sp": "N",
+   "caps": "Brahman *bankar | *pariksha",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "इस पीपल के सारे पत्ते, एक ही बाण से भेद कर दिखाओ.",
+   "sp": "KRISHNA",
+   "caps": "Saare *patte | ek *baan se",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "बाण ने हर पत्ता भेद दिया, और फिर, कृष्ण के पैर के चारों ओर घूमने लगा.",
+   "sp": "N",
+   "caps": "Har *patta | *Krishna ka pair",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "क्योंकि एक पत्ता, कृष्ण ने अपने पैर के नीचे छुपा रखा था.",
+   "sp": "N",
+   "caps": "Ek patta | *chhupa tha",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "फिर कृष्ण ने दान में माँगा, उसका शीश.",
+   "sp": "N",
+   "caps": "Daan mein | uska *sheesh",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "प्रभु, शीश ले लीजिए. पर मुझे पूरा युद्ध देखना है.",
+   "sp": "BAR",
+   "caps": "Sheesh *le lijiye | *yuddh dekhna hai",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "और पहाड़ी पर रखे उस शीश ने, पूरा महाभारत देखा.",
+   "sp": "N",
+   "caps": "Pahadi par | *pura Mahabharat",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "कृष्ण ने वरदान दिया, कलियुग में तुम मेरे नाम से पूजे जाओगे. आज हम उन्हें कहते हैं, खाटू श्याम.",
+   "sp": "N",
+   "caps": "Mere *naam se | *Khatu Shyam",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "हारे का सहारा, खाटू श्याम हमारा. कमेंट में लिखो, जय श्री श्याम.",
+   "sp": "N",
+   "caps": "Haare ka *sahara | *Jai Shri Shyam",
+   "speed": 1.08,
+   "gap": 0.04
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "KRISHNA": "HvtjkB4qXezhvD9lP84O",
+  "BAR": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1
+}
