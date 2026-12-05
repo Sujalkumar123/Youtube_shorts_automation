@@ -1035,5 +1035,45 @@
   "gate": "PASS 21.0 dB, 22.2 MB",
   "youtube": null,
   "status": "sent to the user on Telegram 15:00 IST for manual upload (RULES 0p); media/nizam-heera.mp4 on branch media"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "20:00",
+  "slug": "lepakshi",
+  "lane": "B (horror)",
+  "topic": "Lepakshi Veerabhadra temple: hanging pillar, unfinished mandapa, Virupanna's eyes legend",
+  "palette": "night stone purple + blood red, warm flashback, cold dawn",
+  "scene_types": [
+   "stone wall + stains",
+   "face close-up",
+   "temple night",
+   "hanging pillar hall",
+   "redcoat pushing pillar",
+   "unfinished mandapa",
+   "throne",
+   "gold stream",
+   "scroll + red eyes",
+   "torch soldiers",
+   "silhouette",
+   "reveal rays",
+   "stains opening into eyes"
+  ],
+  "new_kit": [
+   "stoneWall",
+   "stains(open)",
+   "virupanna",
+   "achyuta",
+   "carvedPillar(gap)",
+   "temple2",
+   "halfMandap",
+   "spearmen",
+   "tools/fix_collapsed.py"
+  ],
+  "title": "लेपाक्षी मंदिर की दीवार पर, खून के दो धब्बे हैं!!! #lepakshi #rahasya #shorts",
+  "title_chars": 47,
+  "length_s": 51.1,
+  "voice": "Sahir",
+  "youtube": "sent on Telegram for manual upload",
+  "title_lang": "hi"
  }
 ]

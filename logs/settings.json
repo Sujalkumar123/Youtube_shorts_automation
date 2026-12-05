@@ -212,6 +212,13 @@
    "duration_s": 51,
    "title": "3 बाण में महाभारत खत्म कर देता ये योद्धा! 😱 #shorts",
    "status": "verified 18:48 IST by the 18:45 run: processed, PT51S, private, publishAt 15:10Z (20:40 IST); added to Mahabharata playlist (PLX5-yEeFca54). No new video made."
+  },
+  "2026-12-05 16:30": {
+   "lane": "A (kings)",
+   "slug": "nizam-heera",
+   "video_id": "2xZvO0JDZVc",
+   "upload_by": "USER (by hand, sent on Telegram 15:00 IST)",
+   "status": "public (publishedAt 11:33Z = 17:03 IST); first comment posted by the 18:45 run (UgxMUe4WbNTb_9a79hx4AaABAg); files removed from branch media"
   }
  },
  "voice_engine": "elevenlabs",
@@ -246,12 +253,15 @@
   "bhakt_kathayein": "PLHcR7rSqGSbQ"
  },
  "pending_uploads": {
-  "nizam-heera": {
-   "slot": "2026-12-05 16:30",
-   "title": "निज़ाम का हीरा, एक मुर्दे के जूते में छिपा था!!! #nizam #hyderabad #shorts",
-   "media": "branch media: media/nizam-heera.mp4 + -thumb.jpg",
-   "sent_telegram": "2026-12-05 15:00 IST",
-   "next": "next run: check uploads playlist for this title; if up -> add to playlist? (no Lane A playlist; skip), post first comment 'क्या आप ऐसा हीरा अपनी मेज़ पर रखते? हाँ या ना 👇', drop from pending, git rm from media branch. Never upload it ourselves."
+  "lepakshi": {
+   "slot": "2026-12-05 20:00",
+   "lane": "B (horror)",
+   "title": "लेपाक्षी मंदिर की दीवार पर, खून के दो धब्बे हैं!!! #lepakshi #rahasya #shorts",
+   "media": "branch media: media/lepakshi.mp4 + -thumb.jpg (commit 363f04d)",
+   "sent_telegram": "2026-12-05 19:05 IST",
+   "first_comment": "क्या आप कभी लेपाक्षी गए हैं? हाँ या ना 👇",
+   "playlist": "cursed_places PLVbl_FIFsGOM",
+   "note": "The user's own Hanumad short (made in chat 16:50 IST, examples/hanumad) was not on the channel at 19:01 either; he may post that one at 8 PM instead - then Lepakshi fits the 6 Dec 20:00 slot. Next run: check uploads for both titles; if Lepakshi is up -> playlist + first comment, drop from pending, git rm from media. Never upload it ourselves."
   }
  },
  "short_length_s": [
