@@ -994,5 +994,46 @@
   "hook": "कोहिनूर को आज तक किसी अंग्रेज़ राजा ने नहीं पहना!!! #kohinoor #history #shorts",
   "series": "श्रापित हीरा (standalone)",
   "video_id": null
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "16:30",
+  "slug": "nizam-heera",
+  "lane": "A (kings)",
+  "topic": "Jacob Diamond: found in the 6th Nizam's shoe, used as a paperweight by Mir Osman Ali Khan",
+  "palette": "night palace / vault blue-white diamond, red glow, gold durbar",
+  "scene_types": [
+   "dark room + shoe hook",
+   "rain street",
+   "palace night",
+   "egg vs diamond",
+   "portrait + ?",
+   "durbar",
+   "torn scroll + court",
+   "red-vein gem",
+   "corridor",
+   "safe",
+   "desk paperweight",
+   "gold hall reveal",
+   "vault bars"
+  ],
+  "new_kit": [
+   "shoe",
+   "nizamOld",
+   "osman",
+   "jauhari",
+   "desk",
+   "papers",
+   "egg2",
+   "room"
+  ],
+  "title": "निज़ाम का हीरा, एक मुर्दे के जूते में छिपा था!!! #nizam #hyderabad #shorts",
+  "title_chars": 45,
+  "title_lang": "hi",
+  "duration_s": 55.2,
+  "voice": "ElevenLabs Sahir",
+  "gate": "PASS 21.0 dB, 22.2 MB",
+  "youtube": null,
+  "status": "sent to the user on Telegram 15:00 IST for manual upload (RULES 0p); media/nizam-heera.mp4 on branch media"
  }
 ]

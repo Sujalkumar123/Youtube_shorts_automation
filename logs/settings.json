@@ -1,408 +1,416 @@
 {
-  "channel": "Untold Stories",
-  "voice": "hm_omega",
-  "slots_ist": {
-    "morning": {
-      "start": "06:45",
-      "private_preview": "07:30",
-      "publish": "08:00"
-    },
-    "afternoon": {
-      "start": "13:45",
-      "private_preview": "14:30",
-      "publish": "15:00"
-    },
-    "evening": {
-      "start": "18:45",
-      "private_preview": "19:30",
-      "publish": "20:00"
-    }
+ "channel": "Untold Stories",
+ "voice": "hm_omega",
+ "slots_ist": {
+  "morning": {
+   "start": "06:45",
+   "private_preview": "07:30",
+   "publish": "08:00"
   },
-  "upload": "zapier",
-  "media_repo": "Sujalkumar123/Youtube_shorts_automation (branch: media)",
-  "privacy": "public",
-  "approval": false,
-  "notify": "Telegram ONLY for problems (failed step, quality gate FAIL, not posted). Silent on success.",
-  "telegram_chat": "1289292985",
-  "telegram_bot": "@Story_teller844_bot",
-  "youtube_channel": "Untold Stories (@untoldstories-z8b, UCfCYsHOoAr5qzldDgRoXNsQ)",
-  "zapier_account": "untoldstories844@gmail.com",
-  "flow": "private preview + Telegram alert ~30 min early, STOP check, then public at slot + live alert",
-  "studio_repo": "Sujalkumar123/Youtube_shorts_automation (branch: main)",
-  "sound": {
-    "voice_fx": "rubberband=pitch=0.93:formant=preserved,highpass=f=70,equalizer=f=150:t=q:w=1:g=3,equalizer=f=320:t=q:w=1.2:g=-1.5,equalizer=f=2200:t=q:w=1:g=1,equalizer=f=7000:t=q:w=1.5:g=-2.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
-    "music_db": -26,
-    "music_sa": 110,
-    "music_lp": 2000,
-    "music_sub": 0.65,
-    "note": "user: deeper voice, lower & quieter background with more bass (2026-11-20)",
-    "narration_style": "emotional storyteller: per-sentence pace, dramatic pauses, light echo (2026-11-20)"
+  "afternoon": {
+   "start": "13:45",
+   "private_preview": "14:30",
+   "publish": "15:00"
   },
-  "captions": "Hinglish (Roman script), one text layer at a time (docs/RULES.md, 2026-11-25)",
-  "preview_alerts": false,
-  "zapier_budget": "~9 Zapier calls/day for 3 videos (morning trend scan 3 + 2 per video) + watchdog 3/day = ~12 calls = ~24 tasks/day (~720/month). Free plan = 100 tasks/month (not enough); Pro trial ends 2026-12-05.",
-  "prepared_slots": {
-    "2026-11-22 morning": {
-      "youtube": "QmWmgymDXBU",
-      "slug": "surya-tej",
-      "publish_at": "2026-11-22T08:00:00+05:30",
-      "note": "made manually with the ElevenLabs Sahir voice; scheduled with publishAt"
-    },
-    "2026-11-27 20:00": {
-      "slug": "bhangarh-shraap",
-      "media": "branch media: media/bhangarh-shraap.mp4 + -thumb.jpg",
-      "note": "Re-upload of the clean Bhangarh short. 18:45 run: do NOT make a new video; re-send it to the user on Telegram (thumbnail, download button, title, description with 10 hashtags, tags) and tell him not to add any sound in the YouTube app.",
-      "youtube": "pzAP2an7AGI",
-      "status": "uploaded by the user (pzAP2an7AGI); went public via publishAt 14:45Z (20:15 IST), verified by the 18:45 run; first comment posted 14:48Z"
-    },
-    "2026-11-27 16:30": {
-      "slug": "gandhari-shraap",
-      "made": "27 Nov ~01:40 IST in chat (user asked)",
-      "note": "Mythology short for the back test, made in chat and sent on Telegram. The 14:45 run must NOT make a new video; only check the channel and do analytics.",
-      "youtube": "IW6tCInly0Y",
-      "status": "uploaded by the user by hand; processed, private, publishAt 2026-11-27T11:00Z (16:30 IST); added to Mahabharata playlist by the 14:45 run"
-    },
-    "2026-11-28 16:30": {
-      "slug": "yudhishthir-ardh-satya",
-      "lane": "mythology",
-      "note": "made in chat 28 Nov 01:00-ish and sent on Telegram; the 14:45 run must NOT make a new video, only verify upload, playlist (Untold Mahabharata), first comment, analytics",
-      "youtube": "flMB-JPMlhE",
-      "status": "uploaded by the user; processed, 53 s, private, publishAt 2026-11-28T11:02Z (16:32 IST); added to Mahabharata playlist by the 14:45 run; confirmed public 16:33 IST; first comment posted 11:04Z"
-    },
-    "2026-11-28 20:00": {
-      "slug": "kuldhara-gaon",
-      "lane": "horror",
-      "note": "made in chat and sent on Telegram; the 18:45 run must NOT make a new video, only verify upload, first comment, analytics",
-      "youtube": "DbpIBrPFvTQ",
-      "status": "uploaded by the user; processed, 54 s, 1080x1920, private, publishAt 2026-11-28T14:33Z (20:03 IST); verified by the 18:45 run at 18:50 IST; confirmed public 20:04 IST; first comment posted 14:34Z"
-    },
-    "2026-11-29 16:30": {
-      "slug": "ram-lakshman-saza",
-      "lane": "mythology",
-      "length_s": 88.7,
-      "arm": "LONG",
-      "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:03 IST. The 14:45 run must NOT upload again: only confirm it went public at 16:30, post the first comment, and remind the user to set Related video -> Kumbhakarna and pin the comment.",
-      "uploaded": true,
-      "video_id": "lfsYCiNkXhk",
-      "scheduled_publishAt_utc": "2026-11-29T11:00:00Z",
-      "uploaded_via": "Zapier upload_video (private) + own API status.publishAt",
-      "status": "verified 14:47 IST: processed, 89 s, 1080x1920, private, publishAt 11:00Z; added to Untold Ramayana playlist (PLaQlNFDMLkcc) by the 14:45 run; confirmed public 16:31 IST; first comment posted 11:01Z",
-      "reach_warning": "20:00 IST check: public 3.5 h but only 2 views (Kuldhara had ~1,100 at the same age). Status looks clean (public, processed, not made-for-kids). Telegram alert sent 20:01 IST asking the user to check Studio for restrictions/claims. NOTE for the length test: this LONG-arm data point may be confounded by a distribution problem (only difference vs the user's own uploads: uploaded through Zapier upload_video + custom thumbnail)."
-    },
-    "2026-11-29 20:00": {
-      "slug": "shaniwar-wada",
-      "lane": "horror",
-      "length_s": 50.1,
-      "arm": "SHORT",
-      "uploaded": true,
-      "video_id": "FE55DJNlJ2U",
-      "scheduled_publishAt_utc": "2026-11-29T14:30:00Z",
-      "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:20 IST. The 18:45 run must NOT make or upload a video: only confirm it went public at 20:00, post the first comment, remind the user (Related video -> Kumbhakarna, pin comment).",
-      "status": "verified 18:47 IST: processed, PT51S, private, publishAt 14:30Z; confirmed public 20:00 IST; first comment posted 14:30Z (yes/no 'purnima ki raat Shaniwar Wada jaayenge? haan ya na' + tease 'kal shaam 4:30')"
-    },
-    "2026-11-30 16:30": {
-      "lane": "mythology",
-      "arm": "SHORT 50-55 s",
-      "made_in_chat": true,
-      "upload_by": "USER (he schedules it himself in YouTube)",
-      "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps.",
-      "slug": "hanuman-shakti",
-      "length_s": 51.8,
-      "title": "हनुमान जी अपनी ही सारी शक्ति भूल चुके थे!!!",
-      "sent_on_telegram": true,
-      "youtube": "eaG2TOjb03o",
-      "status": "uploaded by the user 11:08Z; public; 52 s, 1080x1920; 341 views / 12 likes at 18:50 IST (checked by the 18:45 run)"
-    },
-    "2026-11-30 20:00": {
-      "lane": "horror",
-      "arm": "LONG 80-95 s",
-      "made_in_chat": true,
-      "upload_by": "USER (he schedules it himself in YouTube)",
-      "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps.",
-      "slug": "roopkund-jheel",
-      "length_s": 84.2,
-      "title": "हिमालय की इस झील में सैकड़ों कंकाल पड़े हैं!!!",
-      "sent_on_telegram": true,
-      "youtube": "lrmUlmvfXdI",
-      "status": "uploaded by the user 10:36Z; processed, 85 s, 1080x1920, private, publishAt 2026-11-30T15:00Z (20:30 IST, user chose); verified by the 18:45 run at 18:50 IST"
-    },
-    "2026-12-01 16:30": {
-      "lane": "mythology",
-      "arm": "LONG 80-95 s",
-      "made_in_chat": true,
-      "upload_by": "CHAT (Zapier upload + own-API publishAt)",
-      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment.",
-      "slug": "karna-shraap",
-      "video_id": "oDQHGID7SoE",
-      "uploaded": true,
-      "scheduled_publishAt": "2026-12-01T11:00:00Z",
-      "duration_s": 91.8,
-      "status": "verified 14:48 IST: processed, 92 s, private, publishAt 11:00Z; added to Mahabharata playlist by the 14:45 run; confirmed public 16:34 IST; first comment posted 11:04Z"
-    },
-    "2026-12-01 20:00": {
-      "lane": "horror",
-      "arm": "SHORT 50-55 s",
-      "made_in_chat": true,
-      "upload_by": "CHAT (Zapier upload + own-API publishAt)",
-      "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment.",
-      "slug": "jatinga-pakshi",
-      "video_id": "q1y1BKCn4QI",
-      "uploaded": true,
-      "scheduled_publishAt": "2026-12-01T14:30:00Z",
-      "duration_s": 51.6,
-      "title": "असम के इस गाँव में हर साल पक्षी मरने आते हैं!!! #jatinga #mystery #shorts",
-      "status": "verified 18:50 IST by the 18:45 run: processed, PT52S, private, publishAt 14:30Z; confirmed public 20:01 IST; first comment posted 14:31Z (UgxE3dhfQrdj4FcyRxp4AaABAg)"
-    },
-    "2026-12-02 16:30": {
-      "lane": "mythology",
-      "series": "अनकहा रामायण EP1",
-      "slug": "ravana-ashirwad",
-      "video_id": "4mlQtjLvcp4",
-      "uploaded": true,
-      "scheduled_publishAt": "2026-12-02T11:00:00Z",
-      "duration_s": 66.7,
-      "status": "verified 14:50 IST: processed, PT1M7S, private, publishAt 11:00Z; confirmed public 16:33 IST; first comment posted 11:04Z (Ugyhwnrt4BrY11zwBdd4AaABAg)"
-    },
-    "2026-12-02 20:00": {
-      "lane": "horror",
-      "series": "श्रापित जगहें EP1",
-      "slug": "talakadu",
-      "video_id": "M4quC0oV4QE",
-      "uploaded": true,
-      "scheduled_publishAt": "2026-12-02T14:30:00Z",
-      "duration_s": 70.9,
-      "status": "verified 18:49 IST by the 18:45 run: processed, PT1M11S, private, publishAt 14:30Z; confirmed public 20:00 IST; first comment posted 14:30Z (UgypsadZli6HkAX66k94AaABAg)"
-    },
-    "2026-12-03 16:30": {
-      "lane": "mythology (C)",
-      "series": "अनकहा रामायण EP2",
-      "slug": "kalanemi",
-      "video_id": "wRg3woZ8gVg",
-      "made_in_chat": true,
-      "upload_by": "CHAT (Zapier upload + own-API publishAt)",
-      "scheduled_publishAt": "2026-12-03T11:00:00Z",
-      "duration_s": 66.4,
-      "status": "verified 14:50 IST by the 14:45 run: processed, PT1M7S, private, publishAt 11:00Z, already in Ramayana playlist; confirmed public 16:31 IST; first comment posted 11:01Z (Ugypfu5rVs4AE9ntzFV4AaABAg)"
-    },
-    "2026-12-03 20:00": {
-      "lane": "C (user's own pick)",
-      "slug": "narasimha-user",
-      "video_id": "5W1JtE7b2gM",
-      "upload_by": "USER (by hand, 2 Dec)",
-      "scheduled_publishAt": "2026-12-03T15:03:00Z",
-      "duration_s": 34,
-      "status": "verified 18:48 IST by the 18:45 run: processed, PT34S, private, publishAt 15:03Z (20:33 IST); added to Krishna & Vishnu playlist (PLMA3gKa2CC9s) 13:17Z. No new video made (14:45 run rule: no second evening video on top of the user's upload). Kohinoor still not on the channel. Confirmed public 20:36 IST (25 views at ~3 min); first comment posted 15:06Z (UgzVZqHDFRF_ZCOgXi54AaABAg)."
-    },
-    "2026-12-04 16:30": {
-      "lane": "seasonal (user's own pick, series त्योहार का रहस्य)",
-      "slug": "razai",
-      "video_id": "w4xpqGI3Ofo",
-      "upload_by": "USER (by hand, made in chat 3 Dec night)",
-      "scheduled_publishAt": "2026-12-04T11:03:00Z",
-      "duration_s": 40,
-      "title": "भगवान को भी ठंड लगती है? 🥶 #shorts",
-      "status": "verified 14:50 IST by the 14:45 run: processed, PT40S, private, publishAt 11:03Z (16:33 IST). No new video made. Confirmed public 16:34 IST; first comment posted 11:04Z (UgzK_HrrbEfkTEykrV54AaABAg)."
-    },
-    "2026-12-04 20:00": {
-      "lane": "C (user's own pick, series महाभारत रहस्य)",
-      "slug": "barbarik",
-      "video_id": "ai9xxtgLiMw",
-      "upload_by": "USER (by hand, made in chat 4 Dec ~18:15 IST)",
-      "scheduled_publishAt": "2026-12-04T15:10:00Z",
-      "duration_s": 51,
-      "title": "3 बाण में महाभारत खत्म कर देता ये योद्धा! 😱 #shorts",
-      "status": "verified 18:48 IST by the 18:45 run: processed, PT51S, private, publishAt 15:10Z (20:40 IST); added to Mahabharata playlist (PLX5-yEeFca54). No new video made."
-    }
-  },
-  "voice_engine": "elevenlabs",
-  "eleven_voice": {
-    "name": "Sahir",
-    "id": "4LIpEnnggPcuL2KuRQIO",
-    "plan": "starter 40k credits/month, ~1000 per short"
-  },
-  "kokoro_voice_fx": null,
-  "schedule": {
-    "slots_ist": [
-      "16:30",
-      "20:00"
-    ],
-    "run_starts": [
-      "14:45",
-      "18:45"
-    ],
-    "since": "2026-11-26",
-    "note": "user 2026-11-25: 2 a day at 4:30 PM and 8 PM; replaces 08:00/15:00/20:00; Dec-25 review dropped"
-  },
-  "art_style": "Pattachitra-inspired cut paper (docs/RULES.md: one signature style, never rotated)",
-  "music_db": -29,
-  "brand_badge": false,
-  "first_comment": true,
-  "playlists": {
-    "ramayana": "PLaQlNFDMLkcc",
-    "shiva": "PLIhI3Ztc688g",
-    "krishna_vishnu": "PLMA3gKa2CC9s",
-    "mahabharata": "PLX5-yEeFca54",
-    "cursed_places": "PLVbl_FIFsGOM",
-    "bhakt_kathayein": "PLHcR7rSqGSbQ"
-  },
-  "pending_uploads": {},
-  "short_length_s": [
-    50,
-    55
-  ],
-  "youtube_api": {
-    "status": "connected 2026-11-26 (own Google Cloud project untold-stories-uploader, In production, unverified, NOT audited yet)",
-    "use_now": "ALL reads and light writes go through engine/tools/yt_direct.py / the YouTube API directly: latest uploads, duplicate check, playlists, first comment, analytics (YouTube Analytics API), competitor/trend searches. Zapier is only a fallback.",
-    "uploads": "Until the API audit is approved, videos uploaded through the API are locked private by YouTube. So keep sending the finished video to the user on Telegram for him to upload/schedule by hand (title, description, playlist). After he uploads, the run (or the next run) finds it via the API, adds it to the playlist and posts the first comment. When the user says 'audit approved', switch uploads to yt_direct.py upload + publish.",
-    "quota": "10,000 units/day per project; upload=1,600, search=100, list/insert=1-50."
-  },
-  "backtest_2026_11_27": {
-    "16:30": "NEW mythology short (made by the 14:45 run)",
-    "20:00": "re-upload of bhangarh-shraap (prepared, clean audio; user deleted the 26 Nov upload because of an extra music track)",
-    "decide_on": "2026-11-28 14:45 run, 24 h views",
-    "rule": "Bhangarh < 50% of mythology and < ~600 views -> drop horror, mythology in both slots; else keep 1+1",
-    "result": "28 Nov 00:45 IST: Bhangarh 706 views in ~4.5 h vs Gandhari 154 in ~8 h -> horror kept. Final check with 24-48 h numbers on 29 Nov.",
-    "result_24h": "28 Nov 14:50 IST: Bhangarh pzAP2an7AGI 846 views/12 likes (~24 h) vs Gandhari IW6tCInly0Y 168/6 (~28 h) -> horror lane KEPT (1 horror + 1 mythology a day)."
-  },
-  "lanes_from_2026_11_28": {
-    "16:30": "mythology",
-    "20:00": "horror (famous place + 'mana hai' / forbidden hook, like Bhangarh; not over-covered places)"
-  },
-  "viral_sticker_style": "CANCELLED by user 28 Nov 00:56 - keep the current style (no banner, no emoji titles, no search block, no extra end-card line)",
-  "swap_test_2026_11_29": {
-    "status": "CANCELLED 28 Nov 17:05 - it would have confounded the length test (lane and length changing on the same day). Lanes stay 16:30 mythology / 20:00 horror. Revisit after 2 Dec."
-  },
-  "growth_plan_2026_11_28": {
-    "goal": "100k channel views fast (user 28 Nov 16:51)",
-    "evidence": {
-      "kumbhakarna": {
-        "len_s": 100,
-        "views": 2076,
-        "avg_viewed_pct": 58.2,
-        "avg_dur_s": 58
-      },
-      "ashwatthama": {
-        "len_s": 54,
-        "views": 1289
-      },
-      "bhangarh": {
-        "len_s": 61,
-        "views": 875
-      },
-      "gandhari": {
-        "len_s": 56,
-        "views": 168
-      }
-    },
-    "length_ab_test": {
-      "design": "crossover, lanes fixed",
-      "2026-11-29": {
-        "16:30": "LONG 80-95s",
-        "20:00": "SHORT 50-55s"
-      },
-      "2026-11-30": {
-        "16:30": "SHORT 50-55s",
-        "20:00": "LONG 80-95s"
-      },
-      "2026-12-01": {
-        "16:30": "LONG 80-95s",
-        "20:00": "SHORT 50-55s"
-      },
-      "decide_on": "2026-12-02 14:45 run; compare LONG vs SHORT within each lane on 24h views + averageViewPercentage",
-      "result_2026_12_02": {
-        "mythology": "SHORT Hanuman 1,205 vs LONG Ram 38 / Karna 18 -> SHORT wins",
-        "horror": "SHORT Shaniwar 136 / Jatinga 1 vs LONG Roopkund 31 -> inconclusive (all weak)",
-        "decision": "50-55 s (14-16 lines) for every new short in both lanes from 2 Dec. Already-made 66-78 s shorts (Ravana, Talakadu, Kalanemi, Kohinoor) go out as they are."
-      }
-    },
-    "manual_steps_for_user": [
-      "Related video -> Kumbhakarna (nv-MdlZE2Zc) on every short",
-      "pin the first comment",
-      "send the Studio 'Viewed vs swiped away' screenshot for each short"
-    ],
-    "targets": {
-      "chose_to_view_pct": 70,
-      "avg_viewed_pct_30_60s": 50,
-      "avg_viewed_pct_80_95s": 45
-    }
-  },
-  "title_length_rule_2026_11_28": {
-    "rule": "Hindi title 38-48 characters before hashtags",
-    "evidence": {
-      "41": 2092,
-      "43": 1289,
-      "44": 875,
-      "35": 168,
-      "56": 186,
-      "56b": 24,
-      "61": 4,
-      "65": 52,
-      "69": 46
-    },
-    "note": "over ~50 chars = the feed truncates the hook"
-  },
-  "aspect_warning": {
-    "pzAP2an7AGI": "stored 1920x1080 (horizontal) - may not be in the Shorts feed; exclude from lane comparisons until checked in Studio"
-  },
-  "zapier_upload_status": {
-    "as_of": "2026-11-29T00:03+05:30",
-    "upload_video": "WORKING again (throttle lifted). Test upload lfsYCiNkXhk succeeded with thumbnail.",
-    "scheduling": "Zapier publish_at is Partner-only; schedule instead by uploading private via Zapier, then videos.update status.publishAt with the user's own OAuth client in a chat session (works; the API audit lock applies only to videos.insert from the unaudited project, not to updates)."
-  },
-  "analysis_2026_11_29": {
-    "horror_8pm": {
-      "kuldhara": "1,172 views in 4.1 h (288/h, channel record), like% 0.5",
-      "bhangarh": "940 in 28 h (stored horizontal)"
-    },
-    "myth_430pm": {
-      "yudhishthir": "298 in 7.6 h after title cut (like% 3.4)",
-      "gandhari": "186 in 32 h"
-    },
-    "reading": "Horror at 8 PM gets the reach (2 of 2 hits). Mythology gets better engagement (likes 2.5-3.4% vs 0.5-1.3%) and the subscribers (Kumbhakarna). Lane and slot cannot be separated yet - both horror hits were at 8 PM.",
-    "decision": "Keep 8 PM = horror permanently. Keep 4:30 = mythology through the length test (to 1 Dec). On 2 Dec: if 4:30 mythology still gets under half the views of 8 PM horror, move 4:30 to horror too and keep mythology only for proven famous-name topics."
-  },
-  "series": {
-    "mythology_16_30": {
-      "name": "अनकहा रामायण",
-      "next_ep": 2,
-      "rule": "famous Ramayan character + paradox; legends marked कहा जाता है"
-    },
-    "horror_20_00": {
-      "name": "श्रापित जगहें",
-      "next_ep": 2,
-      "rule": "cursed real place; Bhangarh/Kuldhara count as earlier eps for playlist"
-    },
-    "thumbnail": "thumb2.html style: series pill + EP badge top, max 3 words big at bottom, character big"
-  },
-  "lane_reweight_2026_12_03": {
-    "data_7d_public_views": {
-      "C_mythology_27Nov_2Dec": {
-        "Gandhari": 209,
-        "Yudhishthir": 328,
-        "Ram": 38,
-        "Hanuman": 1318,
-        "Karna": 19,
-        "Ravana": 1,
-        "avg": 319,
-        "median": 124
-      },
-      "B_horror": {
-        "Bhangarh": 1014,
-        "Kuldhara": 1257,
-        "Shaniwar": 137,
-        "Roopkund": 32,
-        "Jatinga": 4,
-        "Talakadu": 41,
-        "avg": 414,
-        "median": 89
-      },
-      "A_kings": "no public short yet (Kohinoor first)"
-    },
-    "decision": "No reweight between B and C: averages are within noise, each lane is carried by one hit, and the upload path (Zapier+API schedule vs user upload) is a bigger confound than the lane. Lane A gets its first data: 16:30 alternates A and C (C at least 3x/week), 20:00 stays B. Re-decide on 2026-12-10 with >=3 Lane A shorts.",
-    "next": "16:30 slot 2026-12-04 = Lane A if no prepared slot"
-  },
-  "upload_path_test_2026_12_04": {
-    "result": "USER upload wins: Narasimha 5W1JtE7b2gM 1,347 views at ~18 h vs Kalanemi wRg3woZ8gVg (Zapier upload + own-API publishAt) 3 views at ~22 h",
-    "decision": "RULES 0p stands: never upload via Zapier/own API; deliver the file on Telegram and the user uploads."
+  "evening": {
+   "start": "18:45",
+   "private_preview": "19:30",
+   "publish": "20:00"
   }
+ },
+ "upload": "zapier",
+ "media_repo": "Sujalkumar123/Youtube_shorts_automation (branch: media)",
+ "privacy": "public",
+ "approval": false,
+ "notify": "Telegram ONLY for problems (failed step, quality gate FAIL, not posted). Silent on success.",
+ "telegram_chat": "1289292985",
+ "telegram_bot": "@Story_teller844_bot",
+ "youtube_channel": "Untold Stories (@untoldstories-z8b, UCfCYsHOoAr5qzldDgRoXNsQ)",
+ "zapier_account": "untoldstories844@gmail.com",
+ "flow": "private preview + Telegram alert ~30 min early, STOP check, then public at slot + live alert",
+ "studio_repo": "Sujalkumar123/Youtube_shorts_automation (branch: main)",
+ "sound": {
+  "voice_fx": "rubberband=pitch=0.93:formant=preserved,highpass=f=70,equalizer=f=150:t=q:w=1:g=3,equalizer=f=320:t=q:w=1.2:g=-1.5,equalizer=f=2200:t=q:w=1:g=1,equalizer=f=7000:t=q:w=1.5:g=-2.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+  "music_db": -26,
+  "music_sa": 110,
+  "music_lp": 2000,
+  "music_sub": 0.65,
+  "note": "user: deeper voice, lower & quieter background with more bass (2026-11-20)",
+  "narration_style": "emotional storyteller: per-sentence pace, dramatic pauses, light echo (2026-11-20)"
+ },
+ "captions": "Hinglish (Roman script), one text layer at a time (docs/RULES.md, 2026-11-25)",
+ "preview_alerts": false,
+ "zapier_budget": "~9 Zapier calls/day for 3 videos (morning trend scan 3 + 2 per video) + watchdog 3/day = ~12 calls = ~24 tasks/day (~720/month). Free plan = 100 tasks/month (not enough); Pro trial ends 2026-12-05.",
+ "prepared_slots": {
+  "2026-11-22 morning": {
+   "youtube": "QmWmgymDXBU",
+   "slug": "surya-tej",
+   "publish_at": "2026-11-22T08:00:00+05:30",
+   "note": "made manually with the ElevenLabs Sahir voice; scheduled with publishAt"
+  },
+  "2026-11-27 20:00": {
+   "slug": "bhangarh-shraap",
+   "media": "branch media: media/bhangarh-shraap.mp4 + -thumb.jpg",
+   "note": "Re-upload of the clean Bhangarh short. 18:45 run: do NOT make a new video; re-send it to the user on Telegram (thumbnail, download button, title, description with 10 hashtags, tags) and tell him not to add any sound in the YouTube app.",
+   "youtube": "pzAP2an7AGI",
+   "status": "uploaded by the user (pzAP2an7AGI); went public via publishAt 14:45Z (20:15 IST), verified by the 18:45 run; first comment posted 14:48Z"
+  },
+  "2026-11-27 16:30": {
+   "slug": "gandhari-shraap",
+   "made": "27 Nov ~01:40 IST in chat (user asked)",
+   "note": "Mythology short for the back test, made in chat and sent on Telegram. The 14:45 run must NOT make a new video; only check the channel and do analytics.",
+   "youtube": "IW6tCInly0Y",
+   "status": "uploaded by the user by hand; processed, private, publishAt 2026-11-27T11:00Z (16:30 IST); added to Mahabharata playlist by the 14:45 run"
+  },
+  "2026-11-28 16:30": {
+   "slug": "yudhishthir-ardh-satya",
+   "lane": "mythology",
+   "note": "made in chat 28 Nov 01:00-ish and sent on Telegram; the 14:45 run must NOT make a new video, only verify upload, playlist (Untold Mahabharata), first comment, analytics",
+   "youtube": "flMB-JPMlhE",
+   "status": "uploaded by the user; processed, 53 s, private, publishAt 2026-11-28T11:02Z (16:32 IST); added to Mahabharata playlist by the 14:45 run; confirmed public 16:33 IST; first comment posted 11:04Z"
+  },
+  "2026-11-28 20:00": {
+   "slug": "kuldhara-gaon",
+   "lane": "horror",
+   "note": "made in chat and sent on Telegram; the 18:45 run must NOT make a new video, only verify upload, first comment, analytics",
+   "youtube": "DbpIBrPFvTQ",
+   "status": "uploaded by the user; processed, 54 s, 1080x1920, private, publishAt 2026-11-28T14:33Z (20:03 IST); verified by the 18:45 run at 18:50 IST; confirmed public 20:04 IST; first comment posted 14:34Z"
+  },
+  "2026-11-29 16:30": {
+   "slug": "ram-lakshman-saza",
+   "lane": "mythology",
+   "length_s": 88.7,
+   "arm": "LONG",
+   "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:03 IST. The 14:45 run must NOT upload again: only confirm it went public at 16:30, post the first comment, and remind the user to set Related video -> Kumbhakarna and pin the comment.",
+   "uploaded": true,
+   "video_id": "lfsYCiNkXhk",
+   "scheduled_publishAt_utc": "2026-11-29T11:00:00Z",
+   "uploaded_via": "Zapier upload_video (private) + own API status.publishAt",
+   "status": "verified 14:47 IST: processed, 89 s, 1080x1920, private, publishAt 11:00Z; added to Untold Ramayana playlist (PLaQlNFDMLkcc) by the 14:45 run; confirmed public 16:31 IST; first comment posted 11:01Z",
+   "reach_warning": "20:00 IST check: public 3.5 h but only 2 views (Kuldhara had ~1,100 at the same age). Status looks clean (public, processed, not made-for-kids). Telegram alert sent 20:01 IST asking the user to check Studio for restrictions/claims. NOTE for the length test: this LONG-arm data point may be confounded by a distribution problem (only difference vs the user's own uploads: uploaded through Zapier upload_video + custom thumbnail)."
+  },
+  "2026-11-29 20:00": {
+   "slug": "shaniwar-wada",
+   "lane": "horror",
+   "length_s": 50.1,
+   "arm": "SHORT",
+   "uploaded": true,
+   "video_id": "FE55DJNlJ2U",
+   "scheduled_publishAt_utc": "2026-11-29T14:30:00Z",
+   "note": "ALREADY UPLOADED AND SCHEDULED in chat 29 Nov 00:20 IST. The 18:45 run must NOT make or upload a video: only confirm it went public at 20:00, post the first comment, remind the user (Related video -> Kumbhakarna, pin comment).",
+   "status": "verified 18:47 IST: processed, PT51S, private, publishAt 14:30Z; confirmed public 20:00 IST; first comment posted 14:30Z (yes/no 'purnima ki raat Shaniwar Wada jaayenge? haan ya na' + tease 'kal shaam 4:30')"
+  },
+  "2026-11-30 16:30": {
+   "lane": "mythology",
+   "arm": "SHORT 50-55 s",
+   "made_in_chat": true,
+   "upload_by": "USER (he schedules it himself in YouTube)",
+   "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps.",
+   "slug": "hanuman-shakti",
+   "length_s": 51.8,
+   "title": "हनुमान जी अपनी ही सारी शक्ति भूल चुके थे!!!",
+   "sent_on_telegram": true,
+   "youtube": "eaG2TOjb03o",
+   "status": "uploaded by the user 11:08Z; public; 52 s, 1080x1920; 341 views / 12 likes at 18:50 IST (checked by the 18:45 run)"
+  },
+  "2026-11-30 20:00": {
+   "lane": "horror",
+   "arm": "LONG 80-95 s",
+   "made_in_chat": true,
+   "upload_by": "USER (he schedules it himself in YouTube)",
+   "note": "Being made in chat on 30 Nov from 14:40 IST. The scheduled run must NOT make, upload or send any video for this slot. Do not Telegram the user about this slot. Only the analytics/notes steps.",
+   "slug": "roopkund-jheel",
+   "length_s": 84.2,
+   "title": "हिमालय की इस झील में सैकड़ों कंकाल पड़े हैं!!!",
+   "sent_on_telegram": true,
+   "youtube": "lrmUlmvfXdI",
+   "status": "uploaded by the user 10:36Z; processed, 85 s, 1080x1920, private, publishAt 2026-11-30T15:00Z (20:30 IST, user chose); verified by the 18:45 run at 18:50 IST"
+  },
+  "2026-12-01 16:30": {
+   "lane": "mythology",
+   "arm": "LONG 80-95 s",
+   "made_in_chat": true,
+   "upload_by": "CHAT (Zapier upload + own-API publishAt)",
+   "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment.",
+   "slug": "karna-shraap",
+   "video_id": "oDQHGID7SoE",
+   "uploaded": true,
+   "scheduled_publishAt": "2026-12-01T11:00:00Z",
+   "duration_s": 91.8,
+   "status": "verified 14:48 IST: processed, 92 s, private, publishAt 11:00Z; added to Mahabharata playlist by the 14:45 run; confirmed public 16:34 IST; first comment posted 11:04Z"
+  },
+  "2026-12-01 20:00": {
+   "lane": "horror",
+   "arm": "SHORT 50-55 s",
+   "made_in_chat": true,
+   "upload_by": "CHAT (Zapier upload + own-API publishAt)",
+   "note": "Being made, uploaded and scheduled in chat on 1 Dec from 14:06 IST. The scheduled run must NOT make, upload or send any video for this slot and must not Telegram about it. Only analytics/notes, and after it goes public, post the first comment.",
+   "slug": "jatinga-pakshi",
+   "video_id": "q1y1BKCn4QI",
+   "uploaded": true,
+   "scheduled_publishAt": "2026-12-01T14:30:00Z",
+   "duration_s": 51.6,
+   "title": "असम के इस गाँव में हर साल पक्षी मरने आते हैं!!! #jatinga #mystery #shorts",
+   "status": "verified 18:50 IST by the 18:45 run: processed, PT52S, private, publishAt 14:30Z; confirmed public 20:01 IST; first comment posted 14:31Z (UgxE3dhfQrdj4FcyRxp4AaABAg)"
+  },
+  "2026-12-02 16:30": {
+   "lane": "mythology",
+   "series": "अनकहा रामायण EP1",
+   "slug": "ravana-ashirwad",
+   "video_id": "4mlQtjLvcp4",
+   "uploaded": true,
+   "scheduled_publishAt": "2026-12-02T11:00:00Z",
+   "duration_s": 66.7,
+   "status": "verified 14:50 IST: processed, PT1M7S, private, publishAt 11:00Z; confirmed public 16:33 IST; first comment posted 11:04Z (Ugyhwnrt4BrY11zwBdd4AaABAg)"
+  },
+  "2026-12-02 20:00": {
+   "lane": "horror",
+   "series": "श्रापित जगहें EP1",
+   "slug": "talakadu",
+   "video_id": "M4quC0oV4QE",
+   "uploaded": true,
+   "scheduled_publishAt": "2026-12-02T14:30:00Z",
+   "duration_s": 70.9,
+   "status": "verified 18:49 IST by the 18:45 run: processed, PT1M11S, private, publishAt 14:30Z; confirmed public 20:00 IST; first comment posted 14:30Z (UgypsadZli6HkAX66k94AaABAg)"
+  },
+  "2026-12-03 16:30": {
+   "lane": "mythology (C)",
+   "series": "अनकहा रामायण EP2",
+   "slug": "kalanemi",
+   "video_id": "wRg3woZ8gVg",
+   "made_in_chat": true,
+   "upload_by": "CHAT (Zapier upload + own-API publishAt)",
+   "scheduled_publishAt": "2026-12-03T11:00:00Z",
+   "duration_s": 66.4,
+   "status": "verified 14:50 IST by the 14:45 run: processed, PT1M7S, private, publishAt 11:00Z, already in Ramayana playlist; confirmed public 16:31 IST; first comment posted 11:01Z (Ugypfu5rVs4AE9ntzFV4AaABAg)"
+  },
+  "2026-12-03 20:00": {
+   "lane": "C (user's own pick)",
+   "slug": "narasimha-user",
+   "video_id": "5W1JtE7b2gM",
+   "upload_by": "USER (by hand, 2 Dec)",
+   "scheduled_publishAt": "2026-12-03T15:03:00Z",
+   "duration_s": 34,
+   "status": "verified 18:48 IST by the 18:45 run: processed, PT34S, private, publishAt 15:03Z (20:33 IST); added to Krishna & Vishnu playlist (PLMA3gKa2CC9s) 13:17Z. No new video made (14:45 run rule: no second evening video on top of the user's upload). Kohinoor still not on the channel. Confirmed public 20:36 IST (25 views at ~3 min); first comment posted 15:06Z (UgzVZqHDFRF_ZCOgXi54AaABAg)."
+  },
+  "2026-12-04 16:30": {
+   "lane": "seasonal (user's own pick, series त्योहार का रहस्य)",
+   "slug": "razai",
+   "video_id": "w4xpqGI3Ofo",
+   "upload_by": "USER (by hand, made in chat 3 Dec night)",
+   "scheduled_publishAt": "2026-12-04T11:03:00Z",
+   "duration_s": 40,
+   "title": "भगवान को भी ठंड लगती है? 🥶 #shorts",
+   "status": "verified 14:50 IST by the 14:45 run: processed, PT40S, private, publishAt 11:03Z (16:33 IST). No new video made. Confirmed public 16:34 IST; first comment posted 11:04Z (UgzK_HrrbEfkTEykrV54AaABAg)."
+  },
+  "2026-12-04 20:00": {
+   "lane": "C (user's own pick, series महाभारत रहस्य)",
+   "slug": "barbarik",
+   "video_id": "ai9xxtgLiMw",
+   "upload_by": "USER (by hand, made in chat 4 Dec ~18:15 IST)",
+   "scheduled_publishAt": "2026-12-04T15:10:00Z",
+   "duration_s": 51,
+   "title": "3 बाण में महाभारत खत्म कर देता ये योद्धा! 😱 #shorts",
+   "status": "verified 18:48 IST by the 18:45 run: processed, PT51S, private, publishAt 15:10Z (20:40 IST); added to Mahabharata playlist (PLX5-yEeFca54). No new video made."
+  }
+ },
+ "voice_engine": "elevenlabs",
+ "eleven_voice": {
+  "name": "Sahir",
+  "id": "4LIpEnnggPcuL2KuRQIO",
+  "plan": "starter 40k credits/month, ~1000 per short"
+ },
+ "kokoro_voice_fx": null,
+ "schedule": {
+  "slots_ist": [
+   "16:30",
+   "20:00"
+  ],
+  "run_starts": [
+   "14:45",
+   "18:45"
+  ],
+  "since": "2026-11-26",
+  "note": "user 2026-11-25: 2 a day at 4:30 PM and 8 PM; replaces 08:00/15:00/20:00; Dec-25 review dropped"
+ },
+ "art_style": "Pattachitra-inspired cut paper (docs/RULES.md: one signature style, never rotated)",
+ "music_db": -29,
+ "brand_badge": false,
+ "first_comment": true,
+ "playlists": {
+  "ramayana": "PLaQlNFDMLkcc",
+  "shiva": "PLIhI3Ztc688g",
+  "krishna_vishnu": "PLMA3gKa2CC9s",
+  "mahabharata": "PLX5-yEeFca54",
+  "cursed_places": "PLVbl_FIFsGOM",
+  "bhakt_kathayein": "PLHcR7rSqGSbQ"
+ },
+ "pending_uploads": {
+  "nizam-heera": {
+   "slot": "2026-12-05 16:30",
+   "title": "निज़ाम का हीरा, एक मुर्दे के जूते में छिपा था!!! #nizam #hyderabad #shorts",
+   "media": "branch media: media/nizam-heera.mp4 + -thumb.jpg",
+   "sent_telegram": "2026-12-05 15:00 IST",
+   "next": "next run: check uploads playlist for this title; if up -> add to playlist? (no Lane A playlist; skip), post first comment 'क्या आप ऐसा हीरा अपनी मेज़ पर रखते? हाँ या ना 👇', drop from pending, git rm from media branch. Never upload it ourselves."
+  }
+ },
+ "short_length_s": [
+  50,
+  55
+ ],
+ "youtube_api": {
+  "status": "connected 2026-11-26 (own Google Cloud project untold-stories-uploader, In production, unverified, NOT audited yet)",
+  "use_now": "ALL reads and light writes go through engine/tools/yt_direct.py / the YouTube API directly: latest uploads, duplicate check, playlists, first comment, analytics (YouTube Analytics API), competitor/trend searches. Zapier is only a fallback.",
+  "uploads": "Until the API audit is approved, videos uploaded through the API are locked private by YouTube. So keep sending the finished video to the user on Telegram for him to upload/schedule by hand (title, description, playlist). After he uploads, the run (or the next run) finds it via the API, adds it to the playlist and posts the first comment. When the user says 'audit approved', switch uploads to yt_direct.py upload + publish.",
+  "quota": "10,000 units/day per project; upload=1,600, search=100, list/insert=1-50."
+ },
+ "backtest_2026_11_27": {
+  "16:30": "NEW mythology short (made by the 14:45 run)",
+  "20:00": "re-upload of bhangarh-shraap (prepared, clean audio; user deleted the 26 Nov upload because of an extra music track)",
+  "decide_on": "2026-11-28 14:45 run, 24 h views",
+  "rule": "Bhangarh < 50% of mythology and < ~600 views -> drop horror, mythology in both slots; else keep 1+1",
+  "result": "28 Nov 00:45 IST: Bhangarh 706 views in ~4.5 h vs Gandhari 154 in ~8 h -> horror kept. Final check with 24-48 h numbers on 29 Nov.",
+  "result_24h": "28 Nov 14:50 IST: Bhangarh pzAP2an7AGI 846 views/12 likes (~24 h) vs Gandhari IW6tCInly0Y 168/6 (~28 h) -> horror lane KEPT (1 horror + 1 mythology a day)."
+ },
+ "lanes_from_2026_11_28": {
+  "16:30": "mythology",
+  "20:00": "horror (famous place + 'mana hai' / forbidden hook, like Bhangarh; not over-covered places)"
+ },
+ "viral_sticker_style": "CANCELLED by user 28 Nov 00:56 - keep the current style (no banner, no emoji titles, no search block, no extra end-card line)",
+ "swap_test_2026_11_29": {
+  "status": "CANCELLED 28 Nov 17:05 - it would have confounded the length test (lane and length changing on the same day). Lanes stay 16:30 mythology / 20:00 horror. Revisit after 2 Dec."
+ },
+ "growth_plan_2026_11_28": {
+  "goal": "100k channel views fast (user 28 Nov 16:51)",
+  "evidence": {
+   "kumbhakarna": {
+    "len_s": 100,
+    "views": 2076,
+    "avg_viewed_pct": 58.2,
+    "avg_dur_s": 58
+   },
+   "ashwatthama": {
+    "len_s": 54,
+    "views": 1289
+   },
+   "bhangarh": {
+    "len_s": 61,
+    "views": 875
+   },
+   "gandhari": {
+    "len_s": 56,
+    "views": 168
+   }
+  },
+  "length_ab_test": {
+   "design": "crossover, lanes fixed",
+   "2026-11-29": {
+    "16:30": "LONG 80-95s",
+    "20:00": "SHORT 50-55s"
+   },
+   "2026-11-30": {
+    "16:30": "SHORT 50-55s",
+    "20:00": "LONG 80-95s"
+   },
+   "2026-12-01": {
+    "16:30": "LONG 80-95s",
+    "20:00": "SHORT 50-55s"
+   },
+   "decide_on": "2026-12-02 14:45 run; compare LONG vs SHORT within each lane on 24h views + averageViewPercentage",
+   "result_2026_12_02": {
+    "mythology": "SHORT Hanuman 1,205 vs LONG Ram 38 / Karna 18 -> SHORT wins",
+    "horror": "SHORT Shaniwar 136 / Jatinga 1 vs LONG Roopkund 31 -> inconclusive (all weak)",
+    "decision": "50-55 s (14-16 lines) for every new short in both lanes from 2 Dec. Already-made 66-78 s shorts (Ravana, Talakadu, Kalanemi, Kohinoor) go out as they are."
+   }
+  },
+  "manual_steps_for_user": [
+   "Related video -> Kumbhakarna (nv-MdlZE2Zc) on every short",
+   "pin the first comment",
+   "send the Studio 'Viewed vs swiped away' screenshot for each short"
+  ],
+  "targets": {
+   "chose_to_view_pct": 70,
+   "avg_viewed_pct_30_60s": 50,
+   "avg_viewed_pct_80_95s": 45
+  }
+ },
+ "title_length_rule_2026_11_28": {
+  "rule": "Hindi title 38-48 characters before hashtags",
+  "evidence": {
+   "41": 2092,
+   "43": 1289,
+   "44": 875,
+   "35": 168,
+   "56": 186,
+   "56b": 24,
+   "61": 4,
+   "65": 52,
+   "69": 46
+  },
+  "note": "over ~50 chars = the feed truncates the hook"
+ },
+ "aspect_warning": {
+  "pzAP2an7AGI": "stored 1920x1080 (horizontal) - may not be in the Shorts feed; exclude from lane comparisons until checked in Studio"
+ },
+ "zapier_upload_status": {
+  "as_of": "2026-11-29T00:03+05:30",
+  "upload_video": "WORKING again (throttle lifted). Test upload lfsYCiNkXhk succeeded with thumbnail.",
+  "scheduling": "Zapier publish_at is Partner-only; schedule instead by uploading private via Zapier, then videos.update status.publishAt with the user's own OAuth client in a chat session (works; the API audit lock applies only to videos.insert from the unaudited project, not to updates)."
+ },
+ "analysis_2026_11_29": {
+  "horror_8pm": {
+   "kuldhara": "1,172 views in 4.1 h (288/h, channel record), like% 0.5",
+   "bhangarh": "940 in 28 h (stored horizontal)"
+  },
+  "myth_430pm": {
+   "yudhishthir": "298 in 7.6 h after title cut (like% 3.4)",
+   "gandhari": "186 in 32 h"
+  },
+  "reading": "Horror at 8 PM gets the reach (2 of 2 hits). Mythology gets better engagement (likes 2.5-3.4% vs 0.5-1.3%) and the subscribers (Kumbhakarna). Lane and slot cannot be separated yet - both horror hits were at 8 PM.",
+  "decision": "Keep 8 PM = horror permanently. Keep 4:30 = mythology through the length test (to 1 Dec). On 2 Dec: if 4:30 mythology still gets under half the views of 8 PM horror, move 4:30 to horror too and keep mythology only for proven famous-name topics."
+ },
+ "series": {
+  "mythology_16_30": {
+   "name": "अनकहा रामायण",
+   "next_ep": 2,
+   "rule": "famous Ramayan character + paradox; legends marked कहा जाता है"
+  },
+  "horror_20_00": {
+   "name": "श्रापित जगहें",
+   "next_ep": 2,
+   "rule": "cursed real place; Bhangarh/Kuldhara count as earlier eps for playlist"
+  },
+  "thumbnail": "thumb2.html style: series pill + EP badge top, max 3 words big at bottom, character big"
+ },
+ "lane_reweight_2026_12_03": {
+  "data_7d_public_views": {
+   "C_mythology_27Nov_2Dec": {
+    "Gandhari": 209,
+    "Yudhishthir": 328,
+    "Ram": 38,
+    "Hanuman": 1318,
+    "Karna": 19,
+    "Ravana": 1,
+    "avg": 319,
+    "median": 124
+   },
+   "B_horror": {
+    "Bhangarh": 1014,
+    "Kuldhara": 1257,
+    "Shaniwar": 137,
+    "Roopkund": 32,
+    "Jatinga": 4,
+    "Talakadu": 41,
+    "avg": 414,
+    "median": 89
+   },
+   "A_kings": "no public short yet (Kohinoor first)"
+  },
+  "decision": "No reweight between B and C: averages are within noise, each lane is carried by one hit, and the upload path (Zapier+API schedule vs user upload) is a bigger confound than the lane. Lane A gets its first data: 16:30 alternates A and C (C at least 3x/week), 20:00 stays B. Re-decide on 2026-12-10 with >=3 Lane A shorts.",
+  "next": "16:30 slot 2026-12-04 = Lane A if no prepared slot"
+ },
+ "upload_path_test_2026_12_04": {
+  "result": "USER upload wins: Narasimha 5W1JtE7b2gM 1,347 views at ~18 h vs Kalanemi wRg3woZ8gVg (Zapier upload + own-API publishAt) 3 views at ~22 h",
+  "decision": "RULES 0p stands: never upload via Zapier/own API; deliver the file on Telegram and the user uploads."
+ }
 }

@@ -1,0 +1,102 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.15,
+ "outro": 0.25,
+ "gap": 0.1,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "निज़ाम का हीरा, एक मुर्दे के जूते में छिपा था",
+ "sources": [
+  "Alexander Malcolm Jacob (Wikipedia; The Quint 'Diamonds Are Not Forever'): Jacob sold the diamond to the 6th Nizam Mahbub Ali Khan in 1891; the Nizam backed out after paying part of the price, a Calcutta High Court case followed (1892), and Jacob died poor in Simla in 1921.",
+  "Jacob Diamond (naturaldiamonds.com / GIA history): ~184.75 carat; found by the 7th Nizam Mir Osman Ali Khan in a shoe of his late father (d. 1911) and used as a paperweight; bought by the Government of India in 1995 with the Nizam's jewels, kept in the Reserve Bank of India vault.",
+  "TIME magazine cover, 22 Feb 1937: Mir Osman Ali Khan called the world's richest man.",
+  "That the 6th Nizam thought the stone unlucky is a widely told account, labelled कहा जाता है."
+ ],
+ "lines": [
+  {
+   "text": "निज़ाम का हीरा, एक मुर्दे के जूते में छिपा था.",
+   "caps": "*Nizam ka heera | ek *murde ke joote mein | chhipa tha",
+   "speed": 1.04,
+   "gap": 0.08
+  },
+  {
+   "text": "और जिसने उसे बेचा था, वो कंगाल होकर मरा.",
+   "caps": "Jisne becha tha | woh *kangaal | hokar mara"
+  },
+  {
+   "text": "उन्नीस सौ ग्यारह. हैदराबाद के निज़ाम की मौत होती है.",
+   "caps": "*1911 | Hyderabad ke Nizam ki | *maut hoti hai"
+  },
+  {
+   "text": "बेटा पिता का कमरा खोलता है... एक पुराने जूते में, कुछ चमक रहा था.",
+   "caps": "Beta kamra kholta hai | ek purane *joote mein | kuch *chamak raha tha",
+   "gap": 0.2
+  },
+  {
+   "text": "मुर्गी के अंडे जितना बड़ा हीरा. एक सौ पचासी कैरेट.",
+   "caps": "*Murgi ke ande | jitna bada heera | *185 carat",
+   "speed": 1.0
+  },
+  {
+   "text": "पर एक राजा, इतना बड़ा हीरा, जूते में क्यों छुपाएगा?",
+   "caps": "Raja heera | *joote mein | kyun *chhupayega?",
+   "gap": 0.2
+  },
+  {
+   "text": "बीस साल पहले, एक रहस्यमयी जौहरी ने, ये हीरा उन्हें बेचा था.",
+   "caps": "20 saal pehle | ek *rahasyamayi jauhari ne | ye heera becha tha"
+  },
+  {
+   "text": "फिर सौदा टूटा. कलकत्ता में मुक़दमा चला. और जौहरी बर्बाद हो गया.",
+   "caps": "Sauda *toota | Calcutta mein *muqadma | jauhari *barbaad"
+  },
+  {
+   "text": "कहा जाता है, निज़ाम इस हीरे को मनहूस मानते थे.",
+   "caps": "Kaha jaata hai | Nizam ise *manhoos | maante the",
+   "speed": 0.98,
+   "gap": 0.2
+  },
+  {
+   "text": "पर असली हैरानी, अभी बाकी थी...",
+   "caps": "Par asli *hairani | abhi baaki thi",
+   "gap": 0.2
+  },
+  {
+   "text": "नए निज़ाम ने उसे तिजोरी में नहीं रखा.",
+   "caps": "Naye Nizam ne | *tijori mein | nahi rakha"
+  },
+  {
+   "text": "काग़ज़ दबाने के लिए, उसे पेपरवेट बना दिया.",
+   "caps": "Kaagaz dabane ke liye | *paperweight | bana diya",
+   "speed": 0.98,
+   "gap": 0.2
+  },
+  {
+   "text": "ये थे मीर उस्मान अली ख़ान. उस वक़्त, दुनिया के सबसे अमीर आदमी.",
+   "caps": "*Mir Osman Ali Khan | duniya ke | sabse *ameer aadmi",
+   "speed": 0.98
+  },
+  {
+   "text": "और ये था, जैकब डायमंड. आज भी, रिज़र्व बैंक की तिजोरी में बंद.",
+   "caps": "Ye tha | *Jacob Diamond | aaj bhi | RBI ki *tijori mein",
+   "speed": 0.98,
+   "gap": 0.2
+  },
+  {
+   "text": "फॉलो करें, Untold Stories.",
+   "caps": "Follow karein | *Untold Stories"
+  }
+ ]
+}

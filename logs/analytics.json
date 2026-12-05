@@ -814,5 +814,106 @@
    "eaG2TOjb03o Hanuman (USER)": "1,323 / 40 likes"
   },
   "lesson": "Upload-path test decided: user upload Narasimha 1,347 vs Zapier+own-API Kalanemi 3 in the same 24 h. Every Zapier/own-API short since 30 Nov is near zero. RULES 0p (user uploads by hand) confirmed."
+ },
+ {
+  "date": "2026-12-05",
+  "run": "14:45",
+  "window": "2026-11-28..2026-12-05 (report lags; 3 Dec+ missing)",
+  "report_video_top": [
+   {
+    "id": "eaG2TOjb03o",
+    "topic": "Hanuman",
+    "views": 1320,
+    "avg_pct": 47.78,
+    "subs": 5
+   },
+   {
+    "id": "DbpIBrPFvTQ",
+    "topic": "Kuldhara",
+    "views": 1257,
+    "avg_pct": 40.28,
+    "subs": 1
+   },
+   {
+    "id": "flMB-JPMlhE",
+    "topic": "Yudhishthir",
+    "views": 332,
+    "avg_pct": 45.7,
+    "subs": 1
+   },
+   {
+    "id": "pzAP2an7AGI",
+    "topic": "Bhangarh",
+    "views": 159,
+    "avg_pct": 53.97,
+    "subs": 0
+   },
+   {
+    "id": "FE55DJNlJ2U",
+    "topic": "?",
+    "views": 137,
+    "avg_pct": 53.9,
+    "subs": 0
+   },
+   {
+    "id": "nv-MdlZE2Zc",
+    "topic": "Kumbhakarna",
+    "views": 97,
+    "avg_pct": 60.62,
+    "subs": 0
+   },
+   {
+    "id": "IW6tCInly0Y",
+    "topic": "Gandhari",
+    "views": 41,
+    "avg_pct": 59.3,
+    "subs": 0
+   },
+   {
+    "id": "M4quC0oV4QE",
+    "topic": "Talakadu",
+    "views": 41,
+    "avg_pct": 42.0,
+    "subs": 0
+   },
+   {
+    "id": "lrmUlmvfXdI",
+    "topic": "Roopkund",
+    "views": 32,
+    "avg_pct": 36.5,
+    "subs": 0
+   },
+   {
+    "id": "oDQHGID7SoE",
+    "topic": "Karna",
+    "views": 20,
+    "avg_pct": 54.44,
+    "subs": 0
+   },
+   {
+    "id": "q1y1BKCn4QI",
+    "topic": "Jatinga",
+    "views": 4,
+    "avg_pct": 42.24,
+    "subs": 0
+   },
+   {
+    "id": "4mlQtjLvcp4",
+    "topic": "Ravana EP1",
+    "views": 1,
+    "avg_pct": 5.97,
+    "subs": 0
+   }
+  ],
+  "public_now_14_55": {
+   "ai9xxtgLiMw Barbarik 51s (user)": 1172,
+   "w4xpqGI3Ofo Razai 40s (user)": 933,
+   "5W1JtE7b2gM Narasimha 34s (user)": 1221,
+   "wRg3woZ8gVg Kalanemi (zapier)": 4,
+   "M4quC0oV4QE Talakadu": 58,
+   "4mlQtjLvcp4 Ravana": 2,
+   "q1y1BKCn4QI Jatinga": 6,
+   "oDQHGID7SoE Karna": 27
+  }
  }
 ]
