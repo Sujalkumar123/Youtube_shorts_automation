@@ -1,0 +1,123 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "हनुमान जी ने अपनी रामायण समुद्र में क्यों फेंकी? 😱",
+ "sources": [
+  "Popular legend of Hanumad Ramayana (Hanuman inscribing Ram katha on Himalayan rock with his nails; Valmiki; slabs cast into the sea) — told as कहा जाता है / मान्यता"
+ ],
+ "lines": [
+  {
+   "text": "हनुमान जी ने अपनी ही लिखी रामायण, समुद्र में फेंक दी थी!",
+   "sp": "N",
+   "caps": "Apni hi *Ramayan | *samudra mein",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "लंका विजय के बाद, हनुमान जी हिमालय चले गए.",
+   "sp": "N",
+   "caps": "Lanka vijay | *Himalaya",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "वहाँ उन्होंने अपने नाखूनों से, पत्थर की शिलाओं पर, पूरी राम कथा लिख दी.",
+   "sp": "N",
+   "caps": "*Nakhoon se | *shilaon par",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "इसे कहते हैं, हनुमद रामायण.",
+   "sp": "N",
+   "caps": "*Hanumad | Ramayan",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "उधर महर्षि वाल्मीकि भी, अपनी रामायण पूरी करके, हनुमान जी को दिखाने आए.",
+   "sp": "N",
+   "caps": "Maharshi *Valmiki | apni *Ramayan",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "पर शिलाएं पढ़ते ही, उनकी आँखें भर आईं.",
+   "sp": "N",
+   "caps": "Aankhein | *bhar aayi",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "हनुमान, तुम्हारी रामायण के आगे, मेरी रामायण कोई नहीं पढ़ेगा.",
+   "sp": "VAL",
+   "caps": "Meri Ramayan | *koi nahi padhega",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "हनुमान जी ने एक पल भी नहीं सोचा.",
+   "sp": "N",
+   "caps": "Ek pal bhi | *nahi socha",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "उन्होंने सारी शिलाएं उठाईं, और समुद्र में फेंक दीं!",
+   "sp": "N",
+   "caps": "Saari *shilayein | *samudra mein",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "मुनिवर, मुझे यश नहीं चाहिए. मेरे लिए तो राम नाम ही काफी है.",
+   "sp": "HAN",
+   "caps": "*Yash nahi | *Ram naam kaafi",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "इसीलिए आज हम, वाल्मीकि रामायण पढ़ते हैं.",
+   "sp": "N",
+   "caps": "Isiliye aaj | *Valmiki Ramayan",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "कहा जाता है, सदियों बाद उन शिलाओं में से एक, किनारे पर मिली थी.",
+   "sp": "N",
+   "caps": "Sadiyon baad | ek *shila mili",
+   "speed": 1.08,
+   "gap": 0.04
+  },
+  {
+   "text": "ऐसी भक्ति और कहाँ मिलेगी? कमेंट में लिखो, जय बजरंगबली.",
+   "sp": "N",
+   "caps": "Aisi *bhakti | *Jai Bajrangbali",
+   "speed": 1.08,
+   "gap": 0.04
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "VAL": "PboFIQ6kckfADmG3UQYF",
+  "HAN": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1
+}
