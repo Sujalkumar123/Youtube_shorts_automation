@@ -915,5 +915,76 @@
    "q1y1BKCn4QI Jatinga": 6,
    "oDQHGID7SoE Karna": 27
   }
+ },
+ {
+  "date": "2026-12-06",
+  "window": "2026-11-29..2026-12-06 (report lags)",
+  "report": [
+   [
+    "eaG2TOjb03o",
+    "Hanuman",
+    1324,
+    47.76,
+    40,
+    5
+   ],
+   [
+    "5W1JtE7b2gM",
+    "Narasimha",
+    1175,
+    58.56,
+    11,
+    0
+   ],
+   [
+    "M4quC0oV4QE",
+    "Talakadu",
+    50,
+    41.76,
+    0,
+    0
+   ],
+   [
+    "lrmUlmvfXdI",
+    "Roopkund",
+    33,
+    36.5,
+    2,
+    0
+   ],
+   [
+    "oDQHGID7SoE",
+    "Karna",
+    27,
+    54.57,
+    0,
+    0
+   ],
+   [
+    "nv-MdlZE2Zc",
+    "Kumbhakarna",
+    24,
+    80.27,
+    0,
+    0
+   ],
+   [
+    "q1y1BKCn4QI",
+    "Jatinga",
+    6,
+    34.81,
+    0,
+    0
+   ]
+  ],
+  "public_now": {
+   "AxtniiYrMjQ Hanumad (40s, user, ~18h)": 1,
+   "2xZvO0JDZVc Nizam (56s, user, ~22h, Lane A)": 52,
+   "ai9xxtgLiMw Barbarik": 1335,
+   "w4xpqGI3Ofo Razai": 1157,
+   "5W1JtE7b2gM Narasimha": 1227,
+   "eaG2TOjb03o Hanuman": 1327,
+   "nv-MdlZE2Zc Kumbhakarna": 2180
+  }
  }
 ]

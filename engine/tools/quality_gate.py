@@ -20,7 +20,11 @@ v = [s for s in streams if s.get('codec_type') == 'video']; a = [s for s in stre
 dur = float(fmt.get('duration', 0)); size = int(fmt.get('size', 0))
 if not v or (v[0].get('width'), v[0].get('height')) != (1080, 1920): fails.append(f"video is not 1080x1920 ({v[0].get('width') if v else '-'}x{v[0].get('height') if v else '-'})")
 if not a: fails.append('no audio track')
-if not 40 <= dur <= 100: fails.append(f"length {dur:.1f} s is outside 40-100 s (RULES.md 0l: short slot 50-55 s, long slot 80-95 s)")
+_loop = False
+try: _loop = bool(json.load(open(Path(sys.argv[1]) / 'script.json', encoding='utf-8')).get('loop'))
+except Exception: pass
+_lo = 25 if _loop else 40   # RULES.md 0q (6 Dec 2026): loop shorts are 25-35 s
+if not _lo <= dur <= 100: fails.append(f"length {dur:.1f} s is outside {_lo}-100 s (RULES.md 0q loop 25-35 s / 0l)")
 if size > 35 * 1024 * 1024: fails.append(f'file is {size / 1048576:.1f} MB (> 35 MB)')
 
 # 2. audio level + voice clarity

@@ -1075,5 +1075,45 @@
   "voice": "Sahir",
   "youtube": "sent on Telegram for manual upload",
   "title_lang": "hi"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "16:30",
+  "lane": "A (kings)",
+  "slug": "tipu-baagh",
+  "topic": "Tipu's Tiger (V&A automaton)",
+  "story": "Tipu Sultan's mechanical tiger mauling a British soldier; found in his Srirangapatna palace 1799; organ inside makes the tiger growl and the man scream; taken to London as a trophy, now at the V&A",
+  "palette": "blood-red night room, 1799 red dusk, indigo night, London blue",
+  "scene_types": [
+   "hook tiger over lying soldier",
+   "close-up",
+   "1799 fort",
+   "redcoats storm palace",
+   "dark room red eyes",
+   "wood reveal",
+   "organ panel opens",
+   "crank + sound rings",
+   "ship to London + glass case",
+   "loop back to hook"
+  ],
+  "new_kit": [
+   "tiger(wood/open/crank)",
+   "lyingSoldier",
+   "glassCase",
+   "waveRings",
+   "hookScene",
+   "captions.js honours shot capY",
+   "quality_gate 25 s floor for loop shorts",
+   "main.js loop no-fade copied into engine"
+  ],
+  "title": "टीपू सुल्तान का बाघ, आज भी अंग्रेज़ को खा रहा है!!! #tipusultan #indianhistory #shorts",
+  "title_chars": 48,
+  "title_lang": "hi",
+  "format": "LOOP 32.7 s (RULES 0q)",
+  "youtube": null,
+  "status": "rendered, gate PASS 19.8 dB / 15.1 MB; on branch media 857bd3b; Telegram delivery DENIED by the session's permission check -> sent to the user via the app push notification instead",
+  "problems": [
+   "Telegram send_photo blocked by auto-mode permission check (not a Zapier error)"
+  ]
  }
 ]

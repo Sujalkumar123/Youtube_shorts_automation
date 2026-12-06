@@ -141,7 +141,7 @@ function draw(t) {
   if (STYLE.patta) pattaFrame();
   if (OP.script && OP.script.brand_badge) drawBrand();
   drawHookBanner(t);
-  const fade = Math.min((OP.script && OP.script.banner) ? 1 : clamp(t / 0.25), clamp((T.dur - t) / 0.35));   // no fade-in when a hook banner is on: frame 1 = feed thumbnail
+  const fade = (OP.script && OP.script.loop) ? 1 : Math.min((OP.script && OP.script.banner) ? 1 : clamp(t / 0.25), clamp((T.dur - t) / 0.35));   // no fade-in when a hook banner is on: frame 1 = feed thumbnail
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   CAP.y = sh.capY ?? 1400;   // per shot: put the caption in an empty part of the frame (shot.capY)
   if (!/[?&]nocap/.test(location.search)) drawCaption(t);

@@ -1,0 +1,109 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "टीपू सुल्तान का बाघ, आज भी अंग्रेज़ को खा रहा है!!! #tipusultan #indianhistory #shorts",
+ "sources": [
+  "Victoria and Albert Museum, London: 'Tipu's Tiger' (c. 1793, Mysore), museum no. 2545(IS) - automaton with an organ inside; the man's arm moves and he wails, the tiger grunts",
+  "Taken from Tipu Sultan's palace at Seringapatam after the siege of 4 May 1799; shown at the East India Company museum, London, then the V&A"
+ ],
+ "cast": {
+  "N": "4LIpEnnggPcuL2KuRQIO"
+ },
+ "max_pause": 0.1,
+ "loop": true,
+ "lines": [
+  {
+   "text": "टीपू सुल्तान का बाघ, आज भी अंग्रेज़ को खा रहा है.",
+   "sp": "N",
+   "caps": "Tipu Sultan ka *baagh | aaj bhi angrez ko | *kha raha hai",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "और वो अंग्रेज़, आज भी चीख़ता है.",
+   "sp": "N",
+   "caps": "Aur wo angrez | aaj bhi *cheekhta hai",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "सत्रह सौ निन्यानवे. श्रीरंगपट्टनम में टीपू मारा गया.",
+   "sp": "N",
+   "caps": "Satrah sau ninyaanve | Srirangapatnam mein | Tipu *maara gaya",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "अंग्रेज़ उसका महल लूटने घुसे.",
+   "sp": "N",
+   "caps": "Angrez mahal | *lootne ghuse",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "और एक बंद कमरे में, उन्हें एक बाघ मिला.",
+   "sp": "N",
+   "caps": "Ek band kamre mein | ek *baagh mila",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "बाघ, एक गोरे सैनिक की गर्दन पर चढ़ा था.",
+   "sp": "N",
+   "caps": "Gore sainik ki | *gardan par",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "पर वो बाघ... लकड़ी का था.",
+   "sp": "N",
+   "caps": "Par wo baagh | *lakdi ka tha",
+   "speed": 1.12,
+   "gap": 0.12
+  },
+  {
+   "text": "उसके पेट में, एक बाजा छिपा था.",
+   "sp": "N",
+   "caps": "Pet mein chhipa | ek *baaja",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "हैंडल घुमाओ, तो बाघ गुर्राता है, और सैनिक हाथ उठाकर चीख़ता है.",
+   "sp": "N",
+   "caps": "Handle ghumao | baagh *gurrata hai | sainik haath uthakar | *cheekhta hai",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "अंग्रेज़ उसे लंदन ले गए, जीत की ट्रॉफी बनाकर.",
+   "sp": "N",
+   "caps": "*London le gaye | jeet ki trophy banakar",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "ये टीपू की हार है, या जीत? कमेंट में बताओ. क्योंकि लंदन में, आज भी,",
+   "sp": "N",
+   "caps": "*Haar ya jeet? | Comment mein batao | Kyunki London mein | aaj bhi",
+   "speed": 1.12,
+   "gap": 0.03
+  }
+ ]
+}
