@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "शिवलिंग की पूरी परिक्रमा क्यों नहीं करते? 😱",
+ "sources": [
+  "Temple tradition: ardha parikrama of Shivling, not crossing the somsutra/jalaheri (nirmali) — told as मान्यता",
+  "Legend of Gandharva Pushpadanta losing his powers after stepping on Shiva nirmalya, then composing Shiva Mahimna Stotra"
+ ],
+ "lines": [
+  {
+   "text": "शिवलिंग की पूरी परिक्रमा, कभी मत करना!",
+   "sp": "N",
+   "caps": "Poori *parikrama | kabhi *mat karna!",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "शिवलिंग से जो जल बहकर निकलता है, उसे कहते हैं निर्मली.",
+   "sp": "N",
+   "caps": "Ye jal ka rasta | *Nirmali",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "मान्यता है, इसमें शिव जी की ऊर्जा बहती है. इसे लांघना नहीं चाहिए.",
+   "sp": "N",
+   "caps": "Shiv ki *urja | *langhna nahi",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, गंधर्वराज पुष्पदंत ने अनजाने में, शिव निर्माल्य लांघ दिया.",
+   "sp": "N",
+   "caps": "Gandharvraj *Pushpadant | *langh diya",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "और पल भर में, उनकी सारी दिव्य शक्तियाँ चली गईं!",
+   "sp": "N",
+   "caps": "Saari *shaktiyan | *chali gayi!",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "तब उन्होंने शिव महिम्न स्तोत्र रचा, और महादेव को मनाया.",
+   "sp": "N",
+   "caps": "*Shiv Mahimna | *Stotra",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "इसीलिए परिक्रमा, निर्मली तक जाकर, वापस लौटती है.",
+   "sp": "N",
+   "caps": "Nirmali tak | *wapas",
+   "speed": 1.12,
+   "gap": 0.03
+  },
+  {
+   "text": "आप पूरी करते थे, या आधी? कमेंट में बताओ. और याद रखना,",
+   "sp": "N",
+   "caps": "*Poori ya *aadhi? | Yaad rakhna",
+   "speed": 1.12,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

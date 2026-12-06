@@ -236,3 +236,12 @@ Not proven, but the pattern is strong. Until a test says otherwise:
 - Do NOT call videos.update / videos.insert from our own API project.
 - Deliver the file + title + description + thumbnail via Telegram.
 - The user uploads and schedules from the YouTube app or Studio.
+
+## 0q. Break the "1K wall" (2026-12-06)
+Data: Hanuman 1,327 · Narasimha 1,227 · Barbarik 1,335 · Razai 1,155 — all freeze at ~1.2-1.3K, avg view % only 47-58%, likes 11-40, comments ~1, shares ~0.
+Reference the user sent: Abhishek Side "Why are your YouTube Shorts views stuck at 1K?" (1.2M views) — YouTube judges a few signals in the first 24 h. Our build rules from now on:
+1. HOOK FRAME 0: no fade-in; frame 0 already shows the subject + a question/claim on screen; first strong beat (slam/X) by 0.3 s. Set `"loop": true` in script.json (main.js then skips both fades).
+2. 25-35 s, not 50 s: aim for 80-100%+ average view; cut background lines.
+3. SEAMLESS LOOP: last line ends mid-thought ("…और याद रखना,") and the last shot reuses the hook composition, so the replay reads as one sentence.
+4. Binary comment question in the script ("पूरी या आधी?") + user pins the same question as first comment, replies to every comment in hour 1, shares to 2-3 groups. Never delete/re-upload.
+First test: examples/parikrama (25.3 s loop).
