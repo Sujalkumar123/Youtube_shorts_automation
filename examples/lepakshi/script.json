@@ -1,13 +1,13 @@
 {
  "voice": "eleven:Sahir",
- "eleven_voice": "4LIpEnnggPcuL2KuRQIO",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
  "eleven_model": "eleven_multilingual_v2",
  "eleven_stability": 0.42,
  "eleven_style": 0.4,
  "eleven_speed": 1.16,
- "lead": 0.15,
- "outro": 0.25,
- "gap": 0.1,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
  "breaths": false,
  "music": "tension",
  "music_db": -29,
@@ -17,89 +17,72 @@
  "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
  "brand_badge": false,
  "style": "pattachitra",
- "title": "लेपाक्षी मंदिर की दीवार पर, खून के दो धब्बे हैं",
+ "title": "ये खंभा ज़मीन को छूता ही नहीं! 😱 लेपाक्षी",
  "sources": [
-  "Veerabhadra Temple, Lepakshi (Wikipedia; Incredible India, Govt. of India): built c. 1530 CE under the Vijayanagara king Achyuta Deva Raya by the brothers Virupanna and Viranna, governors at Penukonda; ASI-protected monument; famous hanging pillar and unfinished Kalyana Mandapa.",
-  "Legend (Deccan Herald 'One name, many stories'; temple guides): Virupanna was accused of spending the royal treasury on the temple, was ordered blinded and blinded himself; two reddish marks on a wall near the unfinished mandapa are shown as his eyes. Told as कहा जाता है.",
-  "Hanging pillar: a British engineer is said to have tried to move it to find its support (Tribune India; told as कहा जाता है)."
+  "Veerabhadra temple, Lepakshi, Andhra Pradesh (Vijayanagara, 16th c.) — ~70 pillars, one \"hanging pillar\" with a gap at its base; visitors pass cloth under it",
+  "Popular account of a British engineer trying to find its support and dislodging it slightly — told as कहा जाता है"
  ],
  "lines": [
   {
-   "text": "लेपाक्षी मंदिर की दीवार पर, खून के दो धब्बे हैं.",
-   "caps": "*Lepakshi mandir ki deewar par | khoon ke *do dhabbe",
-   "speed": 1.04,
-   "gap": 0.3
+   "text": "एक मंदिर, जिसका खंभा ज़मीन को छूता ही नहीं!",
+   "sp": "N",
+   "caps": "Zameen ko | *chhoota hi nahi!",
+   "speed": 1.14,
+   "gap": 0.03
   },
   {
-   "text": "कहते हैं, ये धब्बे किसी की आँखों से गिरे थे.",
-   "caps": "Kehte hain | kisi ki *aankhon se | gire the",
-   "gap": 0.3
+   "text": "आंध्र प्रदेश का लेपाक्षी मंदिर. यहाँ करीब सत्तर खंभे हैं.",
+   "sp": "N",
+   "caps": "*Lepakshi | *70 khambe",
+   "speed": 1.14,
+   "gap": 0.03
   },
   {
-   "text": "आंध्र प्रदेश. पाँच सौ साल पुराना, वीरभद्र मंदिर.",
-   "caps": "*Andhra Pradesh | 500 saal purana | *Veerabhadra mandir"
+   "text": "पर इनमें से एक खंभा, हवा में लटका हुआ है!",
+   "sp": "N",
+   "caps": "Ek khambha | *hawa mein!",
+   "speed": 1.14,
+   "gap": 0.03
   },
   {
-   "text": "यहाँ एक खंभा, ज़मीन को छूता तक नहीं.",
-   "caps": "Ek *khambha | zameen ko | *chhoota tak nahi",
-   "gap": 0.3
+   "text": "लोग इसके नीचे से, कपड़ा आर-पार निकाल देते हैं.",
+   "sp": "N",
+   "caps": "Neeche se | *kapda paar",
+   "speed": 1.14,
+   "gap": 0.03
   },
   {
-   "text": "कहा जाता है, एक अंग्रेज़ ने उसे हिलाया, तो पूरा मंडप काँप उठा.",
-   "caps": "Ek *angrez ne hilaya | poora mandap | *kaanp utha",
-   "gap": 0.3
+   "text": "कहा जाता है, अंग्रेज़ों के ज़माने में, एक इंजीनियर ने इसका राज़ जानने के लिए, इसे हिलाया.",
+   "sp": "N",
+   "caps": "Ek *engineer | *hilaya",
+   "speed": 1.14,
+   "gap": 0.03
   },
   {
-   "text": "पर असली डर, एक अधूरे मंडप में छिपा है.",
-   "caps": "Par asli *darr | ek *adhoore mandap mein",
-   "speed": 0.98,
-   "gap": 0.2
+   "text": "खंभा ज़रा सा खिसका, और आसपास के खंभे भी हिल गए!",
+   "sp": "N",
+   "caps": "Baaki *khambe | *hil gaye!",
+   "speed": 1.14,
+   "gap": 0.03
   },
   {
-   "text": "कहा जाता है, उसे बनाने वाले को, एक दिन सज़ा सुनाई गई.",
-   "caps": "Banane wale ko | ek din | *saza sunayi gayi"
+   "text": "वो डर गया, और उसे वैसे ही छोड़ दिया. आज तक, ये राज़ कोई नहीं सुलझा पाया.",
+   "sp": "N",
+   "caps": "Aaj tak | *raaz",
+   "speed": 1.14,
+   "gap": 0.03
   },
   {
-   "text": "इल्ज़ाम था, राजा का ख़ज़ाना, बिना पूछे मंदिर पर लुटा दिया.",
-   "caps": "Ilzaam tha | raja ka *khazana | mandir par *luta diya"
-  },
-  {
-   "text": "सज़ा थी... उसकी दोनों आँखें छीन ली जाएँ.",
-   "caps": "Saza thi | dono *aankhein | chheen li jaayein",
-   "speed": 0.98,
-   "gap": 0.35
-  },
-  {
-   "text": "पर सिपाही पहुँचते, उससे पहले ही...",
-   "caps": "Par sipahi | *pahunchte | usse pehle hi",
-   "gap": 0.35
-  },
-  {
-   "text": "उसने ख़ुद अपनी आँखें, इसी दीवार पर फेंक दीं.",
-   "caps": "Usne *khud | apni aankhein | isi *deewar par",
-   "speed": 0.96,
-   "gap": 0.45
-  },
-  {
-   "text": "वो था, विजयनगर का ख़ज़ांची... विरुपन्ना.",
-   "caps": "Woh tha | Vijayanagar ka khazanchi | *Virupanna",
-   "speed": 0.95,
-   "gap": 0.4
-  },
-  {
-   "text": "उसका मंडप, आज तक कभी पूरा नहीं हुआ.",
-   "caps": "Uska mandap | *aaj tak | poora nahi hua",
-   "gap": 0.3
-  },
-  {
-   "text": "और दीवार पर, उसकी आँखें... आज भी मंदिर को देख रही हैं.",
-   "caps": "Aur deewar par | uski *aankhein | *aaj bhi dekh rahi hain",
-   "speed": 0.97,
-   "gap": 0.2
-  },
-  {
-   "text": "फॉलो करें, Untold Stories.",
-   "caps": "Follow karein | *Untold Stories"
+   "text": "आप वहाँ गए हो? कमेंट में बताओ. क्योंकि ये है,",
+   "sp": "N",
+   "caps": "Gaye ho? | *Comment karo",
+   "speed": 1.14,
+   "gap": 0.03
   }
- ]
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
 }

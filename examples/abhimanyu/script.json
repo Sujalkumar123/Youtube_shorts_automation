@@ -1,0 +1,94 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "गर्भ में सीखी अधूरी बात ने ले ली जान! 😱 अभिमन्यु",
+ "sources": [
+  "Mahabharata (popular telling): Abhimanyu learned to enter the Chakravyuha in the womb while Arjuna explained it to Subhadra; Drona Parva — killed inside the formation by several maharathis"
+ ],
+ "lines": [
+  {
+   "text": "माँ के गर्भ में सीखा, एक अधूरा राज़, जो उसकी मौत की वजह बन गया!",
+   "sp": "N",
+   "caps": "*Garbh mein | *adhoora raaz!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "अर्जुन, गर्भवती सुभद्रा को, चक्रव्यूह तोड़ने का तरीका बता रहे थे.",
+   "sp": "N",
+   "caps": "Arjun aur *Subhadra | *Chakravyuh",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "और गर्भ में बैठा बच्चा, सब कुछ सुन रहा था.",
+   "sp": "N",
+   "caps": "Garbh mein *bachcha | *sun raha tha",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "अंदर जाने का रास्ता बताया ही था, कि सुभद्रा को नींद आ गई.",
+   "sp": "N",
+   "caps": "*Andar ka rasta | *neend aa gayi",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "और बाहर निकलने का रास्ता, अभिमन्यु कभी सीख ही नहीं पाया.",
+   "sp": "N",
+   "caps": "*Bahar ka rasta | kabhi *nahi",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "सोलह साल बाद, महाभारत में बना चक्रव्यूह. और अभिमन्यु, अकेला अंदर घुस गया!",
+   "sp": "N",
+   "caps": "*16 saal baad | *akela andar!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "सात महारथियों ने उसे घेर लिया. टूटे पहिये से भी, वो लड़ता रहा!",
+   "sp": "N",
+   "caps": "*7 maharathi | toote *pahiye se",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "पर बाहर का रास्ता, उसे कभी पता ही नहीं था.",
+   "sp": "N",
+   "caps": "Bahar ka rasta | *pata nahi tha",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "इस वीर के लिए, जय अभिमन्यु लिखो. क्योंकि,",
+   "sp": "N",
+   "caps": "*Jai Abhimanyu",
+   "speed": 1.14,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

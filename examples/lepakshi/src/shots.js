@@ -1,10 +1,10 @@
-// लेपाक्षी मंदिर की दीवार पर, खून के दो धब्बे हैं — Lepakshi, Virupanna legend (Lane B). Kit from examples/nizam-heera + new: stoneWall, stains, virupanna, hangPillar, halfMandap.
-// Veerabhadra Temple, Lepakshi (c. 1530, Achyuta Deva Raya); legend labelled कहा जाता है.
+// श्रीकृष्ण को भी एक श्राप मिला था — Gandhari's curse. Pattachitra-inspired cut paper.
+// Mahabharata, Stri Parva 25; Mausala Parva.
 import { ctx, W, H, TAU, clamp, lerp, seg, eo, eio, eob, rnd, circle } from './core/lib.js';
 import { L, Le, Wd } from './core/timing.js';
 import * as K from './core/kit.js';
 import { A, gradSky, paperGrain, stars, glow, rgba, godRays, mist, motes, vignette } from './atmos.js';
-import { raja, devi, lightning, krishna, shivling, rain, rishi, warrior } from './cast.js';
+import { raja, devi, lightning, krishna, shivling, rain, rishi, vishnu, warrior, hanuman } from './cast.js';
 const { cut, P_rr, P_poly, P_circ } = K;
 const RAV = { robe: '#4A0E1E', sash: '#D9A83C' };
 // Pattachitra palette
@@ -206,273 +206,285 @@ function dwarka(x, y, s, t, sink = 0) { ctx.save(); ctx.translate(x, y + sink * 
   for (let i = -3; i <= 3; i++) { const hh = 260 + (3 - Math.abs(i)) * 90; cut(P_rr(i * 150 - 60, -hh, 120, hh, 6), i % 2 ? '#E8C890' : '#F2D8A0', { shadow: 0.3, edge: 3 }); cut(() => { ctx.beginPath(); ctx.moveTo(i * 150 - 66, -hh); ctx.quadraticCurveTo(i * 150, -hh - 120, i * 150 + 66, -hh); ctx.closePath(); }, PT.ochre, { shadow: 0, edge: 3 }); cut(P_rr(i * 150 - 3, -hh - 170, 6, 60, 2), PT.ink, { shadow: 0, edge: 0 }); cut(P_poly([[i * 150 + 3, -hh - 170], [i * 150 + 40, -hh - 160], [i * 150 + 3, -hh - 150]]), PT.ver, { shadow: 0, edge: 1 }); }
   ctx.restore(); }
 
-// ---------- Bhangarh kit ----------
-function fortRuin(x, y, s, t, o = {}) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const col = o.col || '#6E4A36', dk = o.dk || '#4A3022';
-  cut(() => { ctx.beginPath(); ctx.moveTo(-620, 0); ctx.lineTo(-520, -180); ctx.lineTo(-300, -260); ctx.lineTo(0, -300); ctx.lineTo(320, -250); ctx.lineTo(560, -170); ctx.lineTo(640, 0); ctx.closePath(); }, '#3A2A22', { shadow: 0.3, edge: 4 });
-  const blocks = [[-430, -250, 160, 140], [-250, -330, 220, 200], [10, -400, 180, 260], [220, -330, 170, 170], [400, -250, 130, 110]];
-  for (const [bx, by, bw, bh] of blocks) { cut(P_rr(bx, by, bw, bh, 4), col, { shadow: 0.4, edge: 4 }); for (let i = 0; i < Math.floor(bw / 30); i++) cut(P_rr(bx + 6 + i * 30, by - 22, 18, 24, 2), col, { shadow: 0, edge: 2 }); cut(P_rr(bx + bw / 2 - 18, by + bh - 70, 36, 70, 14), dk, { shadow: 0, edge: 2 }); }
-  cut(() => { ctx.beginPath(); ctx.moveTo(70, -400); ctx.quadraticCurveTo(100, -520, 130, -400); ctx.closePath(); }, col, { shadow: 0.2, edge: 3 });
+// ---------- Ayodhya kit ----------
+const AY = { stone: '#D9C49A', stoneD: '#B59A6E', gold: '#E2B24A', night: '#141B3A' };
+function pillar(x, y, h, s, col) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-46, -h, 92, h, 6), col || AY.stone, { shadow: 0.35, edge: 4 }); cut(P_rr(-62, -h - 34, 124, 34, 6), AY.stoneD, { shadow: 0.2, edge: 3 }); cut(P_rr(-62, -24, 124, 24, 6), AY.stoneD, { shadow: 0.2, edge: 3 }); ctx.restore(); }
+function hall(t, o = {}) { patta(o.bg || '#4A2A2E', t, { ground: o.ground || '#2A1812', trees: false, hills: false, gy: o.gy ?? 1260 });
+  for (const x of [60, 1020]) pillar(x, 1270, 760, 1, o.col); if (o.mid !== false) { pillar(260, 1240, 640, 0.8, o.col); pillar(820, 1240, 640, 0.8, o.col); }
+  cut(P_rr(-20, 380, 1120, 40, 8), AY.stoneD, { shadow: 0.2, edge: 3 }); vignette(o.vig ?? 0.55); }
+// a tall arched doorway, closed or open; base at (x,y)
+function doorway(x, y, s, open = 0, o = {}) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  cut(() => { ctx.beginPath(); ctx.moveTo(-200, 0); ctx.lineTo(-200, -420); ctx.quadraticCurveTo(0, -620, 200, -420); ctx.lineTo(200, 0); ctx.closePath(); }, AY.stoneD, { shadow: 0.4, edge: 5 });
+  cut(() => { ctx.beginPath(); ctx.moveTo(-160, 0); ctx.lineTo(-160, -400); ctx.quadraticCurveTo(0, -570, 160, -400); ctx.lineTo(160, 0); ctx.closePath(); }, o.inner || '#140A08', { shadow: 0, edge: 3 });
+  if (open < 0.99) for (const k of [-1, 1]) { ctx.save(); ctx.translate(k * 160, 0); ctx.scale(1 - open, 1); ctx.translate(-k * 160, 0); cut(() => { ctx.beginPath(); ctx.moveTo(k * 2, 0); ctx.lineTo(k * 2, -400); ctx.quadraticCurveTo(k * 90, -500, k * 160, -400); ctx.lineTo(k * 160, 0); ctx.closePath(); }, '#6A3A1E', { shadow: 0.2, edge: 3 }); circle(k * 90, -210, 16, AY.gold); ctx.restore(); }
+  if (open > 0.05) glow(0, -260, 320 * open, o.light || '#FF8A3A', 0.5 * open);
   ctx.restore(); }
-function bats(t, n = 9, a = 1) { ctx.save(); ctx.fillStyle = rgba('#05070F', a); for (let i = 0; i < n; i++) { const k = (t * 0.12 + i / n) % 1, x = 120 + ((i * 197) % 840) + Math.sin(t * 2 + i) * 40, y = 260 + ((i * 131) % 380) - k * 120, w = 26 + (i % 3) * 8, f = Math.sin(t * 14 + i) * 0.6;
-  ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x - w * 0.5, y - w * f, x - w, y + 4); ctx.quadraticCurveTo(x - w * 0.5, y + 2, x, y + 8); ctx.quadraticCurveTo(x + w * 0.5, y + 2, x + w, y + 4); ctx.quadraticCurveTo(x + w * 0.5, y - w * f, x, y); ctx.fill(); } ctx.restore(); }
-function dusk(t, o = {}) { patta(o.bg || '#7A2E22', t, { ground: o.ground || '#2A1410', leaf: '#3A1E18', hill: rgba('#000000', 0.3), trees: o.trees ?? false, hills: o.hills, px: o.px }); }
-function board(x, y, s, t, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
-  cut(P_rr(-12, -40, 24, 380, 4), '#3A2A1E', { shadow: 0.3, edge: 3 }); cut(P_rr(-230, -300, 460, 290, 10), '#E8DCC2', { shadow: 0.4, edge: 6 }); cut(P_rr(-230, -300, 460, 60, 10), PT.ver, { shadow: 0, edge: 3 });
-  for (let i = 0; i < 5; i++) cut(P_rr(-190, -210 + i * 36, 280 - (i % 2) * 60, 12, 6), '#5A4A3A', { shadow: 0, edge: 0 });
-  circle(150, -130, 52, PT.ver); circle(150, -130, 40, '#E8DCC2'); ctx.strokeStyle = PT.ver; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(122, -158); ctx.lineTo(178, -102); ctx.stroke(); ctx.restore(); }
-function house(x, y, s, roof = 1, lit = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-90, -150, 180, 150, 3), '#8A6248', { shadow: 0.35, edge: 3 });
-  if (roof > 0.01) { ctx.save(); ctx.globalAlpha = roof; cut(P_poly([[-110, -150], [110, -150], [0, -230]]), '#6A3A28', { shadow: 0.2, edge: 3 }); ctx.restore(); }
-  cut(P_rr(-26, -80, 52, 80, 20), lit ? rgba('#FFB050', lit) : '#2A1A12', { shadow: 0, edge: 2 }); ctx.restore(); }
-function bottle(x, y, s, t, glowA = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); glow(0, -40, 220, '#B05AFF', 0.5 * glowA);
-  cut(() => { ctx.beginPath(); ctx.moveTo(-20, -150); ctx.lineTo(20, -150); ctx.lineTo(22, -110); ctx.quadraticCurveTo(70, -90, 70, -30); ctx.quadraticCurveTo(70, 20, 0, 20); ctx.quadraticCurveTo(-70, 20, -70, -30); ctx.quadraticCurveTo(-70, -90, -22, -110); ctx.closePath(); }, '#7A3FB0', { shadow: 0.3, edge: 4 });
-  cut(P_rr(-26, -180, 52, 34, 8), PT.ochre, { shadow: 0, edge: 3 });
-  for (let i = 0; i < 6; i++) { const a = t * 1.5 + i * 1.05, r = 110 + 20 * Math.sin(t * 2 + i); circle(Math.cos(a) * r, -40 + Math.sin(a) * r * 0.6, 7, rgba('#E9C8FF', 0.8 * glowA)); } ctx.restore(); }
-function rock(x, y, r, rot) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); cut(() => { ctx.beginPath(); for (let i = 0; i < 9; i++) { const a = i / 9 * TAU, rr = r * (0.82 + 0.18 * Math.sin(i * 2.3)); i ? ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : ctx.moveTo(Math.cos(a) * rr, Math.sin(a) * rr); } ctx.closePath(); }, '#5E5248', { shadow: 0.4, edge: 5 });
-  for (let i = 0; i < 4; i++) circle(Math.cos(i * 1.7) * r * 0.45, Math.sin(i * 1.7) * r * 0.45, r * 0.08, '#4A4038'); ctx.restore(); }
-function tantrik(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#151018', sash: '#5A0A0A', eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, bun: true, wrap: '#120A08' }); const s = h / 1150; glow(x, y - 900 * s, 90 * s * 3, '#FF2A10', 0.25 * (o.glowE ?? 1)); }
+function ram(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#EDE6D6', sash: '#2E5AA8', eyes: o.eyes ?? 1, dir: o.dir || 1 }); if (o.aura) glow(x, y - h * 0.58, h * 0.62, '#FFF2C0', 0.28 * o.aura); }
+function lakshman(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#F2EEE6', sash: '#C8963E', eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: '#E2B24A' }); if (o.aura) glow(x, y - h * 0.58, h * 0.55, '#FFE6A0', 0.26 * o.aura); }
+// Kaal: a hooded ascetic, face in shadow, two red eye points
+function kaal(x, y, h, t, o = {}) { const s = h / 1150; ctx.save();
+  cut(() => { ctx.beginPath(); ctx.moveTo(x - 300 * s, y); ctx.quadraticCurveTo(x - 250 * s, y - 900 * s, x, y - 1080 * s); ctx.quadraticCurveTo(x + 250 * s, y - 900 * s, x + 300 * s, y); ctx.closePath(); }, o.col || '#120A14', { shadow: 0.45, edge: 4 });
+  cut(() => { ctx.beginPath(); ctx.ellipse(x, y - 980 * s, 150 * s, 175 * s, 0, 0, TAU); }, '#1C1020', { shadow: 0.3, edge: 3 });
+  cut(() => { ctx.beginPath(); ctx.ellipse(x, y - 960 * s, 110 * s, 140 * s, 0, 0, TAU); }, '#05030A', { shadow: 0, edge: 0 });
+  const f = 0.75 + 0.25 * Math.sin(t * 3); for (const k of [-1, 1]) { circle(x + k * 46 * s, y - 980 * s, 13 * s, rgba('#FF2A10', f)); glow(x + k * 46 * s, y - 980 * s, 70 * s, '#FF2A10', 0.55 * f); }
+  ctx.restore(); }
+function durvasa(x, y, h, t, o = {}) { rishi(x, y, { s: h / 1150, t, pose: o.pose || 'curse', mood: 'angry', dir: o.dir || 1, aura: 0.8 }); glow(x, y - h * 0.6, h * 0.55, '#FF6A20', 0.4); }
+function river(t, y, o = {}) { cut(P_rr(-40, y, 1160, 1920 - y, 0), o.col || '#1E3A5A', { shadow: 0, edge: 0 });
+  ctx.strokeStyle = rgba(o.line || '#8FC4E8', 0.5); ctx.lineWidth = 5;
+  for (let i = 0; i < 9; i++) { const yy = y + 40 + i * 62; ctx.beginPath(); ctx.moveTo(-40, yy); for (let x = -40; x <= 1120; x += 90) ctx.quadraticCurveTo(x + 45, yy + 16 * Math.sin(t * 1.1 + i + x / 160), x + 90, yy); ctx.stroke(); } }
+function skylineAy(t, y, col) { for (let i = 0; i < 7; i++) { const x = 20 + i * 165, h = 150 + ((i * 53) % 110); cut(P_rr(x, y - h, 120, h, 4), col || '#3A2A28', { shadow: 0.2, edge: 3 });
+    cut(() => { ctx.beginPath(); ctx.moveTo(x - 10, y - h); ctx.lineTo(x + 60, y - h - 90); ctx.lineTo(x + 130, y - h); ctx.closePath(); }, col || '#3A2A28', { shadow: 0.2, edge: 3 }); } }
+function scalesTilt(x, y, s, tilt) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-12, -600, 24, 600, 6), AY.gold, { shadow: 0.3, edge: 3 }); cut(P_rr(-120, -20, 240, 30, 8), '#B8862A', { shadow: 0.2, edge: 3 });
+  ctx.save(); ctx.translate(0, -580); ctx.rotate(tilt); cut(P_rr(-320, -10, 640, 20, 6), AY.gold, { shadow: 0.2, edge: 3 });
+  for (const k of [-1, 1]) { ctx.save(); ctx.translate(k * 300, 0); ctx.rotate(-tilt); ctx.strokeStyle = AY.gold; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-70, 240); ctx.moveTo(0, 0); ctx.lineTo(70, 240); ctx.stroke();
+    cut(() => { ctx.beginPath(); ctx.ellipse(0, 250, 100, 28, 0, 0, Math.PI); ctx.closePath(); }, '#E2B24A', { shadow: 0.3, edge: 3 }); if (k < 0) glow(0, 215, 85, '#FFF2C0', 0.7); else circle(0, 225, 30, '#1A0C10'); ctx.restore(); }
+  ctx.restore(); ctx.restore(); }
 
-// ---------- Kuldhara kit ----------
-const DES = { sand: '#D8A65A', sandD: '#B8843E', stone: '#C8924E', stoneD: '#9A6A36', night: '#141B3A' };
-function desert(t, o = {}) { patta(o.bg || '#E8B870', t, { ground: o.ground || DES.sandD, trees: false, hill: rgba('#8A5A2A', 0.25), gy: o.gy, px: o.px }); }
-function sHouse(x, y, s, o = {}) { const roof = o.roof ?? 1, lit = o.lit || 0; ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-  cut(P_rr(-110, -170, 220, 170, 3), o.col || DES.stone, { shadow: 0.35, edge: 3 }); cut(P_rr(-118, -184, 236, 18, 3), o.dk || DES.stoneD, { shadow: 0, edge: 2 });
-  if (roof > 0.01) { ctx.save(); ctx.globalAlpha = roof; cut(P_rr(-118, -214, 236, 32, 6), '#8A5A2E', { shadow: 0.2, edge: 3 }); ctx.restore(); }
-  cut(P_rr(-30, -96, 60, 96, 26), o.door === 'open' ? '#120A06' : (lit ? rgba('#FFB050', lit) : '#3A2414'), { shadow: 0, edge: 2 });
-  cut(P_rr(56, -136, 34, 34, 6), lit ? rgba('#FFC060', lit) : '#2A1A10', { shadow: 0, edge: 2 }); if (lit) glow(73, -119, 60, '#FFB050', 0.5 * lit);
+
+function pushpak(x, y, s, t, o = {}) { ctx.save(); ctx.translate(x, y + Math.sin(t * 2) * 10); ctx.scale(s * (o.dir || 1), s);
+  glow(0, -120, 420, '#FFE6A0', 0.45);
+  for (let i = -3; i <= 3; i++) cut(P_circ(i * 70, 40 + Math.abs(i) * 6, 70 - Math.abs(i) * 6), '#F6EED0', { shadow: 0.2, edge: 3 });
+  cut(P_rr(-240, -60, 480, 90, 14), '#E2B24A', { shadow: 0.4, edge: 5 }); for (let i = 0; i < 7; i++) circle(-200 + i * 66, -15, 11, PT.ver);
+  cut(P_poly([[-150, -60], [-110, -260], [110, -260], [150, -60]]), '#D9A12E', { shadow: 0.3, edge: 4 });
+  cut(P_poly([[-90, -260], [0, -420], [90, -260]]), '#E2B24A', { shadow: 0.3, edge: 4 }); circle(0, -430, 16, PT.ver);
+  for (const k of [-1, 1]) cut(P_poly([[k * 240, -40], [k * 380, -120 + Math.sin(t * 5) * 20], [k * 250, 10]]), '#F2D27A', { shadow: 0.2, edge: 3 });
+  if (o.sita) { ctx.save(); ctx.beginPath(); ctx.rect(-110, -250, 220, 200); ctx.clip(); devi({ x: 0, y: 240, h: 560, t, pose: 'namaste', sari: '#E8B13E', border: PT.ver }); ctx.restore(); }
   ctx.restore(); }
-function village(t, o = {}) { const off = o.off || 0, roof = o.roof ?? 1, y0 = o.y ?? 1180;
-  for (let r = 0; r < 2; r++) for (let i = 0; i < 4; i++) { const idx = r * 4 + i; sHouse(140 + i * 270 + r * 120 - (r ? 60 : 0), y0 - 170 + r * 190, 1.25 + r * 0.3, { roof, lit: clamp(1 - off * 1.6 + (o.wave ? -idx * 0.08 : 0)), door: o.door, col: o.col }); } }
-function villager(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: o.robe || '#F2EEE6', sash: o.sash || PT.ver, eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: o.wrap || '#E8B13E' }); }
-function diwan(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#3A0A16', sash: PT.ochre, eyes: 1, dir: o.dir || 1, crown: false, wrap: '#5A0A12' }); const s = h / 1150; glow(x, y - 910 * s, 200 * s, '#FF2A10', 0.35 * (o.evil ?? 1)); }
-function soldier(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#5A3A2A', sash: '#2A1A10', eyes: 1, dir: o.dir || 1, crown: false, wrap: '#B5321F' }); const s = h / 1150; cut(P_rr(x + (o.dir || 1) * 130 * s - 5, y - 1250 * s, 10, 1250 * s, 3), '#4A3020', { shadow: 0.2, edge: 2 }); cut(P_poly([[x + (o.dir || 1) * 130 * s - 18, y - 1250 * s], [x + (o.dir || 1) * 130 * s + 18, y - 1250 * s], [x + (o.dir || 1) * 130 * s, y - 1330 * s]]), '#B8B8C0', { shadow: 0, edge: 2 }); }
-function chulha(x, y, s, t, smoke = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(() => { ctx.beginPath(); ctx.moveTo(-90, 0); ctx.lineTo(-70, -80); ctx.lineTo(70, -80); ctx.lineTo(90, 0); ctx.closePath(); }, '#7A4A2A', { shadow: 0.3, edge: 3 }); cut(P_rr(-30, -60, 60, 60, 20), '#1A0E08', { shadow: 0, edge: 2 }); cut(() => { ctx.beginPath(); ctx.ellipse(0, -100, 80, 26, 0, 0, TAU); }, '#3A3A40', { shadow: 0.2, edge: 3 }); ctx.restore(); }
+function lanka(x, y, s, t, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s); glow(0, -150, 500, '#FFD27A', 0.35);
+  cut(() => { ctx.beginPath(); ctx.ellipse(0, 0, 420, 60, 0, Math.PI, 0); ctx.closePath(); }, '#3A4A2A', { shadow: 0.3, edge: 3 });
+  for (let i = 0; i < 7; i++) { const xx = -300 + i * 100, h = 140 + ((i * 61) % 120); cut(P_rr(xx - 34, -h, 68, h, 4), i % 2 ? '#E2B24A' : '#D9A12E', { shadow: 0.2, edge: 3 }); cut(P_poly([[xx - 40, -h], [xx, -h - 70], [xx + 40, -h]]), '#F2C14E', { shadow: 0.2, edge: 3 }); }
+  ctx.restore(); }
+function altar(x, y, s, t, fire = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-170, -90, 340, 90, 8), '#8A4A2A', { shadow: 0.3, edge: 4 }); cut(P_rr(-130, -130, 260, 44, 6), '#A85A32', { shadow: 0.2, edge: 3 }); ctx.restore(); if (fire > 0) flames(x, y - 130 * s, 0.9 * s * fire, t); }
+function shore(t, o = {}) { patta(o.bg || '#E8945A', t, { ground: '#D8B878', trees: false, hills: false, gy: o.gy ?? 1300 }); if (o.sun !== false) sunDisc(o.sx || 820, o.sy || 520, 110, t); waves(o.wy || 1000, t, '#2F5A9A', 1); cut(P_rr(-40, o.gy ?? 1300, 1160, 700, 0), '#D8B878', { shadow: 0, edge: 3 }); }
+function sandLinga(x, y, s, t, g = 1) { shivling(x, y, { s, t, glowA: g }); }
+function blessBeam(x0, y0, x1, y1, k, t) { if (k <= 0) return; const x = lerp(x0, x1, k), y = lerp(y0, y1, k); ctx.strokeStyle = rgba('#FFE6A0', 0.7); ctx.lineWidth = 18; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x, y); ctx.stroke(); glow(x, y, 200, '#FFE6A0', 0.6); for (let i = 0; i < 10; i++) { const q = (t * 0.8 + i / 10) % 1; circle(lerp(x0, x, q) + Math.sin(i + t * 4) * 20, lerp(y0, y, q), 7, rgba('#FFF4D0', 0.8)); } }
+function badge(text, a = 1) { if (/nocap/.test(location.search)) return; ctx.save(); ctx.globalAlpha = a; cut(P_rr(40, 120, 330, 84, 40), PT.ver, { shadow: 0.3, edge: 4 }); ctx.font = '800 46px Martel'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#FFF4D0'; ctx.fillText(text, 205, 166); ctx.restore(); }
+function arrowRain(t, n = 14, col = '#2A1A10') { ctx.strokeStyle = col; ctx.lineWidth = 6; for (let i = 0; i < n; i++) { const k = (t * 0.9 + rnd(i) ) % 1, x = rnd(i + 7) * 1300 - 100 + k * 300, y = -100 + k * 1300; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 70, y - 90); ctx.stroke(); } }
+
+function hiranya(x, y, h, t, o = {}) { if (o.aura) glow(x, y - h * 0.6, h * 0.5, '#FF3A1A', 0.3 * o.aura); raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#3A1438', sash: '#C8102A', eyes: 1, dir: o.dir || 1 });
+  const hx = x, hy = y - h * 0.86, u = h / 760; ctx.save(); ctx.translate(hx, hy); ctx.scale(u, u);
+  cut(() => { ctx.beginPath(); ctx.moveTo(0, 30); ctx.quadraticCurveTo(-40, 22, -62, 44); ctx.quadraticCurveTo(-74, 58, -60, 64); ctx.quadraticCurveTo(-40, 40, 0, 44); ctx.quadraticCurveTo(40, 40, 60, 64); ctx.quadraticCurveTo(74, 58, 62, 44); ctx.quadraticCurveTo(40, 22, 0, 30); ctx.closePath(); }, '#1A0A0A', { shadow: 0, edge: 1 });
+  ctx.restore(); }
+function prahlad(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'tapas', robe: '#F2C14E', sash: '#E8732A', crown: false, wrap: '#F6EED0', eyes: 1, dir: o.dir || 1 }); glow(x, y - h * 0.7, h * 0.4, '#9FC4FF', 0.25 + 0.1 * Math.sin(t * 3)); }
+function lionHead(x, y, r, t, rage = 1) { ctx.save(); ctx.translate(x, y); for (let i = 0; i < 22; i++) { const a = i * TAU / 22 + Math.sin(t * 6 + i) * 0.04 * rage, rr = r * (1.55 + 0.12 * Math.sin(i * 1.7)); cut(P_poly([[Math.cos(a - 0.16) * r * 0.9, Math.sin(a - 0.16) * r * 0.9], [Math.cos(a) * rr, Math.sin(a) * rr], [Math.cos(a + 0.16) * r * 0.9, Math.sin(a + 0.16) * r * 0.9]]), i % 2 ? '#B8642A' : '#A8461E', { shadow: 0.2, edge: 3 }); }
+  cut(P_circ(0, 0, r), '#E3A43A', { shadow: 0.3, edge: 4 }); cut(() => { ctx.beginPath(); ctx.ellipse(0, r * 0.35, r * 0.55, r * 0.45, 0, 0, TAU); }, '#F2C46A', { shadow: 0, edge: 3 });
+  for (const k of [-1, 1]) { cut(() => { ctx.beginPath(); ctx.ellipse(k * r * 0.38, -r * 0.18, r * 0.2, r * 0.13, k * -0.3, 0, TAU); }, '#FFF2B0', { shadow: 0, edge: 2 }); circle(k * r * 0.38, -r * 0.18, r * 0.08, '#C8102A'); circle(k * r * 0.38, -r * 0.18, r * 0.035, '#000'); glow(k * r * 0.38, -r * 0.18, r * 0.3, '#FF6A2A', 0.4 * rage);
+    ctx.strokeStyle = PT.ink; ctx.lineWidth = r * 0.07; ctx.beginPath(); ctx.moveTo(k * r * 0.62, -r * 0.42); ctx.lineTo(k * r * 0.16, -r * 0.3); ctx.stroke(); }
+  cut(P_poly([[-r * 0.16, r * 0.1], [r * 0.16, r * 0.1], [0, r * 0.28]]), '#3A1A10', { shadow: 0, edge: 2 }); const m = r * (0.22 + 0.12 * rage * (0.5 + 0.5 * Math.sin(t * 9)));
+  cut(() => { ctx.beginPath(); ctx.ellipse(0, r * 0.52, r * 0.34, m, 0, 0, TAU); }, '#5A0A0A', { shadow: 0, edge: 3 }); for (const k of [-1, 1]) cut(P_poly([[k * r * 0.22, r * 0.52 - m * 0.8], [k * r * 0.14, r * 0.52 - m * 0.8], [k * r * 0.18, r * 0.52 - m * 0.2]]), '#FFFFFF', { shadow: 0, edge: 1 }); ctx.restore(); }
+function narasimha(x, y, h, t, o = {}) { glow(x, y - h * 0.55, h * 0.75, '#FFB040', 0.45); raja({ x, y, h, t, pose: o.pose || 'decree', robe: '#E8A020', sash: '#C8102A', crown: false, wrap: '#E8A020', eyes: 0, dir: o.dir || 1 }); lionHead(x + (o.dir || 1) * h * 0.005, y - h * 0.86, h * 0.13, t, o.rage ?? 1); }
+function pillarBreak(x, y, k, t) { if (k <= 0) { pillar(x, y, 900, 1.4, '#C8B48A'); return; } for (let i = 0; i < 2; i++) { ctx.save(); ctx.translate(x + (i ? 1 : -1) * 220 * k, y - 300 * k * (i + 0.5)); ctx.rotate((i ? 1 : -1) * 0.8 * k); cut(P_rr(-64, -620 + i * 300, 128, 300, 6), '#C8B48A', { shadow: 0.4, edge: 4 }); ctx.restore(); }
+  for (let i = 0; i < 26; i++) { const a = rnd(i) * TAU, d = (200 + rnd(i + 5) * 600) * k; cut(P_rr(x + Math.cos(a) * d - 14, y - 500 + Math.sin(a) * d - 14, 28, 28, 4), '#B8A47A', { shadow: 0.2, edge: 2 }); } }
+function checklist(items, lt, words, mode) { // mode 'x' (red cross) or 'v' (green tick); items appear at their word times
+  ctx.save(); ctx.font = '800 56px Martel'; ctx.textBaseline = 'middle'; items.forEach((it, j) => { const a = clamp((lt - words[j]) / 0.25); if (a <= 0) return; const x = 36, y = 250 + j * 104;
+    ctx.globalAlpha = a; cut(P_rr(x, y - 44, 470, 88, 44), rgba('#0A0608', 0.72), { shadow: 0.2, edge: 3 }); ctx.fillStyle = mode === 'x' ? '#FF4A3A' : '#5AE07A'; ctx.fillText(mode === 'x' ? '✗' : '✓', x + 30, y + 4); ctx.fillStyle = '#FFF4D0'; ctx.fillText(it, x + 110, y + 4); }); ctx.restore(); }
 function gate(x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-260, -620, 520, 620, 6), DES.stone, { shadow: 0.4, edge: 5 }); for (let i = 0; i < 8; i++) cut(P_rr(-250 + i * 64, -660, 40, 44, 3), DES.stone, { shadow: 0, edge: 2 });
   cut(() => { ctx.beginPath(); ctx.moveTo(-130, 0); ctx.lineTo(-130, -330); ctx.quadraticCurveTo(0, -470, 130, -330); ctx.lineTo(130, 0); ctx.closePath(); }, '#05030A', { shadow: 0, edge: 3 }); ctx.restore(); }
 function shake(lt, w, amp = 14, len = 0.6) { if (lt > w && lt < w + len) { const k = 1 - (lt - w) / len; ctx.translate(Math.sin(lt * 70) * amp * k, Math.cos(lt * 53) * amp * k); } }
 
-function river(t, y, o = {}) { cut(P_rr(-40, y, 1160, 1920 - y, 0), o.col || '#1E3A5A', { shadow: 0, edge: 0 });
-  ctx.strokeStyle = rgba(o.line || '#8FC4E8', 0.5); ctx.lineWidth = 5;
-  for (let i = 0; i < 9; i++) { const yy = y + 40 + i * 62; ctx.beginPath(); ctx.moveTo(-40, yy); for (let x = -40; x <= 1120; x += 90) ctx.quadraticCurveTo(x + 45, yy + 16 * Math.sin(t * 1.1 + i + x / 160), x + 90, yy); ctx.stroke(); } }
+function soldier(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#5A3A2A', sash: '#2A1A10', eyes: 1, dir: o.dir || 1, crown: false, wrap: '#B5321F' }); const s = h / 1150; cut(P_rr(x + (o.dir || 1) * 130 * s - 5, y - 1250 * s, 10, 1250 * s, 3), '#4A3020', { shadow: 0.2, edge: 2 }); cut(P_poly([[x + (o.dir || 1) * 130 * s - 18, y - 1250 * s], [x + (o.dir || 1) * 130 * s + 18, y - 1250 * s], [x + (o.dir || 1) * 130 * s, y - 1330 * s]]), '#B8B8C0', { shadow: 0, edge: 2 }); }
+const DES = { sand: '#D8A65A', sandD: '#B8843E', stone: '#C8924E', stoneD: '#9A6A36', night: '#141B3A' };
+function nara2(x, y, h, t, o = {}) { // Narasimha: lion head with crown, flowing mane, muscular golden body, claws
+  const s = h / 1000, rage = o.rage ?? 1, pose = o.pose || 'roar', br = Math.sin(t * 2.2) * 6;
+  const SK = '#E2A645', SKD = '#B87A2A', SKL = '#F4C56A', MN = ['#7A2A10', '#A8461E', '#D0662A', '#E8873A'];
+  ctx.save(); ctx.translate(x, y); ctx.scale(s * (o.dir || 1), s);
+  glow(0, -560, 620, '#FFB040', 0.35 + 0.2 * rage);
+  // mane (behind): 3 rings of flame tufts
+  for (let ring = 0; ring < 3; ring++) { const n = 18 - ring * 3, R = 250 - ring * 55; for (let i = 0; i < n; i++) { const a = -Math.PI * 1.05 + (i / (n - 1)) * Math.PI * 1.1 + Math.sin(t * 3 + i) * 0.03 * rage; const len = (170 - ring * 30) * (1 + 0.15 * Math.sin(i * 2.3)) * (i > n * 0.15 && i < n * 0.85 ? 1 : 1.4);
+    const bx = Math.cos(a) * R * 0.7, by = -760 + Math.sin(a) * R * 0.75, tx = Math.cos(a) * (R + len), ty = -760 + Math.sin(a) * (R + len) * 0.95 + (a > -0.3 || a < -2.8 ? 120 : 0);
+    cut(() => { ctx.beginPath(); ctx.moveTo(bx - Math.sin(a) * 60, by + Math.cos(a) * 60); ctx.quadraticCurveTo((bx + tx) / 2 + Math.cos(a + 1.2) * 40, (by + ty) / 2 + Math.sin(a + 1.2) * 40, tx, ty); ctx.quadraticCurveTo((bx + tx) / 2 + Math.cos(a - 1.2) * 30, (by + ty) / 2 + Math.sin(a - 1.2) * 30, bx + Math.sin(a) * 60, by - Math.cos(a) * 60); ctx.closePath(); }, MN[ring], { shadow: 0.15, edge: 3 }); } }
+  // shoulder mane falling down
+  for (const k of [-1, 1]) for (let i = 0; i < 5; i++) cut(() => { const x0 = k * (90 + i * 34), y0 = -640; ctx.beginPath(); ctx.moveTo(x0 - 30 * k, y0); ctx.quadraticCurveTo(x0 + k * 70, y0 + 150 + i * 20, x0 + k * (40 + i * 10), y0 + 260 + i * 30 + Math.sin(t * 3 + i) * 8); ctx.quadraticCurveTo(x0 + k * 10, y0 + 140, x0 + 30 * k, y0); ctx.closePath(); }, MN[(i + 1) % 4], { shadow: 0.15, edge: 3 });
+  // legs + dhoti
+  for (const k of [-1, 1]) { cut(P_poly([[k * 40, -330], [k * 150, -330], [k * 140, -30], [k * 60, -30]]), SK, { shadow: 0.35, edge: 4 }); cut(P_rr(k * 100 - 60, -40, 120, 40, 18), SK, { shadow: 0.3, edge: 3 }); cut(P_rr(k * 100 - 50, -70, 100, 22, 8), '#D9A12E', { shadow: 0.1, edge: 2 }); }
+  cut(() => { ctx.beginPath(); ctx.moveTo(-170, -430); ctx.lineTo(170, -430); ctx.quadraticCurveTo(200, -260, 165, -170); ctx.lineTo(20, -230); ctx.lineTo(-165, -170); ctx.quadraticCurveTo(-200, -260, -170, -430); ctx.closePath(); }, '#F2B826', { shadow: 0.35, edge: 4 });
+  cut(() => { ctx.beginPath(); ctx.moveTo(-170, -190); ctx.lineTo(20, -250); ctx.lineTo(165, -190); ctx.lineTo(160, -168); ctx.lineTo(20, -228); ctx.lineTo(-165, -168); ctx.closePath(); }, '#C8102A', { shadow: 0, edge: 2 });
+  cut(() => { ctx.beginPath(); ctx.moveTo(-30, -420); ctx.quadraticCurveTo(-60 + Math.sin(t * 2) * 15, -220, -20, -110); ctx.lineTo(20, -110); ctx.quadraticCurveTo(10, -240, 30, -420); ctx.closePath(); }, '#C8102A', { shadow: 0.2, edge: 2 });
+  // torso (muscular V)
+  cut(() => { ctx.beginPath(); ctx.moveTo(-210, -700 + br); ctx.quadraticCurveTo(-240, -600, -150, -440); ctx.lineTo(150, -440); ctx.quadraticCurveTo(240, -600, 210, -700 + br); ctx.quadraticCurveTo(0, -740 + br, -210, -700 + br); ctx.closePath(); }, SK, { shadow: 0.35, edge: 5 });
+  ctx.strokeStyle = rgba(SKD, 0.8); ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(-150, -600 + br); ctx.quadraticCurveTo(-60, -560 + br, 0, -600 + br); ctx.quadraticCurveTo(60, -560 + br, 150, -600 + br); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(0, -590 + br); ctx.lineTo(0, -460); ctx.moveTo(-60, -520); ctx.lineTo(60, -520); ctx.moveTo(-50, -480); ctx.lineTo(50, -480); ctx.stroke();
+  cut(P_rr(-160, -450, 320, 34, 10), '#D9A12E', { shadow: 0.2, edge: 3 }); for (let i = 0; i < 7; i++) circle(-120 + i * 40, -433, 8, i % 2 ? '#C8102A' : '#2E8A5A');
+  // garland (vaijayanti mala)
+  for (let i = 0; i < 22; i++) { const q = i / 21, gx = lerp(-170, 170, q), gy = -690 + Math.sin(q * Math.PI) * 300 + br; circle(gx, gy, 16, i % 3 === 0 ? '#F6F2EA' : i % 3 === 1 ? '#C8102A' : '#F2B826'); }
+  ctx.strokeStyle = '#F6F2EA'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-130, -700 + br); ctx.quadraticCurveTo(-20, -560, 110, -450); ctx.stroke();
+  // arms
+  const armUp = pose === 'roar' ? 1 : pose === 'bless' ? 0.4 : 0;
+  for (const k of [-1, 1]) { const raise = k > 0 ? armUp : armUp * 0.8; const ex = k * 300, ey = lerp(-480, -760, raise), hx = k * lerp(320, 330, raise), hy = lerp(-330, -980, raise) + Math.sin(t * 4 + k) * 8 * rage;
+    cut(() => { ctx.beginPath(); ctx.moveTo(k * 190, -700 + br); ctx.quadraticCurveTo(k * 290, -720, ex, ey); ctx.lineTo(ex + k * -70, ey + 40); ctx.quadraticCurveTo(k * 200, -620, k * 170, -620 + br); ctx.closePath(); }, SK, { shadow: 0.35, edge: 4 });
+    cut(() => { ctx.beginPath(); ctx.moveTo(ex, ey); ctx.lineTo(hx + k * 30, hy); ctx.lineTo(hx - k * 40, hy + 20); ctx.lineTo(ex - k * 70, ey + 40); ctx.closePath(); }, SK, { shadow: 0.35, edge: 4 });
+    cut(P_rr(lerp(ex, hx, 0.75) - 40, lerp(ey, hy, 0.75) - 14, 80, 28, 10), '#D9A12E', { shadow: 0.1, edge: 2 }); cut(P_circ(hx, hy, 54), SKL, { shadow: 0.3, edge: 3 });
+    for (let c = 0; c < 4; c++) { const ca = (raise > 0.5 ? -Math.PI / 2 : Math.PI / 2) + (c - 1.5) * 0.35; cut(P_poly([[hx + Math.cos(ca - 0.12) * 45, hy + Math.sin(ca - 0.12) * 45], [hx + Math.cos(ca) * 120, hy + Math.sin(ca) * 120], [hx + Math.cos(ca + 0.12) * 45, hy + Math.sin(ca + 0.12) * 45]]), '#FFF6E0', { shadow: 0.1, edge: 2 }); }
+    if (o.clawGlow) glow(hx, hy, 160, '#FFE6A0', 0.5 * o.clawGlow); }
+  // head
+  ctx.save(); ctx.translate(0, -800 + br * 0.5); const hr = 150;
+  cut(() => { ctx.beginPath(); ctx.moveTo(-hr, -40); ctx.quadraticCurveTo(-hr * 1.05, -hr * 0.9, 0, -hr * 1.05); ctx.quadraticCurveTo(hr * 1.05, -hr * 0.9, hr, -40); ctx.quadraticCurveTo(hr * 1.1, hr * 0.7, 0, hr * 1.05); ctx.quadraticCurveTo(-hr * 1.1, hr * 0.7, -hr, -40); ctx.closePath(); }, SK, { shadow: 0.35, edge: 5 });
+  for (const k of [-1, 1]) cut(() => { ctx.beginPath(); ctx.ellipse(k * hr * 0.92, -hr * 0.75, 36, 50, k * 0.4, 0, TAU); }, SKD, { shadow: 0.2, edge: 3 });
+  const m = 46 + 52 * rage * (0.6 + 0.4 * Math.sin(t * 8));
+  cut(() => { ctx.beginPath(); ctx.ellipse(0, hr * 0.6, 88, m, 0, 0, TAU); }, '#2A0404', { shadow: 0, edge: 4 }); cut(() => { ctx.beginPath(); ctx.ellipse(0, hr * 0.6 + m * 0.55, 46, m * 0.32, 0, 0, TAU); }, '#A8202A', { shadow: 0, edge: 0 });
+  for (const k of [-1, 1]) { cut(P_poly([[k * 66, hr * 0.6 - m * 0.8], [k * 40, hr * 0.6 - m * 0.85], [k * 54, hr * 0.6 - m * 0.85 + 58]]), '#FFFFFF', { shadow: 0, edge: 2 }); cut(P_poly([[k * 62, hr * 0.6 + m * 0.85], [k * 40, hr * 0.6 + m * 0.85], [k * 52, hr * 0.6 + m * 0.85 - 44]]), '#FFFFFF', { shadow: 0, edge: 2 }); for (let z = -2; z <= 2; z++) cut(P_poly([[z * 14 - 6, hr * 0.6 - m * 0.9], [z * 14 + 6, hr * 0.6 - m * 0.9], [z * 14, hr * 0.6 - m * 0.9 + 14]]), '#F6F2EA', { shadow: 0, edge: 1 }); }
+  for (const k of [-1, 1]) cut(() => { ctx.beginPath(); ctx.ellipse(k * 46, hr * 0.32, 58, 40, 0, 0, TAU); }, SKL, { shadow: 0.1, edge: 3 });
+  for (const k of [-1, 1]) for (let w = 0; w < 3; w++) circle(k * (30 + w * 22), hr * 0.3 + (w % 2) * 14, 4, SKD);
+  cut(() => { ctx.beginPath(); ctx.moveTo(-34, hr * 0.12); ctx.quadraticCurveTo(0, hr * 0.02, 34, hr * 0.12); ctx.quadraticCurveTo(10, hr * 0.32, 0, hr * 0.34); ctx.quadraticCurveTo(-10, hr * 0.32, -34, hr * 0.12); ctx.closePath(); }, '#3A1A10', { shadow: 0, edge: 2 });
+  ctx.strokeStyle = rgba(SKD, 0.9); ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-28, -hr * 0.2); ctx.quadraticCurveTo(-20, hr * 0.02, -30, hr * 0.12); ctx.moveTo(28, -hr * 0.2); ctx.quadraticCurveTo(20, hr * 0.02, 30, hr * 0.12); ctx.stroke();
+  for (const k of [-1, 1]) { cut(() => { ctx.beginPath(); ctx.ellipse(k * 62, -hr * 0.22, 34, 22, k * 0.25, 0, TAU); }, '#FFF2B0', { shadow: 0, edge: 2 }); circle(k * 62, -hr * 0.22, 15, rage > 0.5 ? '#D81A1A' : '#C88A2A'); circle(k * 62, -hr * 0.22, 7, '#000'); circle(k * 58, -hr * 0.26, 4, '#FFF'); if (rage > 0.5) glow(k * 62, -hr * 0.22, 60, '#FF4A1A', 0.35 * rage);
+    ctx.strokeStyle = '#3A1A10'; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(k * 105, -hr * 0.45); ctx.quadraticCurveTo(k * 70, -hr * (0.5 - 0.15 * rage), k * 22, -hr * (0.32 + 0.1 * rage)); ctx.stroke(); }
+  cut(P_poly([[0, -hr * 0.62], [-12, -hr * 0.5], [0, -hr * 0.38], [12, -hr * 0.5]]), '#C8102A', { shadow: 0, edge: 1 });
+  for (const k of [-1, 1]) { ctx.strokeStyle = '#D9A12E'; ctx.lineWidth = 10; ctx.beginPath(); ctx.arc(k * hr * 1.02, hr * 0.15, 34, 0, TAU); ctx.stroke(); circle(k * hr * 1.02, hr * 0.15 + 34, 10, '#C8102A'); }
+  // crown (kirita)
+  cut(() => { ctx.beginPath(); ctx.moveTo(-hr * 0.85, -hr * 0.85); ctx.lineTo(-hr * 0.7, -hr * 1.6); ctx.quadraticCurveTo(0, -hr * 2.55, hr * 0.7, -hr * 1.6); ctx.lineTo(hr * 0.85, -hr * 0.85); ctx.quadraticCurveTo(0, -hr * 1.05, -hr * 0.85, -hr * 0.85); ctx.closePath(); }, '#E8B83A', { shadow: 0.35, edge: 4 });
+  cut(P_rr(-hr * 0.9, -hr * 1.02, hr * 1.8, 40, 12), '#D9A12E', { shadow: 0.2, edge: 3 }); for (let i = 0; i < 7; i++) circle(-hr * 0.75 + i * hr * 0.25, -hr * 0.98 + 4, 10, i % 2 ? '#C8102A' : '#2E8A5A');
+  for (let i = 0; i < 3; i++) cut(P_poly([[(i - 1) * 60, -hr * 1.15], [(i - 1) * 60 - 30, -hr * 1.45], [(i - 1) * 60, -hr * (i === 1 ? 1.95 : 1.65)], [(i - 1) * 60 + 30, -hr * 1.45]]), i === 1 ? '#F6D06A' : '#F2C14E', { shadow: 0.1, edge: 2 });
+  circle(0, -hr * 1.5, 20, '#C8102A'); circle(0, -hr * 2.45, 16, '#F6F2EA'); glow(0, -hr * 1.5, 70, '#FFE6A0', 0.4);
+  ctx.restore(); ctx.restore(); }
+function mura(x, y, h, t, o = {}) { glow(x, y - h * 0.6, h * 0.55, '#3AFF6A', 0.18 * (o.aura ?? 1)); raja({ x, y, h, t, pose: o.pose || 'decree', robe: '#1E3A2A', sash: '#8A1A1A', eyes: 1, dir: o.dir || 1 });
+  const u = h / 760; ctx.save(); ctx.translate(x, y - h * 0.86); ctx.scale(u, u); for (const k of [-1, 1]) cut(P_poly([[k * 40, -70], [k * 70, -150], [k * 20, -80]]), '#E8E0C8', { shadow: 0.2, edge: 2 });
+  cut(() => { ctx.beginPath(); ctx.moveTo(0, 30); ctx.quadraticCurveTo(-40, 22, -62, 44); ctx.quadraticCurveTo(-74, 58, -60, 64); ctx.quadraticCurveTo(-40, 40, 0, 44); ctx.quadraticCurveTo(40, 40, 60, 64); ctx.quadraticCurveTo(74, 58, 62, 44); ctx.quadraticCurveTo(40, 22, 0, 30); ctx.closePath(); }, '#0A140A', { shadow: 0, edge: 1 }); ctx.restore();
+  if (o.sword) { const sx = x + (o.dir || 1) * h * 0.26, sy = y - h * 0.88; ctx.save(); ctx.translate(sx, sy); ctx.rotate((o.dir || 1) * (0.3 - 0.5 * o.sword)); cut(P_rr(-12, -h * 0.42, 24, h * 0.42, 8), '#D8DCE8', { shadow: 0.3, edge: 3 }); cut(P_rr(-40, -10, 80, 20, 6), '#D9A12E', { shadow: 0.2, edge: 2 }); ctx.restore(); } }
+function ekDevi(x, y, h, t, a = 1) { glow(x, y - h * 0.55, h * 0.7, '#FFE6A0', 0.5 * a); ctx.save(); ctx.globalAlpha *= a; devi({ x, y, h, t, pose: 'boon', sari: '#C8102A', border: '#F2C14E', glowA: 1 }); ctx.restore(); }
+function riceThali(x, y, s, t) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(() => { ctx.beginPath(); ctx.ellipse(0, 0, 260, 76, 0, 0, TAU); }, '#D9A12E', { shadow: 0.4, edge: 5 }); cut(() => { ctx.beginPath(); ctx.ellipse(0, -8, 215, 56, 0, 0, TAU); }, '#E8BE5A', { shadow: 0, edge: 2 });
+  cut(() => { ctx.beginPath(); ctx.ellipse(0, -30, 170, 70, 0, Math.PI, TAU); ctx.ellipse(0, -30, 170, 30, 0, 0, Math.PI); }, '#F6F2EA', { shadow: 0.2, edge: 3 }); for (let i = 0; i < 70; i++) { const a = rnd(i) * Math.PI, r = rnd(i + 3) * 160; cut(() => { ctx.beginPath(); ctx.ellipse(Math.cos(a) * r, -30 - Math.sin(a) * r * 0.42, 9, 4, rnd(i + 7) * 3, 0, TAU); }, '#FFFFFF', { shadow: 0, edge: 1 }); }
+  for (let i = 0; i < 3; i++) { const k = (t * 0.5 + i / 3) % 1; ctx.strokeStyle = rgba('#FFFFFF', 0.35 * (1 - k)); ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(-60 + i * 60, -100 - k * 200); ctx.quadraticCurveTo(-30 + i * 60 + Math.sin(t * 2 + i) * 30, -160 - k * 200, -60 + i * 60, -220 - k * 200); ctx.stroke(); } ctx.restore(); }
+function bigX(x, y, r, k) { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(lerp(1.6, 1, eo(k)), lerp(1.6, 1, eo(k))); ctx.globalAlpha = clamp(k * 2); ctx.strokeStyle = '#E81A1A'; ctx.lineWidth = r * 0.22; ctx.lineCap = 'round'; ctx.shadowColor = '#FF2A1A'; ctx.shadowBlur = 30; ctx.beginPath(); ctx.moveTo(-r, -r); ctx.lineTo(r, r); ctx.moveTo(r, -r); ctx.lineTo(-r, r); ctx.stroke(); ctx.restore(); }
+function cave(t, o = {}) { ctx.fillStyle = '#1A1420'; ctx.fillRect(-400, -400, W + 800, H + 800); cut(() => { ctx.beginPath(); ctx.moveTo(-100, H + 100); ctx.lineTo(-100, 300); ctx.quadraticCurveTo(540, -150, 1180, 300); ctx.lineTo(1180, H + 100); ctx.lineTo(960, H + 100); ctx.lineTo(960, 520); ctx.quadraticCurveTo(540, 120, 120, 520); ctx.lineTo(120, H + 100); ctx.closePath(); }, '#3A2E2A', { shadow: 0.4, edge: 6 });
+  for (let i = 0; i < 9; i++) cut(P_poly([[100 + i * 110, 200 + (i % 3) * 30], [130 + i * 110, 320 + (i % 2) * 60], [160 + i * 110, 210 + (i % 3) * 20]]), '#2A221E', { shadow: 0.2, edge: 2 }); cut(P_rr(-100, 1450, 1300, 600, 0), '#2A221E', { shadow: 0, edge: 3 }); if (o.glow) glow(540, 1300, 700, '#FFE6A0', 0.5 * o.glow); }
+function sleepingVishnu(x, y, s, t, aura = 0.5) { ctx.save(); ctx.translate(x, y); ctx.rotate(-Math.PI / 2 + 0.04); vishnu(0, 0, { s, t: 0, aura, pose: 'dhyana' }); ctx.restore(); zzzS(x + 340 * s, y - 330 * s, t); }
+function zzzS(x, y, t) { ctx.save(); ctx.font = '700 60px Martel'; for (let i = 0; i < 3; i++) { const k = (t * 0.5 + i / 3) % 1; ctx.globalAlpha = 1 - k; ctx.fillStyle = '#F6EED0'; ctx.fillText('z', x + k * 80 + i * 14, y - k * 160); } ctx.restore(); }
+function stalks(x0, x1, y, k, t) { for (let i = 0; i < 16; i++) { const x = lerp(x0, x1, i / 15) + rnd(i) * 20, h = (220 + rnd(i + 2) * 160) * eo(clamp(k * 1.3 - rnd(i + 5) * 0.3)); if (h <= 2) continue; const sw = Math.sin(t * 2 + i) * 12; ctx.strokeStyle = '#6A8A2A'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + sw, y - h * 0.6, x + sw * 1.6, y - h); ctx.stroke();
+  for (let g = 0; g < 7; g++) cut(() => { ctx.beginPath(); ctx.ellipse(x + sw * 1.6 + (g % 2 ? 12 : -12), y - h + g * 18, 10, 6, (g % 2 ? 0.6 : -0.6), 0, TAU); }, i % 2 ? '#E8D080' : '#F2E6B0', { shadow: 0, edge: 1 }); } }
+function dateCard(lt, l1, l2) { const a = eo(clamp(lt / 0.4)); ctx.save(); ctx.globalAlpha = a; cut(P_rr(240, 360, 600, 520, 40), '#F6EED0', { shadow: 0.5, edge: 6 }); cut(P_rr(240, 360, 600, 130, 40), '#C8102A', { shadow: 0, edge: 4 }); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '800 64px Martel'; ctx.fillStyle = '#FFF4D0'; ctx.fillText(l1, 540, 428); ctx.font = '800 220px Martel'; ctx.fillStyle = '#C8102A'; ctx.fillText('4', 540, 640); ctx.font = '800 56px Martel'; ctx.fillStyle = '#3A1A10'; ctx.fillText(l2, 540, 820); ctx.restore(); }
 
-function queen(x, y, h, t, o = {}) { devi({ x, y, h, t, pose: o.pose || 'stand', sari: o.sari || '#2E6A4A', border: '#E2B24A', dir: o.dir || 1, glowA: o.glowA || 0 }); if (o.ghost) glow(x, y - h * 0.6, h * 0.6, '#9FE0C0', 0.35 * o.ghost); }
-function wodeyar(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#3A1A4A', sash: '#E2B24A', eyes: 1, dir: o.dir || 1 }); }
-function tirumala(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#F2EEE6', sash: '#2E6A4A', eyes: o.eyes ?? 1, dir: o.dir || 1 }); }
-function palace(x, y, s, t, o = {}) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const c = o.col || '#C89A6A', d = o.dk || '#8A6A4A';
-  cut(P_rr(-460, -300, 920, 300, 6), c, { shadow: 0.4, edge: 5 }); for (let i = 0; i < 9; i++) cut(P_rr(-430 + i * 100, -230, 50, 110, 25), d, { shadow: 0, edge: 2 });
-  cut(P_rr(-120, -520, 240, 220, 6), c, { shadow: 0.4, edge: 4 }); for (const [dx, r, dy] of [[0, 120, -520], [-380, 70, -300], [380, 70, -300], [-200, 60, -300], [200, 60, -300]]) { cut(() => { ctx.beginPath(); ctx.arc(dx, dy, r, Math.PI, 0); ctx.closePath(); }, o.dome || '#B5321F', { shadow: 0.3, edge: 4 }); cut(P_rr(dx - 6, dy - r - 60, 12, 60, 3), '#E2B24A', { shadow: 0, edge: 1 }); }
-  if (o.lit) for (let i = 0; i < 9; i++) glow(-405 + i * 100, -175, 50, '#FFC060', 0.5 * o.lit); ctx.restore(); }
-function cradle(x, y, s, t, o = {}) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.strokeStyle = '#3A2010'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-200, 0); ctx.lineTo(-160, -420); ctx.lineTo(160, -420); ctx.lineTo(200, 0); ctx.stroke();
-  ctx.translate(0, -420); ctx.rotate(Math.sin(t * 1.6) * 0.12 * (o.rock ?? 1)); ctx.beginPath(); ctx.moveTo(-60, 0); ctx.lineTo(-120, 200); ctx.moveTo(60, 0); ctx.lineTo(120, 200); ctx.stroke();
-  cut(() => { ctx.beginPath(); ctx.moveTo(-170, 200); ctx.quadraticCurveTo(0, 330, 170, 200); ctx.closePath(); }, o.col || '#8A3A2A', { shadow: 0.4, edge: 4 }); ctx.restore(); }
-function jewels(x, y, s, t, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s); glow(0, 0, 260, '#FFE6A0', 0.5);
-  ctx.strokeStyle = '#E2B24A'; ctx.lineWidth = 12; ctx.beginPath(); ctx.arc(0, -40, 150, 0.2, Math.PI - 0.2); ctx.stroke();
-  for (let i = 0; i < 9; i++) { const a2 = 0.25 + i * (Math.PI - 0.5) / 8; const gx = Math.cos(a2) * 150, gy = -40 + Math.sin(a2) * 150; circle(gx, gy, 20, i % 2 ? '#C8102A' : '#2E8A5A'); circle(gx - 6, gy - 6, 6, rgba('#FFFFFF', 0.7 + 0.3 * Math.sin(t * 6 + i))); }
-  cut(() => { ctx.beginPath(); ctx.moveTo(0, 110); ctx.lineTo(-40, 160); ctx.lineTo(0, 220); ctx.lineTo(40, 160); ctx.closePath(); }, '#C8102A', { shadow: 0.3, edge: 3 }); ctx.restore(); }
-function whirl(x, y, r, t, a = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.38); for (let k = 0; k < 7; k++) { ctx.strokeStyle = rgba(k % 2 ? '#8FC4E8' : '#E8F4FF', a * (0.75 - k * 0.07)); ctx.lineWidth = 10 - k; ctx.beginPath(); const rr = r * (1 - k / 8); ctx.arc(0, 0, rr, t * (2 + k * 0.5) + k, t * (2 + k * 0.5) + k + 4.2); ctx.stroke(); } circle(0, 0, r * 0.12, rgba('#05101A', a)); ctx.restore(); }
-function sandRise(t, y, a = 1) { cut(() => { ctx.beginPath(); ctx.moveTo(-60, H + 200); ctx.lineTo(-60, y); for (let x = -60; x <= W + 60; x += 120) ctx.quadraticCurveTo(x + 60, y - 50 - 30 * Math.sin(x * 0.01 + t), x + 120, y); ctx.lineTo(W + 60, H + 200); ctx.closePath(); }, rgba('#D8A65A', a), { shadow: 0.2, edge: 4 }); }
-function sandWind(t, a = 1) { ctx.strokeStyle = rgba('#F2D29A', 0.5 * a); ctx.lineWidth = 4; for (let i = 0; i < 26; i++) { const k = (t * 0.6 + rnd(i)) % 1, x = -200 + k * 1500, y = 500 + rnd(i + 3) * 1000; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 120, y - 10); ctx.stroke(); } for (let i = 0; i < 60; i++) { const k = (t * 0.8 + rnd(i + 9)) % 1; circle(-100 + k * 1300, 600 + rnd(i + 11) * 900, 3, rgba('#F2D29A', 0.7 * a)); } }
-function badge(text, a = 1) { if (/nocap/.test(location.search)) return; ctx.save(); ctx.globalAlpha = a; cut(P_rr(40, 120, 330, 84, 40), PT.ver, { shadow: 0.3, edge: 4 }); ctx.font = '800 46px Martel'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#FFF4D0'; ctx.fillText(text, 205, 166); ctx.restore(); }
-function cliff(t, o = {}) { patta(o.bg || '#2A0A14', t, { ground: '#14080C', trees: false, hills: false, gy: 1900 }); river(t, o.ry || 1350, { col: o.rc || '#14263A', line: '#5A86A8' });
-  cut(() => { ctx.beginPath(); ctx.moveTo(-60, 1100); ctx.lineTo(560, 1100); ctx.lineTo(640, 1250); ctx.lineTo(600, 2000); ctx.lineTo(-60, 2000); ctx.closePath(); }, '#2A1A14', { shadow: 0.4, edge: 5 }); }
-const AY = { stone: '#D9C49A', stoneD: '#B59A6E', gold: '#E2B24A', night: '#141B3A' };
-function hall(t, o = {}) { patta(o.bg || '#4A2A2E', t, { ground: o.ground || '#2A1812', trees: false, hills: false, gy: o.gy ?? 1260 });
-  for (const x of [60, 1020]) pillar(x, 1270, 760, 1, o.col); if (o.mid !== false) { pillar(260, 1240, 640, 0.8, o.col); pillar(820, 1240, 640, 0.8, o.col); }
-  cut(P_rr(-20, 380, 1120, 40, 8), AY.stoneD, { shadow: 0.2, edge: 3 }); vignette(o.vig ?? 0.55); }
-function pillar(x, y, h, s, col) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-46, -h, 92, h, 6), col || AY.stone, { shadow: 0.35, edge: 4 }); cut(P_rr(-62, -h - 34, 124, 34, 6), AY.stoneD, { shadow: 0.2, edge: 3 }); cut(P_rr(-62, -24, 124, 24, 6), AY.stoneD, { shadow: 0.2, edge: 3 }); ctx.restore(); }
+function sanctum(t, o = {}) { patta(o.bg || '#5A2418', t, { ground: o.ground || '#2A120C', trees: false, hills: false, gy: 1300 }); glow(540, 820, 700, o.warm || '#FFB060', 0.28);
+  pillar(150, 1300, 1100, 1, '#B8863A'); pillar(930, 1300, 1100, 1, '#B8863A');
+  ctx.save(); ctx.strokeStyle = '#D9A12E'; ctx.lineWidth = 34; ctx.beginPath(); ctx.arc(540, 520, 390, Math.PI, 0); ctx.stroke(); ctx.strokeStyle = '#7A1A10'; ctx.lineWidth = 10; ctx.beginPath(); ctx.arc(540, 520, 360, Math.PI, 0); ctx.stroke(); ctx.restore();
+  for (let i = 0; i < 9; i++) { const a = Math.PI + i * Math.PI / 8; cut(P_circ(540 + Math.cos(a) * 390, 520 + Math.sin(a) * 390, 22), '#F2C14E', { shadow: 0.2, edge: 2 }); } }
+function pedestal(x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-230, 0, 460, 70, 10), '#C8922E', { shadow: 0.4, edge: 4 }); cut(P_rr(-190, 70, 380, 60, 8), '#8A4A1E', { shadow: 0.3, edge: 3 }); cut(P_rr(-260, 130, 520, 50, 8), '#C8922E', { shadow: 0.4, edge: 4 }); ctx.restore(); }
+function murti(x, y, s, t, o = {}) { pedestal(x, y, s * 1.1); krishna(x, y, { s, t: 0, pose: o.pose || 'flute', aura: o.aura ?? 0.4 }); }
+function quilt(x, y, w, h, k, col = '#B5162A') { if (k <= 0) return; const yy = y - (1 - eo(k)) * 500; ctx.save(); ctx.globalAlpha = clamp(k * 3);
+  const P = () => { ctx.beginPath(); ctx.moveTo(x - w / 2, yy); ctx.quadraticCurveTo(x, yy - 40, x + w / 2, yy); ctx.lineTo(x + w / 2 + 30, yy + h); ctx.quadraticCurveTo(x, yy + h + 30, x - w / 2 - 30, yy + h); ctx.closePath(); };
+  cut(P, col, { shadow: 0.4, edge: 5 }); ctx.save(); P(); ctx.clip(); ctx.strokeStyle = 'rgba(255,220,140,0.55)'; ctx.lineWidth = 4; for (let i = -6; i < 12; i++) { ctx.beginPath(); ctx.moveTo(x - w + i * 70, yy); ctx.lineTo(x - w + i * 70 + h, yy + h); ctx.stroke(); ctx.beginPath(); ctx.moveTo(x + w - i * 70, yy); ctx.lineTo(x + w - i * 70 - h, yy + h); ctx.stroke(); }
+  ctx.restore(); cut(P_rr(x - w / 2 - 10, yy - 14, w + 20, 34, 14), '#F2C14E', { shadow: 0.2, edge: 3 }); ctx.restore(); }
+function angithi(x, y, s, t, k = 1) { if (k <= 0) return; ctx.save(); ctx.globalAlpha = clamp(k * 2); ctx.translate(x, y); ctx.scale(s, s); glow(0, -60, 260, '#FF7A2A', 0.55);
+  cut(() => { ctx.beginPath(); ctx.moveTo(-150, -70); ctx.lineTo(150, -70); ctx.quadraticCurveTo(140, 60, 0, 70); ctx.quadraticCurveTo(-140, 60, -150, -70); ctx.closePath(); }, '#3A3438', { shadow: 0.4, edge: 4 });
+  for (let i = 0; i < 7; i++) cut(P_circ(-110 + i * 37, -78 + Math.sin(i * 2) * 6, 26), i % 2 ? '#FF5A1A' : '#C8301A', { shadow: 0, edge: 2 });
+  cut(P_rr(-12, 60, 24, 90, 4), '#3A3438', { shadow: 0, edge: 2 }); cut(P_rr(-90, 140, 180, 22, 8), '#3A3438', { shadow: 0, edge: 2 }); ctx.restore(); if (k > 0.3) flames(x, y - 80 * s, 0.55 * s, t); }
+function steam(x, y, t, n = 3, a = 0.6) { ctx.save(); ctx.strokeStyle = `rgba(255,255,255,${a})`; ctx.lineWidth = 8; ctx.lineCap = 'round'; for (let i = 0; i < n; i++) { const ox = x + (i - (n - 1) / 2) * 40; ctx.beginPath(); for (let j = 0; j < 12; j++) { const yy = y - j * 14, xx = ox + Math.sin(t * 3 + j * 0.6 + i) * 12; j ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); } ctx.stroke(); } ctx.restore(); }
+function bhog(x, y, s, t, k = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(() => { ctx.beginPath(); ctx.ellipse(0, 0, 300, 80, 0, 0, TAU); }, '#D9A12E', { shadow: 0.4, edge: 5 });
+  const pos = [[-150, -40], [-70, -50], [10, -45], [-110, -95], [-30, -100]]; pos.forEach(([a, b], i) => { if (k * 6 > i) { cut(P_circ(a, b, 46), '#E0A640', { shadow: 0.3, edge: 3 }); for (let j = 0; j < 5; j++) cut(P_circ(a - 20 + rnd(i * 7 + j) * 40, b - 20 + rnd(i * 9 + j) * 40, 5), '#9A5A1A', { shadow: 0, edge: 0 }); } });
+  if (k > 0.5) { cut(P_rr(110, -230, 120, 210, 14), '#F6EEE0', { shadow: 0.3, edge: 4 }); cut(P_rr(116, -224, 108, 40, 10), '#F2A23A', { shadow: 0, edge: 0 }); } ctx.restore(); if (k > 0.5) steam(x + 170 * s, y - 250 * s, t, 2); steam(x - 70 * s, y - 160 * s, t, 3, 0.35); }
+function snowfall(t, a = 1) { ctx.save(); ctx.fillStyle = '#FFFFFF'; for (let i = 0; i < 70; i++) { const x = (rnd(i) * W + Math.sin(t + i) * 30) % W, y = (rnd(i + 3) * H + t * (80 + rnd(i + 1) * 90)) % H; ctx.globalAlpha = a * (0.5 + rnd(i + 7) * 0.5); ctx.beginPath(); ctx.arc(x, y, 4 + rnd(i + 9) * 6, 0, TAU); ctx.fill(); } ctx.restore(); }
+function qmark(x, y, k, t) { if (k <= 0) return; ctx.save(); ctx.translate(x, y + Math.sin(t * 3) * 10); ctx.scale(lerp(1.5, 1, eo(k)), lerp(1.5, 1, eo(k))); ctx.globalAlpha = clamp(k * 2); ctx.font = '800 300px Martel'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 18; ctx.strokeStyle = '#000'; ctx.strokeText('?', 0, 0); ctx.fillStyle = '#FFE14D'; ctx.fillText('?', 0, 0); ctx.restore(); }
+function heart(x, y, r, k, t) { if (k <= 0) return; const sc = r * (1 + 0.05 * Math.sin(t * 5)) * eo(k); glow(x, y, r * 2.2, '#FF6A8A', 0.45 * k); ctx.save(); ctx.translate(x, y); ctx.scale(sc / 100, sc / 100); cut(() => { ctx.beginPath(); ctx.moveTo(0, 40); ctx.bezierCurveTo(-140, -50, -60, -150, 0, -80); ctx.bezierCurveTo(60, -150, 140, -50, 0, 40); ctx.closePath(); }, '#E8264A', { shadow: 0.3, edge: 4 }); ctx.restore(); }
+function palna(x, y, s, t) { const sw = Math.sin(t * 1.6) * 0.06; ctx.save(); ctx.translate(x, y - 600 * s); ctx.rotate(sw); ctx.strokeStyle = '#D9A12E'; ctx.lineWidth = 8 * s; ctx.beginPath(); ctx.moveTo(-240 * s, 520 * s); ctx.lineTo(0, 0); ctx.lineTo(240 * s, 520 * s); ctx.stroke();
+  ctx.translate(0, 600 * s); ctx.save(); ctx.rotate(-Math.PI / 2); krishna(0, 30 * s, { s: 0.3 * s, t: 0, pose: 'flute', aura: 0.3 }); ctx.restore();
+  quilt(30 * s, -50 * s, 280 * s, 120 * s, 1, '#B5162A'); cut(() => { ctx.beginPath(); ctx.moveTo(-300 * s, -60 * s); ctx.quadraticCurveTo(0, 160 * s, 300 * s, -60 * s); ctx.lineTo(320 * s, -80 * s); ctx.quadraticCurveTo(0, 210 * s, -320 * s, -80 * s); ctx.closePath(); }, '#C8922E', { shadow: 0.4, edge: 4 }); ctx.restore(); }
+function bangla(x, y, r, k, t) { for (let i = 0; i < 30; i++) { if (i / 30 > k * 1.2) continue; const a = Math.PI + i * Math.PI / 29, px = x + Math.cos(a) * r, py = y + Math.sin(a) * r * 1.25; cut(P_circ(px, py, 30), ['#F2A23A', '#FFE14D', '#FFFFFF', '#E8732A'][i % 4], { shadow: 0.2, edge: 2 }); }
+  for (let side = -1; side <= 1; side += 2) for (let j = 0; j < 10; j++) if (j / 10 < k * 1.2) cut(P_circ(x + side * r, y + j * 62, 28), ['#FFE14D', '#F2A23A'][j % 2], { shadow: 0.2, edge: 2 }); }
 
-// ---------- Koh-i-Noor kit ----------
-const KN = { vault: '#120E1A', gold: '#E2B24A', red: '#C8221E', stone: '#7A7A82', stoneD: '#4A4A54' };
-// the diamond: oval cut, facets, glow; r = half width; o.red tints it blood red
-function gem(x, y, r, t, o = {}) { const red = o.red || 0, pulse = 0.85 + 0.15 * Math.sin(t * 3);
-  const col = red ? '#FF5A4A' : '#DFF6FF';
-  glow(x, y, r * 4, red ? '#FF2A10' : '#BFE8FF', 0.55 * pulse * (o.a ?? 1)); if (o.rays) godRays(x, y, 0, TAU, 14, r * 7, red ? '#FF8A70' : '#F2FBFF', 0.14 * o.rays, t);
-  ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot || 0);
-  cut(() => { ctx.beginPath(); ctx.ellipse(0, 0, r, r * 0.78, 0, 0, TAU); }, red ? '#B8221A' : '#BFE4F2', { shadow: 0.3, edge: 4 });
-  const pts = 10; for (let i = 0; i < pts; i++) { const a0 = i / pts * TAU, a1 = (i + 1) / pts * TAU; cut(P_poly([[0, 0], [Math.cos(a0) * r * 0.92, Math.sin(a0) * r * 0.72], [Math.cos(a1) * r * 0.92, Math.sin(a1) * r * 0.72]]), i % 2 ? col : (red ? '#E03A2A' : '#9ED2EA'), { shadow: 0, edge: 1 }); }
-  cut(() => { ctx.beginPath(); ctx.ellipse(0, 0, r * 0.4, r * 0.3, 0, 0, TAU); }, red ? '#FF8A70' : '#FFFFFF', { shadow: 0, edge: 2 });
-  const sp = (t * 1.3) % 3; if (sp < 0.4) { const k = sp / 0.4; ctx.strokeStyle = rgba('#FFFFFF', 1 - k); ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-r * 0.3 - 30 * k, -r * 0.2); ctx.lineTo(r * 0.3 + 30 * k, -r * 0.2); ctx.moveTo(0, -r * 0.5 - 30 * k); ctx.lineTo(0, r * 0.1 + 30 * k); ctx.stroke(); }
-  if (o.veins) { ctx.strokeStyle = rgba('#FF2A10', o.veins); ctx.lineWidth = 5; for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.moveTo(0, 0); let px = 0, py = 0; for (let j = 0; j < 4; j++) { px += Math.cos(i * 1.3 + j) * r * 0.25; py += Math.sin(i * 1.3 + j * 0.7) * r * 0.2; ctx.lineTo(px, py); } ctx.stroke(); } }
-  ctx.restore(); }
-function cushion(x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(() => { ctx.beginPath(); ctx.ellipse(0, 0, 220, 60, 0, 0, TAU); }, '#7A0E1E', { shadow: 0.4, edge: 4 }); for (const k of [-1, 1]) cut(P_circ(k * 210, 10, 18), KN.gold, { shadow: 0.2, edge: 2 }); ctx.restore(); }
-function beard(x, y, h, col = '#1A120C') { const s = h / 1150; cut(() => { ctx.beginPath(); ctx.moveTo(x - 62 * s, y - 900 * s); ctx.quadraticCurveTo(x - 70 * s, y - 760 * s, x, y - 700 * s); ctx.quadraticCurveTo(x + 70 * s, y - 760 * s, x + 62 * s, y - 900 * s); ctx.quadraticCurveTo(x, y - 840 * s, x - 62 * s, y - 900 * s); ctx.closePath(); }, col, { shadow: 0.2, edge: 2 }); }
-function nadir(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#2A1E4A', sash: KN.red, eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: '#3A2A6A' }); beard(x, y, h); const s = h / 1150; cut(P_circ(x, y - 1010 * s, 22 * s), KN.red, { shadow: 0.2, edge: 2 }); cut(P_poly([[x - 8 * s, y - 1020 * s], [x + 30 * s, y - 1150 * s], [x + 12 * s, y - 1020 * s]]), '#F2EEE6', { shadow: 0.2, edge: 2 }); }
-function sikhKing(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: o.robe || '#F2EEE6', sash: '#E8732A', eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: o.wrap || '#E8732A' }); beard(x, y, h, o.beard || '#2A2420'); }
-function boyKing(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: 'stand', robe: '#F2EEE6', sash: '#E8732A', eyes: 1, dir: o.dir || 1, crown: false, wrap: '#E8B13E' }); }
-function redcoat(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#A81E1E', sash: '#F2EEE6', eyes: 1, dir: o.dir || 1, crown: false, wrap: '#141414' }); }
-function brKing(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#5A0E2A', sash: '#E2B24A', eyes: o.eyes ?? 1, dir: o.dir || 1 }); const s = h / 1150; cut(P_rr(x - 150 * s, y - 760 * s, 300 * s, 40 * s, 10 * s), '#F2EEE6', { shadow: 0.2, edge: 2 }); }
-function qCrown(x, y, s, t, o = {}) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); glow(0, -160, 360, '#FFE6A0', 0.3);
-  cut(P_rr(-200, -60, 400, 70, 16), '#E2B24A', { shadow: 0.4, edge: 4 }); for (let i = 0; i < 7; i++) circle(-170 + i * 57, -25, 10, i % 2 ? '#C8221E' : '#2E6AB8');
-  for (const a of [-1, -0.4, 0.4, 1]) { ctx.strokeStyle = '#E2B24A'; ctx.lineWidth = 22; ctx.beginPath(); ctx.moveTo(a * 190, -60); ctx.quadraticCurveTo(a * 150, -330, 0, -330); ctx.stroke(); }
-  cut(() => { ctx.beginPath(); ctx.ellipse(0, -150, 170, 120, 0, Math.PI, TAU); ctx.closePath(); }, '#6A0E2A', { shadow: 0, edge: 2 }); cut(P_circ(0, -350, 28), '#E2B24A', { shadow: 0.2, edge: 3 }); cut(P_rr(-6, -420, 12, 70, 4), '#E2B24A', { shadow: 0, edge: 2 }); cut(P_rr(-30, -395, 60, 12, 4), '#E2B24A', { shadow: 0, edge: 2 });
-  cut(P_poly([[-50, -70], [0, -170], [50, -70]]), '#E2B24A', { shadow: 0.2, edge: 3 });
-  if (o.gem !== false) gem(0, -115, 34, t, { a: 1 }); else { cut(() => { ctx.beginPath(); ctx.ellipse(0, -115, 34, 26, 0, 0, TAU); }, '#1A0A0A', { shadow: 0, edge: 3 }); }
-  ctx.restore(); }
-function tower(x, y, s, t) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-  cut(P_rr(-300, -620, 600, 620, 4), KN.stone, { shadow: 0.4, edge: 5 }); for (let i = 0; i < 9; i++) cut(P_rr(-290 + i * 68, -660, 40, 44, 2), KN.stone, { shadow: 0, edge: 2 });
-  for (const k of [-1, 1]) { cut(P_rr(k * 300 - 60, -820, 120, 820, 4), KN.stoneD, { shadow: 0.3, edge: 4 }); cut(() => { ctx.beginPath(); ctx.moveTo(k * 300 - 70, -820); ctx.quadraticCurveTo(k * 300, -930, k * 300 + 70, -820); ctx.closePath(); }, '#3A3A44', { shadow: 0.2, edge: 3 }); }
-  for (const [wx, wy] of [[-150, -460], [0, -460], [150, -460], [-150, -260], [150, -260]]) cut(P_rr(wx - 22, wy - 40, 44, 80, 20), '#141018', { shadow: 0, edge: 2 });
-  cut(P_rr(-70, -200, 140, 200, 60), '#141018', { shadow: 0, edge: 3 });
-  ctx.restore(); }
-function bars(x, y, w, h, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = '#2A2A30'; ctx.lineWidth = 18; for (let i = 0; i <= 6; i++) { ctx.beginPath(); ctx.moveTo(x - w / 2 + i * w / 6, y - h / 2); ctx.lineTo(x - w / 2 + i * w / 6, y + h / 2); ctx.stroke(); } ctx.lineWidth = 22; for (const yy of [y - h / 2, y + h / 2]) { ctx.beginPath(); ctx.moveTo(x - w / 2 - 10, yy); ctx.lineTo(x + w / 2 + 10, yy); ctx.stroke(); } ctx.restore(); }
-function vault(t, o = {}) { patta(o.bg || KN.vault, t, { trees: false, hills: false, ground: o.ground || '#0A0810', gy: o.gy ?? 1450 }); for (const x of [90, 990]) pillar(x, 1460, 1100, 1, '#3A3442'); motes(t, 30, [0, 200, 1080, 1500], '#BFE8FF', 0.5); }
-function domes(t, y, col = '#3A1A1A') { for (let i = 0; i < 5; i++) { const x = 80 + i * 230, r = 80 + (i % 2) * 40; cut(P_rr(x - r, y - 160, r * 2, 160, 4), col, { shadow: 0.2, edge: 3 }); cut(() => { ctx.beginPath(); ctx.arc(x, y - 160, r, Math.PI, 0); ctx.closePath(); }, col, { shadow: 0.2, edge: 3 }); cut(P_rr(x - 4, y - 160 - r - 50, 8, 50, 2), col, { shadow: 0, edge: 1 }); } }
-function chest(x, y, s, t) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); glow(0, -80, 200, '#FFD27A', 0.4); cut(P_rr(-120, -100, 240, 100, 10), '#6A3A1E', { shadow: 0.4, edge: 4 }); for (let i = 0; i < 9; i++) circle(-90 + i * 22, -104 - (i % 3) * 10, 14, '#E8B13E'); cut(P_rr(-124, -110, 248, 18, 6), '#B8862A', { shadow: 0.2, edge: 3 }); ctx.restore(); }
-function cup(x, y, s, t, tip = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(tip * 1.2); ctx.scale(s, s); cut(P_poly([[-70, -160], [70, -160], [40, -40], [-40, -40]]), '#B8862A', { shadow: 0.3, edge: 4 }); cut(P_rr(-10, -40, 20, 40, 4), '#B8862A', { shadow: 0.2, edge: 2 }); cut(P_rr(-60, -4, 120, 14, 6), '#B8862A', { shadow: 0.2, edge: 2 }); ctx.restore();
-  if (tip > 0.3) for (let i = 0; i < 12; i++) { const k = ((t * 0.6 + i / 12) % 1); circle(x + 120 * s + Math.sin(i + t * 3) * 30, y - 120 * s + k * 300, 10 * (1 - k) + 3, rgba('#6AE04A', 0.8 * (1 - k))); } }
-function muzzle(x, y, lt, w) { if (lt > w && lt < w + 0.25) { const k = (lt - w) / 0.25; glow(x, y, 300 * (1 - k) + 60, '#FFE08A', 0.9 * (1 - k)); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU; ctx.strokeStyle = rgba('#FFF2C0', 1 - k); ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(a) * 160 * (1 - k * 0.5), y + Math.sin(a) * 160 * (1 - k * 0.5)); ctx.stroke(); } } }
-function stoneArch(x, y, s, fall = 0, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-  for (const k of [-1, 1]) cut(P_rr(k * 260 - 60, -700, 120, 700, 4), '#9A6A4A', { shadow: 0.4, edge: 4 });
-  for (let i = 0; i < 9; i++) { const a = Math.PI + i / 8 * Math.PI, bx = Math.cos(a) * 260, by = -700 + Math.sin(a) * 200; const f = clamp(fall * 1.6 - i * 0.06), dy = 900 * f * f, rot = f * (i - 4) * 0.4; ctx.save(); ctx.translate(bx, by + dy); ctx.rotate(a + Math.PI / 2 + rot); cut(P_rr(-60, -40, 120, 80, 6), '#B8825A', { shadow: 0.3, edge: 3 }); ctx.restore(); }
-  ctx.restore(); }
-function scroll(x, y, s, t, k = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const w = 340 * k; cut(P_rr(-w, -420, w * 2, 840, 8), '#E8D4A4', { shadow: 0.4, edge: 4 }); for (const xx of [-w - 20, w - 20]) cut(P_rr(xx, -450, 40, 900, 16), '#8A5A2A', { shadow: 0.3, edge: 3 });
-  ctx.strokeStyle = rgba('#5A2A10', 0.7 * k); ctx.lineWidth = 6; for (let i = 0; i < 10; i++) { const ww = w * (0.6 + 0.3 * rnd(i)); ctx.beginPath(); ctx.moveTo(-ww, -340 + i * 70); for (let xx = -ww; xx < ww; xx += 40) ctx.lineTo(xx + 20, -340 + i * 70 + 8 * Math.sin(xx + i)); ctx.stroke(); }
-  ctx.restore(); }
-function globe(x, y, r, t, red = 0) { glow(x, y, r * 1.6, red ? '#FF3A1A' : '#9FD0FF', 0.4); cut(P_circ(x, y, r), red ? '#5A1A1A' : '#2E5A8A', { shadow: 0.3, edge: 4 }); ctx.save(); ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.clip(); for (let i = 0; i < 5; i++) cut(() => { ctx.beginPath(); ctx.ellipse(x - r + ((i * 170 + t * 40) % (2 * r + 200)) - 100, y - r * 0.5 + i * r * 0.25, r * 0.3, r * 0.18, i, 0, TAU); }, red ? '#8A2A1A' : '#4A8A4A', { shadow: 0, edge: 2 }); ctx.restore(); }
-function bigNum(txt, a, y = 420, size = 200, col = '#FFD0C0') { ctx.save(); ctx.globalAlpha = a; ctx.shadowColor = '#FF3A2A'; ctx.shadowBlur = 40; bigText(txt, 540, y, size, col); ctx.restore(); }
+function arrowG(x, y, ang, len, g = 1, col = '#F2C14E') { ctx.save(); ctx.translate(x, y); ctx.rotate(ang); if (g > 0) glow(0, 0, len * 0.7, '#FFD27A', 0.45 * g); ctx.strokeStyle = '#5A3A1A'; ctx.lineWidth = 9; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-len / 2, 0); ctx.lineTo(len / 2, 0); ctx.stroke();
+  cut(() => { ctx.beginPath(); ctx.moveTo(len / 2 + 46, 0); ctx.lineTo(len / 2 - 6, -20); ctx.lineTo(len / 2 - 6, 20); ctx.closePath(); }, col, { shadow: 0.2, edge: 3 });
+  for (const k of [-1, 1]) cut(() => { ctx.beginPath(); ctx.moveTo(-len / 2, 0); ctx.lineTo(-len / 2 - 30, k * 22); ctx.lineTo(-len / 2 + 30, k * 22); ctx.lineTo(-len / 2 + 50, 0); ctx.closePath(); }, '#C8102A', { shadow: 0, edge: 2 }); ctx.restore(); }
+function barb(x, y, h, t, o = {}) { const dir = o.dir || 1, s = h / 1150;
+  ctx.save(); ctx.translate(x - dir * 120 * s, y - 900 * s); ctx.rotate(dir * 0.35); cut(P_rr(-40 * s, -40 * s, 80 * s, 300 * s, 16 * s), '#6A3A1A', { shadow: 0.3, edge: 3 }); for (let k = 0; k < 3; k++) { glow((-20 + k * 20) * s, -60 * s, 40 * s, '#FFD27A', 0.6 * (o.glow ?? 1)); cut(P_circ((-20 + k * 20) * s, -60 * s, 12 * s), '#F2C14E', { shadow: 0, edge: 2 }); } ctx.restore();
+  raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#2A5A8A', sash: '#F2C14E', eyes: o.eyes ?? 1, dir, aura: o.aura });
+  const bx = x + dir * 260 * s, by = y - 560 * s; ctx.save(); ctx.strokeStyle = '#7A4A1A'; ctx.lineWidth = 22 * s; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(bx - dir * 160 * s, by, 300 * s, -0.95, 0.95, dir < 0); if (dir < 0) { ctx.beginPath(); ctx.arc(bx + 160 * s, by, 300 * s, Math.PI - 0.95, Math.PI + 0.95); } ctx.stroke();
+  const ex = bx - dir * 160 * s + dir * Math.cos(0.95) * 300 * s; ctx.strokeStyle = '#EDE2C8'; ctx.lineWidth = 4 * s; ctx.beginPath(); ctx.moveTo(ex, by - Math.sin(0.95) * 300 * s); ctx.lineTo(ex, by + Math.sin(0.95) * 300 * s); ctx.stroke(); ctx.restore(); }
+function kuru(t, o = {}) { patta(o.bg || '#7A2A14', t, { ground: '#3A1A0A', trees: false, hills: true, gy: 1260 }); sunDisc(540, 380, 120, t, '#E8732A'); mist(1150, 300, '#C8784A', 0.5, t, 3, 20);
+  for (let r = 0; r < 2; r++) for (let i = 0; i < 9; i++) warrior(60 + i * 125 + r * 60, 1300 + r * 90, 300 + r * 80, r ? '#2A1410' : '#4A2418', '#C8102A', t, i + r * 9); }
+function leaf(x, y, sz, ang, hole = 0, col = '#3E8A3A') { ctx.save(); ctx.translate(x, y); ctx.rotate(ang); cut(() => { ctx.beginPath(); ctx.moveTo(0, -sz * 1.4); ctx.quadraticCurveTo(sz, -sz * 0.6, sz * 0.8, sz * 0.2); ctx.quadraticCurveTo(sz * 0.5, sz, 0, sz * 1.05); ctx.quadraticCurveTo(-sz * 0.5, sz, -sz * 0.8, sz * 0.2); ctx.quadraticCurveTo(-sz, -sz * 0.6, 0, -sz * 1.4); ctx.closePath(); }, col, { shadow: 0.15, edge: 2 });
+  if (hole > 0) { glow(0, 0, sz * 0.6, '#FFD27A', 0.6 * hole); cut(P_circ(0, 0, sz * 0.22 * hole), '#2A1A0A', { shadow: 0, edge: 0 }); } ctx.restore(); }
+function peepal(x, y, s, t, k = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(() => { ctx.beginPath(); ctx.moveTo(-60, 0); ctx.quadraticCurveTo(-30, -300, -70, -560); ctx.lineTo(70, -560); ctx.quadraticCurveTo(30, -300, 60, 0); ctx.closePath(); }, '#6A4A2A', { shadow: 0.3, edge: 4 });
+  for (let i = 0; i < 34; i++) { const a = rnd(i) * TAU, r = Math.sqrt(rnd(i + 40)) * 360, lx = Math.cos(a) * r * 1.05, ly = -760 + Math.sin(a) * r * 0.75; leaf(lx, ly + Math.sin(t * 1.5 + i) * 4, 42, rnd(i + 3) - 0.5, clamp(k * 34 - i), i % 3 ? '#3E8A3A' : '#5AA04A'); } ctx.restore(); }
+function sheeshHill(x, hy, h, t, o = {}) { const NK = o.nk ?? 0.70; if (o.hill !== false) cut(() => { ctx.beginPath(); ctx.moveTo(x - 430, hy + 430); ctx.quadraticCurveTo(x, hy - 430, x + 430, hy + 430); ctx.closePath(); }, o.hill || '#5A6A3A', { shadow: 0.3, edge: 4 });
+  if (o.aura) { glow(x, hy - h * 0.12, h * 0.4, '#FFD27A', 0.5 * o.aura); godRays(x, hy - h * 0.12, 0, TAU, 16, h * 0.7, '#FFE6A0', 0.25 * o.aura, t); }
+  ctx.save(); ctx.beginPath(); ctx.rect(x - 500, hy - h * 0.5, 1000, h * 0.5 + 6); ctx.clip(); raja({ x, y: hy + h * NK, h, t, pose: 'stand', robe: '#2A5A8A', sash: '#F2C14E', eyes: o.eyes ?? 1, dir: 1 }); ctx.restore();
+  if (o.garland) for (let i = 0; i < 15; i++) { const a = Math.PI * 0.1 + i * Math.PI * 0.8 / 14; cut(P_circ(x + Math.cos(a) * h * 0.13, hy - h * 0.02 + Math.sin(a) * h * 0.05, h * 0.018), i % 2 ? '#F2A23A' : '#FFE14D', { shadow: 0.2, edge: 2 }); } }
+function peaks(t, o = {}) { const y0 = o.y ?? 900, col = o.col || '#E8EEF6', dk = o.dk || '#B8C4D4';
+  const P = [[-80, 0], [120, -520], [300, -180], [470, -640], [640, -260], [820, -560], [1000, -220], [1160, -480], [1160, 0]];
+  cut(() => { ctx.beginPath(); ctx.moveTo(-80, y0); P.forEach(([x, y]) => ctx.lineTo(x, y0 + y)); ctx.closePath(); }, dk, { shadow: 0.3, edge: 4 });
+  for (const [x, y, w] of [[120, -520, 110], [470, -640, 130], [820, -560, 120], [1160, -480, 90]]) cut(P_poly([[x, y0 + y], [x - w, y0 + y + w * 1.3], [x + w * 0.9, y0 + y + w * 1.2]]), col, { shadow: 0.1, edge: 3 }); }
 
-// ---- Jacob Diamond kit (new) ----
-const NZ = { sherwani: '#2A1A12', gold: '#E2B24A', night: '#0E0C18', wall: '#2A1E24', wood: '#5A3418', woodD: '#3A200E', paper: '#E8D9B0' };
-// curled-toe Hyderabadi jutti, side view; toe to the right; o.open lifts the heel flap
-function shoe(x, y, s, t, o = {}) { ctx.save(); ctx.translate(x, y); ctx.scale(s * (o.dir || 1), s); ctx.rotate(o.rot || 0);
-  cut(() => { ctx.beginPath(); ctx.moveTo(-170, 0); ctx.lineTo(-170, -70); ctx.quadraticCurveTo(-120, -110, -40, -90); ctx.quadraticCurveTo(80, -70, 150, -40); ctx.quadraticCurveTo(230, -30, 230, -110); ctx.quadraticCurveTo(260, -30, 190, 0); ctx.closePath(); }, '#7A1E1E', { shadow: 0.4, edge: 4 });
-  ctx.strokeStyle = NZ.gold; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-150, -60); ctx.quadraticCurveTo(0, -40, 160, -30); ctx.stroke();
-  for (let i = 0; i < 6; i++) circle(-120 + i * 45, -50 + Math.sin(i) * 6, 6, NZ.gold);
-  cut(() => { ctx.beginPath(); ctx.ellipse(-90, -82, 70, 16, -0.1, 0, TAU); }, '#14080A', { shadow: 0, edge: 2 });
-  cut(P_rr(-180, -6, 380, 14, 6), '#3A1A0E', { shadow: 0.2, edge: 2 });
+function seaShore(t, o = {}) { patta(o.bg || '#E08850', t, { ground: '#C8A070', trees: false, hills: false, gy: 1330 }); if (o.sun !== false) sunDisc(o.sx ?? 820, o.sy ?? 520, o.sr ?? 110, t);
+  river(t, o.sea ?? 900, { col: o.seaCol || '#2A4A6E', line: '#9FD0F0' }); cut(P_rr(-40, 1300, 1160, 620, 0), '#C8A070', { shadow: 0, edge: 0 }); }
+function slab(x, y, w, h, k, t, o = {}) { if (o.a === 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot || 0); cut(() => { ctx.beginPath(); ctx.moveTo(-w / 2 + 10, -h / 2); ctx.lineTo(w / 2, -h / 2 + 14); ctx.lineTo(w / 2 - 8, h / 2); ctx.lineTo(-w / 2, h / 2 - 10); ctx.closePath(); }, o.col || '#8A8A92', { shadow: 0.35, edge: 4 });
+  const n = 7, lw = w * 0.78; for (let r = 0; r < n; r++) { const p = clamp(k * n - r); if (p <= 0) continue; const yy = -h / 2 + h * 0.15 + r * (h * 0.72 / n); ctx.strokeStyle = o.glow ? '#FFD27A' : '#3A3A42'; ctx.lineWidth = 5; ctx.lineCap = 'round'; ctx.beginPath(); let px = -lw / 2; ctx.moveTo(px, yy); while (px < -lw / 2 + lw * p) { px += 14; ctx.lineTo(px, yy + (rnd(r * 99 + px) - 0.5) * 10); } ctx.stroke(); }
+  if (o.glow) glow(0, 0, w * 0.7, '#FFD27A', 0.25 * o.glow); ctx.restore(); }
+function himalaya(t) { patta('#9FC4E8', t, { ground: '#E8EEF6', trees: false, hills: false, gy: 1300 }); sunDisc(820, 300, 80, t, '#FFF2C8'); peaks(t, { y: 1150 }); snowfall(t, 0.5); }
+function bigSea(t, o = {}) { patta(o.bg || '#E08850', t, { trees: false, hills: false, ground: '#2A4A6E', gy: 900 }); sunDisc(o.sx ?? 540, o.sy ?? 640, 120, t, '#FFD27A'); cut(P_rr(-40, 860, 1160, 1100, 0), o.sea || '#2A4A6E', { shadow: 0, edge: 0 }); for (let k = 0; k < 6; k++) waves(950 + k * 140, t + k, k % 2 ? '#3A6A9A' : '#24456A', 0.8); }
+
+function ringArrow(x, y, rx, ry, k, col = '#F2C14E', a = 1) { if (k <= 0) return; ctx.save(); ctx.globalAlpha *= a; ctx.strokeStyle = col; ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.setLineDash([]); const e = -Math.PI / 2 + TAU * 0.92 * k; ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, -Math.PI / 2, e); ctx.stroke();
+  const hx = x + Math.cos(e) * rx, hy = y + Math.sin(e) * ry, tg = Math.atan2(Math.cos(e) * ry, -Math.sin(e) * rx); ctx.translate(hx, hy); ctx.rotate(tg); cut(() => { ctx.beginPath(); ctx.moveTo(40, 0); ctx.lineTo(-20, -30); ctx.lineTo(-20, 30); ctx.closePath(); }, col, { shadow: 0.2, edge: 3 }); ctx.restore(); }
+function jalStream(x0, y0, x1, y1, t, a = 1, gold = 0) { ctx.save(); ctx.globalAlpha *= a; ctx.strokeStyle = '#6AB8F0'; ctx.lineWidth = 22; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(x0 + 60, y0 + 10, x1, y1); ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,255,255,0.6)'; ctx.lineWidth = 6; ctx.setLineDash([24, 30]); ctx.lineDashOffset = -t * 120; ctx.stroke(); ctx.setLineDash([]); if (gold) for (let i = 0; i < 10; i++) { const q = ((t * 0.6 + i / 10) % 1); const px = lerp(x0, x1, q), py = lerp(y0, y1, q * q); glow(px, py, 40, '#FFD27A', 0.7 * gold); cut(P_circ(px, py, 8), '#FFF2C8', { shadow: 0, edge: 0 }); } ctx.restore(); }
+function templeFloor(t, o = {}) { patta(o.bg || '#2A1E3A', t, { ground: o.ground || '#4A3A3A', trees: false, hills: false, gy: 1250 }); glow(540, 800, 700, o.warm || '#FFB060', 0.22); }
+function gandharva(x, y, h, t, o = {}) { const g = o.power ?? 1; if (g > 0) { glow(x, y - h * 0.6, h * 0.5, '#B78AFF', 0.5 * g); } raja({ x, y, h, t, pose: o.pose || 'walk', robe: g > 0.3 ? '#6A3AA0' : '#5A5A62', sash: g > 0.3 ? '#F2C14E' : '#8A8A8A', eyes: 1, dir: o.dir || 1, aura: 0.6 * g }); }
+function flowersPile(x, y, w, n, t) { for (let i = 0; i < n; i++) { const px = x + (rnd(i) - 0.5) * w, py = y + (rnd(i + 5) - 0.5) * 40; cut(P_circ(px, py, 16 + rnd(i + 2) * 8), ['#F2A23A', '#FFFFFF', '#E8264A', '#FFE14D'][i % 4], { shadow: 0.2, edge: 2 }); } }
+function topView(t, lt, k) { patta('#2A1E3A', t, { trees: false, hills: false, ground: '#2A1E3A', gy: 1900 }); const cx = 480, cy = 820;
+  ctx.fillStyle = '#4A3A3A'; ctx.fillRect(0, 0, W, H); cut(() => { ctx.beginPath(); ctx.ellipse(cx, cy, 230, 230, 0, 0, TAU); }, '#5A5F7A', { shadow: 0.5, edge: 5 }); cut(P_circ(cx, cy, 110), '#363A52', { shadow: 0.4, edge: 4 }); cut(P_rr(cx + 220, cy - 36, 400, 72, 20), '#6AB8F0', { shadow: 0.2, edge: 4 });
+  ctx.font = '800 54px Martel'; ctx.textAlign = 'center'; ctx.fillStyle = '#BFE6FF'; ctx.fillText('निर्मली', cx + 430, cy - 70);
+  const R = 340, a0 = 0.2, span = TAU - 0.4; const ph = clamp(k); const q = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4; const ang = a0 + span * q;
+  ctx.strokeStyle = 'rgba(242,193,78,0.85)'; ctx.lineWidth = 12; ctx.setLineDash([26, 20]); ctx.beginPath(); ctx.arc(cx, cy, R, a0, a0 + span * (ph < 0.6 ? q : 1)); ctx.stroke(); ctx.setLineDash([]);
+  const dx = cx + Math.cos(ang) * R, dy = cy + Math.sin(ang) * R; glow(dx, dy, 90, '#FFD27A', 0.6); cut(P_circ(dx, dy, 34), '#E8732A', { shadow: 0.3, edge: 4 });
+  for (const aa of [a0, a0 + span]) { ctx.strokeStyle = '#FF3A2A'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(cx + Math.cos(aa) * (R - 50), cy + Math.sin(aa) * (R - 50)); ctx.lineTo(cx + Math.cos(aa) * (R + 50), cy + Math.sin(aa) * (R + 50)); ctx.stroke(); } }
+function hookFrame(t, lt, xk, txt) { templeFloor(t); shivling(540, 1150, { s: 1.15, t, glowA: 0.6 }); ringArrow(540, 1000, 420, 150, 1); if (txt) bigText(txt, 540, 260, 105, '#FFE6A0'); bigX(540, 820, 300, xk); vignette(0.55); }
+
+function jawan(x, y, h, t, o = {}) { const dir = o.dir || 1, s = h / 1150, br = Math.sin(t * 2) * 4 * s; const walk = o.pose === 'walk' ? Math.sin(t * 9) * 0.25 : 0; ctx.save(); ctx.translate(x, y); ctx.scale(dir * s, s);
+  const OL = o.col || '#4E5B2C', OD = o.col2 || '#3A4520', SK = o.skin || '#B07A4A'; const HAT = o.hat || OD;
+  for (const [lx, ph] of [[-55, 1], [55, -1]]) { ctx.save(); ctx.translate(lx, -470); ctx.rotate(walk * ph); cut(P_rr(-38, 0, 76, 420, 20), OL, { shadow: 0.3, edge: 4 }); cut(P_rr(-46, 390, 100, 70, 18), '#1E1A16', { shadow: 0.3, edge: 3 }); ctx.restore(); }
+  cut(P_rr(-130, -900 + br, 260, 460, 50), OL, { shadow: 0.35, edge: 5 }); cut(P_rr(-134, -500 + br, 268, 44, 10), '#3A2A1A', { shadow: 0.2, edge: 3 }); cut(P_rr(-20, -496 + br, 40, 36, 6), '#C8A040', { shadow: 0, edge: 2 });
+  for (const px of [-70, 70]) cut(P_rr(px - 34, -800 + br, 68, 70, 10), OD, { shadow: 0, edge: 2 });
+  ctx.strokeStyle = '#2A1E14'; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(-110, -880 + br); ctx.lineTo(110, -560 + br); ctx.stroke();
+  cut(P_rr(-36, -960 + br, 72, 80, 20), SK, { shadow: 0.2, edge: 3 }); cut(P_circ(0, -1030 + br, 105), SK, { shadow: 0.3, edge: 5 });
+  ctx.fillStyle = '#1A1210'; for (const ex of [-38, 38]) { ctx.beginPath(); ctx.arc(ex + 18, -1035 + br, 11, 0, TAU); ctx.fill(); } ctx.fillRect(-40 + 18, -1072 + br, 30, 8); ctx.fillRect(18 + 18, -1072 + br, 30, 8);
+  cut(() => { ctx.beginPath(); ctx.moveTo(-30, -985 + br); ctx.quadraticCurveTo(20, -1005 + br, 70, -985 + br); ctx.quadraticCurveTo(20, -970 + br, -30, -985 + br); }, '#1A1210', { shadow: 0, edge: 0 });
+  cut(() => { ctx.beginPath(); ctx.moveTo(-130, -1040 + br); ctx.quadraticCurveTo(-125, -1170 + br, 0, -1175 + br); ctx.quadraticCurveTo(125, -1170 + br, 130, -1040 + br); ctx.lineTo(150, -1030 + br); ctx.lineTo(-150, -1030 + br); ctx.closePath(); }, HAT, { shadow: 0.3, edge: 5 });
+  const aim = o.aim ? 1 : 0; if (o.noGun) { ctx.save(); ctx.translate(90, -860 + br); ctx.rotate(o.push ? -1.3 : 0.15); cut(P_rr(-34, 0, 68, 330, 26), OL, { shadow: 0.3, edge: 4 }); cut(P_circ(0, 330, 34), SK, { shadow: 0.2, edge: 3 }); ctx.restore(); ctx.save(); ctx.translate(-90, -860 + br); ctx.rotate(o.push ? -1.2 : 0.15); cut(P_rr(-34, 0, 68, 330, 26), OL, { shadow: 0.3, edge: 4 }); cut(P_circ(0, 330, 34), SK, { shadow: 0.2, edge: 3 }); ctx.restore(); ctx.restore(); return; } ctx.save(); ctx.translate(90, -860 + br); ctx.rotate(aim ? -0.15 : 0.15); cut(P_rr(-34, 0, 68, 330, 26), OL, { shadow: 0.3, edge: 4 }); cut(P_circ(0, 330, 34), SK, { shadow: 0.2, edge: 3 }); ctx.restore();
+  ctx.save(); ctx.translate(-90, -860 + br); ctx.rotate(aim ? -1.1 : 0.15); cut(P_rr(-34, 0, 68, 330, 26), OL, { shadow: 0.3, edge: 4 }); cut(P_circ(0, 330, 34), SK, { shadow: 0.2, edge: 3 }); ctx.restore();
+  ctx.save(); ctx.translate(aim ? 60 : 150, aim ? -640 + br : -820 + br); ctx.rotate(aim ? -0.05 : -0.2 + Math.PI / 2 - 1.35); cut(P_rr(0, -16, 420, 30, 6), '#2A1E14', { shadow: 0.3, edge: 3 }); cut(P_rr(-120, -26, 150, 52, 12), '#6A3E1E', { shadow: 0.2, edge: 3 }); ctx.restore();
   ctx.restore(); }
-function nizamOld(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#1E1A14', sash: NZ.gold, eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: '#E2B24A' }); beard(x, y, h, '#E8E2D6'); }
-function osman(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#2A2A2E', sash: '#5A0E1E', eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: '#3A0E14' }); const s = h / 1150; cut(() => { ctx.beginPath(); ctx.ellipse(x, y - 875 * s, 44 * s, 10 * s, 0, 0, TAU); }, '#1A120C', { shadow: 0, edge: 1 }); }
-function jauhari(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#101014', sash: '#3A3A44', eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: '#101014' }); beard(x, y, h, '#3A2A20'); }
-function desk(y, t) { cut(P_rr(-60, y, 1200, 60, 6), NZ.wood, { shadow: 0.4, edge: 4 }); cut(P_rr(-60, y + 60, 1200, 700, 0), NZ.woodD, { shadow: 0, edge: 3 }); }
-function papers(x, y, s, t, flut = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); for (let i = 0; i < 5; i++) { ctx.save(); ctx.rotate((i - 2) * 0.06 + flut * Math.sin(t * 9 + i) * 0.05); cut(P_rr(-220, -10 - i * 7, 440, 300, 4), i % 2 ? NZ.paper : '#F2E6C4', { shadow: 0.25, edge: 2 }); ctx.restore(); }
-  ctx.strokeStyle = rgba('#5A2A10', 0.6); ctx.lineWidth = 4; for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.moveTo(-180, 30 + i * 36 - 35); ctx.lineTo(120 - (i % 3) * 40, 30 + i * 36 - 35); ctx.stroke(); } ctx.restore(); }
-function egg2(x, y, r) { cut(() => { ctx.beginPath(); ctx.ellipse(x, y, r * 0.78, r, 0, 0, TAU); }, '#F2E6CE', { shadow: 0.35, edge: 4 }); }
-function room(t, o = {}) { patta(o.bg || NZ.wall, t, { trees: false, hills: false, ground: o.ground || '#140C0A', gy: o.gy ?? 1450 }); for (const x of [120, 960]) pillar(x, o.gy ?? 1450, 1150, 1, '#3A2A30');
-  ctx.save(); ctx.globalAlpha = 0.5; for (let i = 0; i < 3; i++) { const ax = 300 + i * 240; cut(() => { ctx.beginPath(); ctx.moveTo(ax - 90, 760); ctx.lineTo(ax - 90, 520); ctx.quadraticCurveTo(ax, 400, ax + 90, 520); ctx.lineTo(ax + 90, 760); ctx.closePath(); }, '#1A1014', { shadow: 0, edge: 2 }); } ctx.restore(); }
+function jflash(x, y, r, k) { if (k <= 0) return; glow(x, y, r * 3, '#FFB040', 0.8 * k); cut(() => { ctx.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * TAU, rr = i % 2 ? r * 0.4 : r; ctx.lineTo(x + Math.cos(a) * rr * k, y + Math.sin(a) * rr * k); } ctx.closePath(); }, '#FFE14D', { shadow: 0, edge: 0 }); }
+function bunker(x, y, s) { for (let r = 0; r < 3; r++) for (let c = 0; c < 4 - r; c++) cut(P_rr(x - (4 - r) * 50 * s + c * 100 * s, y - r * 46 * s, 96 * s, 48 * s, 20 * s), r % 2 ? '#8A7A5A' : '#7A6A4A', { shadow: 0.25, edge: 3 }); }
+function snowRidge(t, o = {}) { patta(o.bg || '#7A8AA8', t, { ground: '#E8EEF6', trees: false, hills: false, gy: o.gy || 1300 }); peaks(t, { y: o.py || 1100 }); snowfall(t, 0.6); }
+function enemyLine(y, n, h, t, a = 1) { ctx.save(); ctx.globalAlpha *= a; for (let i = 0; i < n; i++) warrior(60 + i * (960 / (n - 1)), y + (i % 2) * 20, h, '#2A2A3A', '#5A5A6A', t, i); ctx.restore(); }
 
-// ---------- Lepakshi kit ----------
-const LP = { stone: '#8A7A66', stoneD: '#5E5244', stoneN: '#3A3442', red: '#B0141A', night: '#0E0C18' };
-function stoneWall(t, o = {}) { const bg = o.bg || LP.stoneN; ctx.fillStyle = bg; ctx.fillRect(-300, -300, W + 600, H + 600); paperGrain(0.06, 7);
-  const col = o.col || '#4A4250', dk = o.dk || '#2E2836';
-  for (let r = 0; r < 14; r++) for (let c = -1; c < 6; c++) { const x = c * 240 + (r % 2) * 120 - (o.px || 0) * 0.2, y = r * 140 + 40; cut(P_rr(x + 6, y + 6, 228, 128, 6), r % 3 ? col : dk, { shadow: 0.2, edge: 3 }); }
-  // a carved frieze band
-  cut(P_rr(-40, 300, 1160, 60, 4), dk, { shadow: 0.2, edge: 3 }); for (let i = 0; i < 14; i++) circle(30 + i * 80, 330, 14, rgba(PT.ochre, 0.5));
-}
-function stains(x, y, s, t, o = {}) { const a = o.a ?? 1, open = o.open || 0; ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
-  for (const k of [-1, 1]) { const cx = k * 120; glow(cx, 0, 200, '#FF2A1A', 0.25 + 0.1 * Math.sin(t * 3 + k) + 0.3 * open);
-    cut(() => { ctx.beginPath(); for (let i = 0; i < 12; i++) { const an = i / 12 * TAU, rr = 62 * (0.75 + 0.25 * Math.sin(i * 2.7 + k)); i ? ctx.lineTo(cx + Math.cos(an) * rr, Math.sin(an) * rr * 0.8) : ctx.moveTo(cx + Math.cos(an) * rr, Math.sin(an) * rr * 0.8); } ctx.closePath(); }, '#7A0E12', { shadow: 0.1, edge: 2 });
-    for (let d = 0; d < 3; d++) cut(P_rr(cx - 30 + d * 26, 30, 10, 60 + d * 30 * (1 + 0.1 * Math.sin(t + d)), 5), '#7A0E12', { shadow: 0, edge: 1 });
-    if (open > 0) { cut(() => { ctx.beginPath(); ctx.ellipse(cx, 0, 52, 26 * open, 0, 0, TAU); }, '#F2E6CE', { shadow: 0, edge: 2 }); circle(cx, 0, 16 * open, '#1A0505'); glow(cx, 0, 60, '#FF3A1A', 0.6 * open); }
-  } ctx.restore(); }
-function virupanna(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: o.robe || '#F2EEE6', sash: PT.ver, eyes: o.eyes ?? 1, dir: o.dir || 1, crown: false, wrap: '#D9A12E' }); }
-function achyuta(x, y, h, t, o = {}) { raja({ x, y, h, t, pose: o.pose || 'stand', robe: '#5A0E1E', sash: '#E2B24A', eyes: o.eyes ?? 1, dir: o.dir || 1 }); }
-function carvedPillar(x, y, h, s, col = '#9A8A72', gap = 0) { ctx.save(); ctx.translate(x, y - gap); ctx.scale(s, s); cut(P_rr(-70, -h, 140, h, 8), col, { shadow: 0.4, edge: 5 });
-  for (let i = 1; i < 5; i++) { cut(P_rr(-78, -h + i * h / 5 - 14, 156, 28, 6), '#6E604E', { shadow: 0.1, edge: 2 }); }
-  for (let i = 0; i < 4; i++) { cut(P_circ(0, -h + (i + 0.5) * h / 5 + 20, 26), '#7E705C', { shadow: 0.1, edge: 2 }); }
-  cut(P_rr(-96, -h - 40, 192, 40, 8), '#6E604E', { shadow: 0.2, edge: 3 }); cut(P_rr(-96, -30, 192, 30, 8), '#6E604E', { shadow: 0.2, edge: 3 }); ctx.restore(); }
-function temple2(t, o = {}) { patta(o.bg || '#141B3A', t, { ground: o.ground || '#0A0E20', leaf: NIGHT.leaf, hill: rgba('#000000', 0.3), trees: false, gy: o.gy ?? 1350 }); stars(t, 90, -200, 900, 5, 0.6); moonDisc(840, 330, 70);
-  temple(540, o.gy ?? 1350, o.s || 1.25, t, 0); for (const x of [150, 930]) carvedPillar(x, o.gy ?? 1350, 520, 0.8, '#3A3442'); }
-function halfMandap(t, o = {}) { const gy = o.gy ?? 1400, br = o.broken ?? 1; cut(P_rr(60, gy - 40, 960, 40, 4), '#5E5244', { shadow: 0.3, edge: 4 });
-  const hs = [760, 520, 760, 300, 640, 420]; for (let i = 0; i < 6; i++) carvedPillar(140 + i * 160, gy - 40, br ? hs[i] : 760, 0.6, o.col || '#6E6250');
-  if (!br) cut(P_rr(80, gy - 40 - 760 * 0.6 - 60, 920, 50, 6), '#6E6250', { shadow: 0.3, edge: 4 }); }
-function spearmen(x0, t, n, o = {}) { for (let i = 0; i < n; i++) { const x = x0 + i * (o.gapx || 170); soldier(x, (o.y || 1650) + (i % 2) * 20, o.h || 760, t + i, { pose: o.walk ? 'walk' : 'stand', dir: o.dir || 1 }); if (o.torch) flames(x + 60, (o.y || 1650) - (o.h || 760) * 0.85, 0.35, t + i); } }
-function dark(a) { ctx.fillStyle = rgba('#000000', a); ctx.fillRect(-300, -300, W + 600, H + 600); }
-
+function lpillar(x, y, h, o = {}) { const gap = o.gap || 0, sh = o.shake || 0; ctx.save(); ctx.translate(x + sh, y - gap); const w = 110;
+  cut(P_rr(-w / 2 - 20, -h, w + 40, 60, 6), '#8A7A60', { shadow: 0.3, edge: 3 }); cut(P_rr(-w / 2, -h + 60, w, h - 120, 4), '#A8957A', { shadow: 0.35, edge: 4 }); cut(P_rr(-w / 2 - 20, -60, w + 40, 60, 6), '#8A7A60', { shadow: 0.3, edge: 3 });
+  ctx.strokeStyle = 'rgba(60,40,20,0.45)'; ctx.lineWidth = 4; for (let k = 1; k < 5; k++) { const yy = -h + k * h / 5; ctx.beginPath(); ctx.moveTo(-w / 2, yy); ctx.lineTo(w / 2, yy); ctx.stroke(); ctx.beginPath(); ctx.arc(0, yy - h / 10, 18, 0, TAU); ctx.stroke(); } ctx.restore(); }
+function lhall(t, o = {}) { patta(o.bg || '#6A4A2A', t, { trees: false, hills: false, ground: '#5A4030', gy: 1350 }); glow(540, 700, 800, '#FFC070', 0.25); cut(P_rr(-40, 200, 1160, 90, 0), '#7A6A50', { shadow: 0.4, edge: 4 }); }
+function cloth(x0, x1, y, k, t) { if (k <= 0) return; const x = lerp(x0, x1, k); ctx.save(); cut(() => { ctx.beginPath(); ctx.moveTo(x - 160, y - 20); for (let i = 0; i <= 8; i++) ctx.lineTo(x - 160 + i * 40, y - 20 + Math.sin(t * 8 + i) * 6); ctx.lineTo(x + 160, y + 18); ctx.lineTo(x - 160, y + 18); ctx.closePath(); }, '#C8102A', { shadow: 0.2, edge: 3 }); ctx.restore(); }
 export function buildShots() {
   const S = [], CUES = [], add = (o) => (S.push(o), o), cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });
-  const cut_ = (i) => (i === 0 ? 0 : L(i) - 0.08);
-  const W_ = (w, i) => { try { const v = Wd(w, i) - cut_(i); return isFinite(v) ? v : 0.6; } catch (e) { return 0.6; } };
-  const shot = (i, note, draw, o = {}) => add({ id: 'S' + String(i + 1).padStart(2, '0'), at: cut_(i), cam: o.cam || [540, 900], zoom: o.zoom ?? 0.08, capY: o.capY ?? 1470, trans: o.trans, note, draw });
-
-  { const kw = W_('खून', 0);
-    shot(0, 'HOOK: night stone temple wall, two dripping red stains glowing on it; Virupanna (white dhoti, ochre turban) stands big in front, eyes shut, red light on him; fast push-in, red flash on "खून"', (lt, d, t) => {
-      stoneWall(t); const g = lt > kw ? 1 : 0.4; stains(600, 560, 1.7, t, { a: lerp(0.6, 1, g) }); glow(540, 700, 700, '#C8221E', 0.25 * g);
-      virupanna(340, 1820, 1350, t, { eyes: 0 }); flash(lt, kw, '#FF2A1A', 0.35, 0.5); dark(0.15); vignette(0.65);
-    }, { zoom: 0.22, cam: [480, 900] });
-    cue(0.05, 'swell', { dur: 2.4, gain: 0.55 }); cue(kw, 'slam', { gain: 0.9 }); }
-  { const aw = W_('आँखों', 1);
-    shot(1, 'close-up: Virupanna\'s face, eyes closed; on "आँखों" two red drops fall from his eyes and fly toward the wall behind', (lt, d, t) => {
-      stoneWall(t, { col: '#3A3442', dk: '#241E2A' }); stains(540, 360, 0.8, t, { a: 0.6 });
-      virupanna(540, 2900, 2700, t, { eyes: 0 }); const k = clamp((lt - aw) / 1.2);
-      if (lt > aw) for (const dx of [-60, 60]) { const yy = lerp(860, 1250, eo(k)); cut(() => { ctx.beginPath(); ctx.ellipse(540 + dx, yy, 14, 22, 0, 0, TAU); }, '#B0141A', { shadow: 0, edge: 2 }); glow(540 + dx, yy, 50, '#FF2A1A', 0.5); }
-      flash(lt, aw, '#FF2A1A', 0.2, 0.4); vignette(0.65);
-    }, { zoom: 0.1, cam: [540, 900] });
-    cue(cut_(1) + aw, 'heartbeat', { gain: 0.9 }); }
-  { const vw = W_('वीरभद्र', 2);
-    shot(2, 'night: the Lepakshi Veerabhadra temple tower under a pale moon, bats circle, carved pillars in front; mist; on "वीरभद्र" the temple glows faintly', (lt, d, t) => {
-      temple2(t, { px: lt * 20 }); bats(t, 9, 0.9); if (lt > vw) glow(540, 900, 500, '#FFB070', 0.2 * clamp((lt - vw) / 0.5)); fog(t, 1300, 0.45); vignette(0.6);
-    }, { zoom: 0.12, trans: 'zoom' });
-    cue(cut_(2) + 0.1, 'whoosh', { gain: 0.5 }); cue(cut_(2) + vw, 'bell', { gain: 0.5 }); }
-  { const cw = W_('छूता', 3);
-    shot(3, 'WOW: the hanging pillar: a huge carved pillar in a pillared hall, its base floating above the floor; a red cloth slides through the gap under it on "छूता"; blue light leaks under', (lt, d, t) => {
-      hall(t, { bg: '#1E1A24', col: '#4A4250', mid: false, gy: 1500 }); carvedPillar(540, 1500, 1050, 1, '#9A8A72', 28); glow(540, 1490, 260, '#9FD0FF', 0.5);
-      const k = clamp((lt - cw + 0.4) / 1.4); cut(P_rr(lerp(140, 760, k), 1478, 200, 18, 8), PT.ver, { shadow: 0.2, edge: 2 }); motes(t, 25, [0, 300, 1080, 1500], '#BFE8FF', 0.5); vignette(0.6);
-    }, { zoom: 0.1, cam: [540, 1200] });
-    cue(cut_(3) + cw, 'swell', { dur: 1.4, gain: 0.5 }); }
-  { const hw = W_('हिलाया', 4), kw = W_('काँप', 4);
-    shot(4, 'a British engineer in a red coat pushes the pillar with both arms; on "काँप" the whole hall shakes, dust falls, the roof beam cracks', (lt, d, t) => {
-      shake(lt, kw, 18, 0.9); hall(t, { bg: '#2A1A1E', col: '#5A4A50', mid: false, gy: 1500 }); carvedPillar(600, 1500, 1050, 1, '#9A8A72', 24);
-      redcoat(300, 1700, 1050, t, { dir: 1 }); if (lt > kw) { for (let i = 0; i < 30; i++) circle(rnd(i) * 1080, ((lt - kw) * 600 + rnd(i + 4) * 500) % 1500, 5, rgba('#D8C8A8', 0.7)); ctx.strokeStyle = '#120A08'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(200, 400); ctx.lineTo(320, 470); ctx.lineTo(300, 540); ctx.lineTo(420, 600); ctx.stroke(); }
-      flash(lt, hw, '#FFF2C0', 0.15, 0.3); vignette(0.6);
-    }, { zoom: 0.1 });
-    cue(cut_(4) + hw, 'thud', { gain: 0.7 }); cue(cut_(4) + kw, 'slam', { gain: 1 }); }
-  { const dw = W_('डर', 5), aw = W_('अधूरे', 5);
-    shot(5, 'pattern interrupt: an UNFINISHED marriage mandapa at night, pillars of uneven heights, no roof, fog crawling; on "अधूरे" a red pulse', (lt, d, t) => {
-      patta('#10101E', t, { ground: '#08080F', trees: false, hill: rgba('#000000', 0.4), gy: 1400 }); stars(t, 80, -200, 900, 9, 0.6); moonDisc(200, 300, 60);
-      halfMandap(t); fog(t, 1250, 0.5); if (lt > aw) glow(540, 1100, 600, '#C8221E', 0.3 * (1 - seg(lt, aw, aw + 1.2))); flash(lt, dw, '#FFFFFF', 0.15, 0.3); vignette(0.66);
-    }, { zoom: 0.12, cam: [540, 1000], trans: 'whip' });
-    cue(cut_(5) + dw, 'tock', { gain: 0.8 }); cue(cut_(5) + aw, 'heartbeat', { gain: 0.8 }); }
-  { const sw = W_('सज़ा', 6);
-    shot(6, 'the Vijayanagara king on his throne points down in anger; red light floods on "सज़ा"; Virupanna small below, head bowed', (lt, d, t) => {
-      hall(t, { bg: '#3A1418', col: '#6A3A30', gy: 1500 }); throne(540, 1450, 1, t, 1, 0); achyuta(540, 1420, 1000, t, {}); virupanna(200, 1800, 700, t, { eyes: 0 });
-      if (lt > sw) { glow(540, 700, 800, '#C8221E', 0.35); dark(0.1); } flash(lt, sw, '#FF2A1A', 0.35, 0.5); vignette(0.6);
-    }, { zoom: 0.1, cam: [540, 950] });
-    cue(cut_(6) + sw, 'slam', { gain: 0.9 }); }
-  { const kw = W_('ख़ज़ाना', 7), lw = W_('लुटा', 7);
-    shot(7, 'flashback: gold coins pour out of a royal treasure chest in a golden river into the half-built temple; Virupanna directs the masons', (lt, d, t) => {
-      patta('#7A3A22', t, { ground: '#3A2014', trees: false, gy: 1500 }); sunDisc(880, 330, 70, t); temple(780, 1500, 0.9, t, 1); chest(220, 1560, 1.4, t);
-      stream(260, 1400, 760, 1300, t, clamp((lt - kw + 0.3) / 1.2), '#FFD27A'); virupanna(480, 1800, 820, t, { pose: 'stand' }); if (lt > lw) glow(780, 1200, 400, '#FFE08A', 0.3); vignette(0.5);
-    }, { zoom: 0.1 });
-    cue(cut_(7) + kw, 'bell', { gain: 0.5 }); cue(cut_(7) + lw, 'whoosh', { gain: 0.5 }); }
-  { const aw = W_('आँखें', 8);
-    shot(8, 'the king\'s order: a red-sealed palm-leaf scroll unrolls; on "आँखें" two red eyes open in the dark behind it', (lt, d, t) => {
-      patta('#140A10', t, { trees: false, hills: false, ground: '#0A0508', gy: 1700 }); scroll(540, 1050, 0.8, t, eo(clamp(lt / 0.8)));
-      if (lt > aw) stains(540, 470, 0.9, t, { open: eo(clamp((lt - aw) / 0.5)), a: 1 }); flash(lt, aw, '#FF2A1A', 0.25, 0.4); vignette(0.7);
-    }, { zoom: 0.1, cam: [540, 900] });
-    cue(cut_(8) + aw, 'heartbeat', { gain: 1 }); }
-  { const pw = W_('पहुँचते', 9);
-    shot(9, 'night: a row of soldiers with spears and torches marches toward the temple; camera tracks; heartbeat', (lt, d, t) => {
-      temple2(t, { s: 0.9, px: lt * 40 }); const k = clamp(lt / d); spearmen(lerp(-200, 120, k), t * 1.2, 5, { walk: 1, torch: 1, y: 1680, h: 720 }); fog(t, 1350, 0.35); flash(lt, pw, '#FFB070', 0.15, 0.3); vignette(0.62);
-    }, { zoom: 0.08 });
-    cue(cut_(9) + 0.1, 'heartbeat', { gain: 0.8 }); cue(cut_(9) + pw, 'tock', { gain: 0.7 }); }
-  { const dw = W_('दीवार', 10);
-    shot(10, 'silhouette only: Virupanna\'s dark shape faces the stone wall, arm thrown forward; on "दीवार" two red stains splash onto the wall, shake; no gore', (lt, d, t) => {
-      shake(lt, dw, 16, 0.6); stoneWall(t, { col: '#3A3442', dk: '#241E2A' }); if (lt > dw) stains(560, 640, 1.2, t, { a: eo(clamp((lt - dw) / 0.25)) });
-      ctx.save(); ctx.filter = 'brightness(0)'; virupanna(420, 1850, 1300, t, { eyes: 0, dir: 1 }); ctx.restore(); glow(560, 640, 500, '#C8221E', lt > dw ? 0.35 : 0.1); flash(lt, dw, '#FF2A1A', 0.4, 0.5); vignette(0.7);
-    }, { zoom: 0.12, cam: [520, 900] });
-    cue(cut_(10) + dw, 'slam', { gain: 1 }); }
-  { const nw = W_('विरुपन्ना', 11);
-    shot(11, 'REVEAL: Virupanna stands big and calm, eyes closed, in front of the temple; gold rays burst on his name; a red glow on the wall behind', (lt, d, t) => {
-      temple2(t, { bg: '#2A1A2E', s: 1.1 }); const g = clamp((lt - nw + 0.2) / 0.6); godRays(540, 700, 0, TAU, 18, 900, '#FFE6A0', 0.14 * g, t); glow(540, 700, 600, '#FFE08A', 0.35 * g);
-      virupanna(540, 1750, lerp(1200, 1320, eo(clamp(lt / d))), t, { eyes: 0 }); flash(lt, nw, '#FFF2C0', 0.3, 0.5); vignette(0.5);
-    }, { zoom: 0.12, cam: [540, 900] });
-    cue(cut_(11) + nw, 'bell', { gain: 0.9 }); cue(cut_(11) + nw, 'swell', { dur: 1.4, gain: 0.5 }); }
-  { const aw = W_('आज', 12);
-    shot(12, 'the unfinished mandapa in cold dawn light, camera pulls back slowly; one crow on a broken pillar', (lt, d, t) => {
-      patta('#3A3A5A', t, { ground: '#1A1A2A', trees: false, hill: rgba('#000000', 0.3), gy: 1400 }); const k = eo(clamp(lt / d)); ctx.save(); ctx.translate(540, 1100); ctx.scale(lerp(1.3, 1, k), lerp(1.3, 1, k)); ctx.translate(-540, -1100);
-      halfMandap(t, { col: '#7A6E5C' }); crow(620, 1360 - 300 * 0.6 - 40, 0.7, 0, 0); ctx.restore(); fog(t, 1250, 0.4); if (lt > aw) dark(0.1); vignette(0.6);
-    }, { zoom: 0.05 });
-    cue(cut_(12) + 0.1, 'whoosh', { gain: 0.3 }); }
-  { const aw = W_('आँखें', 13), bw = W_('देख', 13);
-    shot(13, 'ENDING CHILL: slow push-in on the wall; the two red stains slowly OPEN into eyes and stare at the viewer', (lt, d, t) => {
-      const k = eo(clamp(lt / d)); ctx.save(); ctx.translate(540, 700); ctx.scale(lerp(1, 1.35, k), lerp(1, 1.35, k)); ctx.translate(-540, -700);
-      stoneWall(t, { col: '#3A3442', dk: '#241E2A' }); stains(540, 700, 1.3, t, { open: eo(clamp((lt - aw) / 1.0)) }); ctx.restore(); dark(0.1); flash(lt, bw, '#FF2A1A', 0.2, 0.4); vignette(0.72);
-    }, { zoom: 0.04, capY: 1400 });
-    cue(cut_(13) + aw, 'heartbeat', { gain: 1 }); cue(cut_(13) + bw, 'slam', { gain: 0.7 }); }
-  shot(14, 'end card', (lt, d, t) => {
-    patta(PT.ind, t, { ground: PT.indD, leaf: PT.grnD }); stars(t, 100, -200, 1000, 33, 0.6); stains(540, 1100, 0.7, t, { open: 0.6, a: 0.8 });
-    ctx.save(); ctx.globalAlpha = eo(seg(lt, 0.1, 0.5)); ctx.shadowColor = rgba(A.gold, 0.8); ctx.shadowBlur = 30; bigText('Untold Stories', 540, 620, 120, '#F6D98A'); ctx.restore();
-  }, { zoom: 0.05 });
-  cue(cut_(14), 'bell', { gain: 0.5 });
+  const cut_ = (i) => (i === 0 ? 0 : L(i) - 0.05);
+  const W_ = (w, i) => { try { const v = Wd(w, i) - cut_(i); return isFinite(v) ? v : 0.5; } catch (e) { return 0.5; } };
+  const shot = (i, note, draw, o = {}) => add({ id: 'S' + String(i + 1).padStart(2, '0'), at: cut_(i), cam: o.cam || [540, 900], zoom: o.zoom ?? 0.08, capY: o.capY ?? 1500, trans: o.trans, note, draw });
+  const FL = 1340;
+  const hook = (lt, t, txt, k) => { lhall(t); lpillar(540, FL, 1050, { gap: 70 }); glow(540, FL - 30, 260, '#FFE6A0', 0.6 + 0.3 * Math.sin(t * 4)); ctx.strokeStyle = '#FFE14D'; ctx.lineWidth = 8; ctx.setLineDash([18, 14]); ctx.beginPath(); ctx.moveTo(400, FL - 35); ctx.lineTo(680, FL - 35); ctx.stroke(); ctx.setLineDash([]); bigText(txt, 540, 270, 100, '#FFF2C8'); if (k > 0) { ctx.globalAlpha = k; bigText('?', 760, 1210, 160, '#FFE14D'); ctx.globalAlpha = 1; } vignette(0.5); };
+  shot(0, 'HOOK frame 0: single carved pillar with a glowing gap under it; dashed line marks the gap; "?" pops at 0.3s', (lt, d, t) => hook(lt, t, 'ज़मीन नहीं छूता!', clamp((lt - 0.3) / 0.2)), { zoom: 0.05, cam: [540, 860] }); cue(0.3, 'slam', { gain: 1 });
+  { const w = W_('70', 1);
+    shot(1, 'wide: a long hall with many carved pillars receding; "लेपाक्षी" title; pillars pop in', (lt, d, t) => {
+      lhall(t); for (let k = 0; k < 6; k++) { const p = eo(clamp((lt - k * 0.12) / 0.3)); if (p > 0) lpillar(90 + k * 180, FL, 1050 * p); } bigText('लेपाक्षी', 540, 270, 110, '#FFF2C8'); vignette(0.5);
+    }, { zoom: 0.04 }); cue(cut_(1) + 0.1, 'whoosh', { gain: 0.6 }); }
+  { const w = W_('हवा', 2);
+    shot(2, 'camera on one pillar: on "हवा" it lifts a little off the floor and a glow appears under it', (lt, d, t) => {
+      lhall(t); lpillar(200, FL, 1050); lpillar(880, FL, 1050); const g = 70 * eo(clamp((lt - w + 0.3) / 0.4)); lpillar(540, FL, 1050, { gap: g }); glow(540, FL - 30, 240, '#FFE6A0', 0.7 * g / 70); vignette(0.5);
+    }, { zoom: 0.06 }); cue(cut_(2) + w, 'bell', { gain: 0.8 }); }
+  shot(3, 'close at the base: a red cloth slides straight through the gap under the pillar', (lt, d, t) => {
+    lhall(t, { bg: '#5A3A1E' }); lpillar(540, 1300, 1100, { gap: 110 }); glow(540, 1245, 220, '#FFE6A0', 0.5); cloth(-200, 1280, 1245, clamp((lt - 0.2) / 2.2), t); vignette(0.5);
+  }, { zoom: 0.04 }); cue(cut_(3) + 0.3, 'whoosh', { gain: 0.7 });
+  { const w = W_('हिलाया', 4);
+    shot(4, 'a British engineer in khaki and white sola hat pushes hard against the hanging pillar', (lt, d, t) => {
+      lhall(t); lpillar(880, FL, 1050); lpillar(560, FL, 1050, { gap: 60, shake: lt > w ? Math.sin(lt * 40) * 8 : 0 }); jawan(360, FL + 20, 900, t, { col: '#B8A070', col2: '#8A7A50', skin: '#E8C0A0', hat: '#F2EEE0', noGun: 1, push: lt > 0.8 }); vignette(0.5);
+    }, { zoom: 0.05 }); cue(cut_(4) + w, 'thud', { gain: 0.8 }); }
+  { const w = W_('हिल', 5);
+    shot(5, 'whole hall: all pillars shake, dust falls, a crack zigzags across the roof on "हिल"', (lt, d, t) => {
+      const sh = lt > 0.3 ? Math.sin(lt * 50) * 10 * (1 - clamp((lt - w - 0.6) / 0.6)) : 0; lhall(t); for (let k = 0; k < 6; k++) lpillar(90 + k * 180, FL, 1050, { gap: k === 2 ? 60 : 0, shake: sh * (k % 2 ? 1 : -1) });
+      if (lt > w - 0.2) { ctx.strokeStyle = '#2A1A0A'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(100, 250); for (let x = 100; x < 100 + 900 * clamp((lt - w + 0.2) / 0.4); x += 60) ctx.lineTo(x, 240 + ((x / 60) % 2 ? 30 : -10)); ctx.stroke(); }
+      for (let i = 0; i < 20; i++) { const q = ((lt * 0.9 + rnd(i)) % 1); cut(P_circ(rnd(i + 3) * 1080, 300 + q * 1000, 6), '#C8B89A', { shadow: 0, edge: 0 }); } vignette(0.55);
+    }, { zoom: 0.04 }); cue(cut_(5) + 0.3, 'drum', { gain: 0.9 }); cue(cut_(5) + w, 'thud', { gain: 0.8 }); }
+  { const w = W_('राज़', 6);
+    shot(6, 'the engineer backs away scared; the pillar glows; "राज़" with a big question mark', (lt, d, t) => {
+      lhall(t, { bg: '#3A2A1A' }); lpillar(620, FL, 1050, { gap: 60 }); glow(620, FL - 30, 240, '#FFE6A0', 0.7); jawan(lerp(320, 180, clamp(lt / 1.2)), FL + 20, 900, t, { col: '#B8A070', col2: '#8A7A50', skin: '#E8C0A0', hat: '#F2EEE0', noGun: 1, dir: -1, pose: 'walk' }); qmark(620, 520, clamp((lt - w + 0.3) / 0.35), t); vignette(0.55);
+    }, { zoom: 0.05 }); cue(cut_(6) + w, 'heartbeat', { gain: 0.7 }); }
+  shot(7, 'LOOP: back to the hook pillar composition, no "?" yet', (lt, d, t) => hook(lt, t, 'आप गए हो?', 0), { zoom: 0.05, cam: [540, 860] });
   return { shots: S, cues: CUES };
 }

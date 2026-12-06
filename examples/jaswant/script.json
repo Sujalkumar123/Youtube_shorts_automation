@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "एक सैनिक vs पूरी सेना — 72 घंटे! 🇮🇳",
+ "sources": [
+  "Battle of Nuranang, 17 Nov 1962, Arunachal Pradesh; Rifleman Jaswant Singh Rawat, 4th Garhwal Rifles, Maha Vir Chakra (posthumous)",
+  "Jaswantgarh war memorial; popular accounts of his room being maintained — told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "एक अकेला सैनिक, जिसने दुश्मन की पूरी सेना को, बहत्तर घंटे रोके रखा!",
+   "sp": "N",
+   "caps": "Ek *akela | *72 ghante!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "उन्नीस सौ बासठ, अरुणाचल की बर्फीली पहाड़ियाँ. भारतीय चौकी पर हमला हुआ.",
+   "sp": "N",
+   "caps": "*1962 | *Arunachal",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "राइफलमैन जसवंत सिंह रावत, पीछे हटने के बजाय, वहीं डट गए.",
+   "sp": "N",
+   "caps": "Jaswant Singh *Rawat | *dat gaye",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "वो एक बंकर से दूसरे बंकर भागते, और हर जगह से गोलियाँ चलाते.",
+   "sp": "N",
+   "caps": "Bunker se *bunker | *goliyan",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "दुश्मन को लगा, यहाँ पूरी बटालियन बैठी है!",
+   "sp": "N",
+   "caps": "Poori *battalion!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "और कहा जाता है, पूरे बहत्तर घंटे, दुश्मन आगे नहीं बढ़ पाया.",
+   "sp": "N",
+   "caps": "*72 ghante | aage *nahi",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "आज वहाँ जसवंतगढ़ है. और कहते हैं, आज भी उनकी वर्दी प्रेस होती है, बिस्तर लगता है.",
+   "sp": "N",
+   "caps": "*Jaswantgarh | aaj bhi *vardi",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "इस शेर के लिए, जय हिंद लिखो. क्योंकि वो था,",
+   "sp": "N",
+   "caps": "*Jai Hind | likho",
+   "speed": 1.14,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

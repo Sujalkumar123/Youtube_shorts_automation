@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "एक रात में 84 गाँव खाली हो गए! 😱 कुलधरा",
+ "sources": [
+  "Kuldhara, near Jaisalmer: Paliwal Brahmin village abandoned in the early 19th century; popular legend of diwan Salim Singh and the curse (told as कहा जाता है); today an ASI-protected ruin"
+ ],
+ "lines": [
+  {
+   "text": "एक रात में, चौरासी गाँव खाली हो गए! और कोई कभी वापस नहीं लौटा.",
+   "sp": "N",
+   "caps": "Ek *raat mein | *84 gaon khaali!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "जैसलमेर के पास कुलधरा. यहाँ पालीवाल ब्राह्मण रहते थे.",
+   "sp": "N",
+   "caps": "*Kuldhara | Paliwal *Brahman",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, दीवान सालिम सिंह की बुरी नज़र, मुखिया की बेटी पर पड़ी.",
+   "sp": "N",
+   "caps": "Diwan *Salim Singh | *buri nazar",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "या तो लड़की दो, या भारी लगान भरो!",
+   "sp": "SALIM",
+   "caps": "Ladki do | ya *lagaan!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "इज़्ज़त बचाने के लिए, एक ही रात में, सारे गाँव वाले चुपचाप चले गए.",
+   "sp": "N",
+   "caps": "*Ek hi raat | *chale gaye",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "जाते-जाते उन्होंने श्राप दिया, यहाँ कोई कभी बस नहीं पाएगा!",
+   "sp": "N",
+   "caps": "*Shraap! | koi *bas nahi payega",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "दो सौ साल बाद भी, कुलधरा वीरान है. और रात को, वहाँ कोई नहीं रुकता.",
+   "sp": "N",
+   "caps": "*200 saal | *koi nahi rukta",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "आप एक रात रुकोगे? कमेंट करो. क्योंकि यहाँ,",
+   "sp": "N",
+   "caps": "Aap *rukoge?",
+   "speed": 1.14,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "SALIM": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

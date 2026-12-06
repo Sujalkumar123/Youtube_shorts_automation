@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "कर्ण ने अपनी ही मौत दान कर दी! 😱",
+ "sources": [
+  "Mahabharata, Vana Parva (Kundalaharana): Surya warns Karna in a dream; Indra disguised as a Brahmin asks for his natural armour and earrings; Karna cuts them off and receives the Vasavi Shakti"
+ ],
+ "lines": [
+  {
+   "text": "कर्ण को कोई मार ही नहीं सकता था! फिर भी उसने, खुद अपनी मौत दान कर दी.",
+   "sp": "N",
+   "caps": "Koi *maar nahi | sakta tha!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कर्ण जन्म से ही, सोने का कवच और कुंडल पहने था. उनके रहते, उसे कोई नहीं मार सकता.",
+   "sp": "N",
+   "caps": "Sone ka *kavach | *kundal",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "देवराज इंद्र को डर था, ये कवच, अर्जुन को हरा देगा.",
+   "sp": "N",
+   "caps": "*Indra ka darr | *Arjun",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सूर्य देव ने सपने में चेतावनी दी. कल एक ब्राह्मण आएगा. सब दे देना, पर कवच नहीं!",
+   "sp": "N",
+   "caps": "Surya ki *chetavani | kavach *nahi!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अगली सुबह, ब्राह्मण बनकर इंद्र आए, और माँगा, कवच और कुंडल!",
+   "sp": "N",
+   "caps": "Brahman bankar *Indra | *kavach do!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कर्ण सब जानता था. फिर भी उसने, अपने ही शरीर से, कवच काटकर दे दिया!",
+   "sp": "N",
+   "caps": "Sab *jaanta tha | *kaat ke de diya!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इंद्र भी शर्मिंदा हो गए, और बदले में दी, एक दिव्य शक्ति.",
+   "sp": "N",
+   "caps": "Indra *sharminda | *divya shakti",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इसीलिए दुनिया उसे कहती है, दानवीर कर्ण. कमेंट में लिखो, दानवीर कर्ण. क्योंकि,",
+   "sp": "N",
+   "caps": "*Daanveer | *Karna",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

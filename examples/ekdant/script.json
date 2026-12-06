@@ -1,0 +1,96 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "गणेश जी ने अपना ही दांत क्यों तोड़ा? 😱",
+ "sources": [
+  "Mahabharata Adi Parva (popular telling): Ganesha as scribe for Vyasa with the condition of non-stop dictation and Vyasa counter-condition; popular legend of breaking his tusk to keep writing (Ekadanta)"
+ ],
+ "lines": [
+  {
+   "text": "गणेश जी ने, अपना ही दांत तोड़ दिया! वजह जानकर दंग रह जाओगे.",
+   "sp": "N",
+   "caps": "Apna hi *daant | *tod diya!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "महर्षि वेद व्यास को, महाभारत लिखवानी थी. उन्होंने गणेश जी से प्रार्थना की.",
+   "sp": "N",
+   "caps": "Ved *Vyas | *Mahabharat",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मैं लिखूंगा, पर एक शर्त पर. आप एक पल भी रुके, तो मैं लिखना छोड़ दूंगा.",
+   "sp": "GANESH",
+   "caps": "Ek pal bhi *ruke | toh *band!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "व्यास जी ने भी, चतुराई से अपनी शर्त रखी.",
+   "sp": "N",
+   "caps": "Vyas ki | *shart",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "ठीक है. पर हर श्लोक का अर्थ, समझकर ही लिखना!",
+   "sp": "VYASA",
+   "caps": "*Samajhkar | hi likhna!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "जब भी व्यास जी को सोचना होता, वो एक कठिन श्लोक बोल देते.",
+   "sp": "N",
+   "caps": "Ek *kathin | shlok",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "लिखते-लिखते अचानक, गणेश जी की कलम टूट गई!",
+   "sp": "N",
+   "caps": "*Kalam | *toot gayi!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "शर्त ना टूटे, इसलिए उन्होंने बिना रुके, अपना ही दांत तोड़ा, और उससे लिखते रहे!",
+   "sp": "N",
+   "caps": "Apna *daant | aur *likhte rahe!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इसीलिए वो कहलाए, एकदंत. गणपति बप्पा मोरया लिखो! क्योंकि,",
+   "sp": "N",
+   "caps": "*Ekdant | *Ganpati Bappa",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "GANESH": "HvtjkB4qXezhvD9lP84O",
+  "VYASA": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

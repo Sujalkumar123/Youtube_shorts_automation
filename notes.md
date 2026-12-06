@@ -6,3 +6,4 @@
 - 2026-12-04 8 PM: '3 बाण में महाभारत खत्म कर देता ये योद्धा! 😱' (50 s) Barbarik/Khatu Shyam, series महाभारत रहस्य. Sent on Telegram for manual schedule.
 - 2026-12-05: 'हनुमान जी ने अपनी रामायण समुद्र में क्यों फेंकी? 😱' (40 s), series रामायण रहस्य. Sent on Telegram (commit-hash URLs; branch raw URL lagged).
 - 2026-12-06: 'शिवलिंग की पूरी परिक्रमा क्यों नहीं करते? 😱' 25 s LOOP short (RULES 0q test).
+- 2026-12-06 BATCH of 10 loop shorts (25-31 s, RULES 0q): kohinoor, jaswant (modern jawan figure), lepakshi, shanitel, akshay, khichdi, kuldhara, abhimanyu, ekdant (new ganesh figure), karna. Mix: 5 mythology, 2 history/real hero, 2 mystery, 1 Akbar-Birbal. Sent on Telegram 1/10..10/10 with PIN COMMENT lines. Pipeline helpers in tools/batch (new/voice/sheet/ship/host.sh).

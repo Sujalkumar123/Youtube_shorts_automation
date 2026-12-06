@@ -1,15 +1,14 @@
 <html><head><style>@font-face{font-family:M;src:url(fonts/martel-devanagari-800-normal.woff2)}body{margin:0}</style></head><body><canvas id=c width=1080 height=1920></canvas>
 <script>
-const CFG={"img": "review/thumb/t0.90.jpg", "series": "भारत के खौफ़नाक रहस्य", "ep": "", "zoom": 1.15, "cy": 900, "dx": 0, "y": 330, "lines": [["लेपाक्षी की दीवार पर", 110, "#FFFFFF"], ["खून के दो धब्बे!", 150, "#FF5A3A"]]};
+const CFG={"img": "review/thumb/t1.00.jpg", "series": "रहस्य", "ep": "🏛", "zoom": 1.25, "cy": 640, "y": 1470, "lines": [["हवा में लटका", 108, "#FFFFFF"], ["", 45, "#FFFFFF"], ["खंभा!", 165, "#FFE14D"]]};
 document.fonts.load('800 100px M','रावण').then(()=>{const im=new Image();im.onload=()=>{const c=document.getElementById('c').getContext('2d');
-const z=CFG.zoom||1;c.drawImage(im,540-540*z+(CFG.dx||0),(CFG.cy||960)-960*z,1080*z,1920*z);
-c.save();c.globalCompositeOperation='screen';let rg=c.createRadialGradient(330,500,50,330,500,700);rg.addColorStop(0,'rgba(255,40,20,0.55)');rg.addColorStop(1,'rgba(255,40,20,0)');c.fillStyle=rg;c.fillRect(0,0,1080,1300);c.restore();
+c.fillStyle='#2A0E08';c.fillRect(0,0,1080,1920);const z=CFG.zoom||1;c.drawImage(im,540-540*z+(CFG.dx||0),(CFG.cy||960)-960*z,1080*z,1920*z);
 let g=c.createLinearGradient(0,1150,0,1920);g.addColorStop(0,'rgba(5,4,10,0)');g.addColorStop(0.45,'rgba(5,4,10,0.92)');g.addColorStop(1,'rgba(5,4,10,1)');c.fillStyle=g;c.fillRect(0,1150,1080,770);
-g=c.createLinearGradient(0,0,0,650);g.addColorStop(0,'rgba(5,4,10,0.75)');g.addColorStop(1,'rgba(5,4,10,0)');c.fillStyle=g;c.fillRect(0,0,1080,650);
+g=c.createLinearGradient(0,0,0,300);g.addColorStop(0,'rgba(5,4,10,0.75)');g.addColorStop(1,'rgba(5,4,10,0)');c.fillStyle=g;c.fillRect(0,0,1080,300);
 c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';
 // series pill
-c.font='800 54px M';const sw=c.measureText(CFG.series).width+70;c.fillStyle='#B5321F';c.beginPath();c.roundRect(540-sw/2-(CFG.ep?90:0),90,sw+(CFG.ep?180:0),100,50);c.fill();c.strokeStyle='#F6D98A';c.lineWidth=5;c.stroke();
-c.fillStyle='#FFF4D0';c.fillText(CFG.series,540-(CFG.ep?60:0),142);if(CFG.ep){c.fillStyle='#F6D98A';c.beginPath();c.roundRect(540+sw/2-90,104,150,72,36);c.fill();c.fillStyle='#3A0A10';c.font='800 46px M';c.fillText(CFG.ep,540+sw/2-15,142);}
-let y=CFG.y||1420;for(const [t,s,col] of CFG.lines){c.font=`800 ${s}px M`;c.lineWidth=s*0.18;c.strokeStyle='#000';c.strokeText(t,540,y);c.fillStyle=col;c.fillText(t,540,y);y+=s*1.6}
+c.font='800 54px M';const sw=c.measureText(CFG.series).width+70;c.fillStyle='#B5321F';c.beginPath();c.roundRect(540-sw/2-90,90,sw+180,100,50);c.fill();c.strokeStyle='#F6D98A';c.lineWidth=5;c.stroke();
+c.fillStyle='#FFF4D0';c.fillText(CFG.series,540-60,142);c.fillStyle='#F6D98A';c.beginPath();c.roundRect(540+sw/2-90,104,150,72,36);c.fill();c.fillStyle='#3A0A10';c.font='800 46px M';c.fillText(CFG.ep,540+sw/2-15,142);
+let y=CFG.y||1420;for(const [t,s,col] of CFG.lines){c.font=`800 ${s}px M`;c.lineWidth=s*0.18;c.strokeStyle='#000';c.strokeText(t,540,y);c.fillStyle=col;c.fillText(t,540,y);y+=s*1.25}
 document.title='done'};im.src=CFG.img})
 </script></body></html>

@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "शनि देव पर तेल क्यों चढ़ाते हैं? 😱",
+ "sources": [
+  "Popular folk legend (Hanuman binds Shani in his tail; Shani asks for oil; promise to spare Hanuman devotees) — basis of the Saturday oil offering; told as मान्यता"
+ ],
+ "lines": [
+  {
+   "text": "शनि देव पर तेल क्यों चढ़ाते हैं? इसकी वजह हैं, हनुमान जी!",
+   "sp": "N",
+   "caps": "Shani par *tel kyun? | *Hanuman ji!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "एक बार शनि देव को, अपनी शक्ति पर घमंड हो गया.",
+   "sp": "N",
+   "caps": "Shakti ka | *ghamand",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "वो पहुँचे हनुमान जी के पास, जो राम नाम में ध्यान लगाए बैठे थे.",
+   "sp": "N",
+   "caps": "*Hanuman ji | *Ram naam",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "हनुमान! अब तुम पर, मेरी दृष्टि पड़ेगी!",
+   "sp": "SHANI",
+   "caps": "Meri *drishti | padegi!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "हनुमान जी ने अपनी पूंछ बढ़ाई, और शनि देव को उसमें कसकर लपेट लिया!",
+   "sp": "N",
+   "caps": "*Poonch mein | *lapet liya!",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "शनि देव का पूरा शरीर, दर्द से भर गया.",
+   "sp": "N",
+   "caps": "*Dard se | bhar gaya",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "क्षमा करो! आपके भक्तों को, मैं कभी नहीं सताऊँगा!",
+   "sp": "SHANI",
+   "caps": "*Kshama karo! | Bhakton ko *nahi",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "हनुमान जी ने घावों पर तेल लगाया, और दर्द गायब हो गया.",
+   "sp": "N",
+   "caps": "Ghaavon par | *tel",
+   "speed": 1.14,
+   "gap": 0.03
+  },
+  {
+   "text": "तभी से शनिवार को, शनि देव पर तेल चढ़ता है. जय बजरंगबली लिखो. अब समझे,",
+   "sp": "N",
+   "caps": "*Shanivaar | *Jai Bajrangbali",
+   "speed": 1.14,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "SHANI": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

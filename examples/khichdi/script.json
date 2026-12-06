@@ -1,0 +1,96 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "बीरबल की खिचड़ी कभी पकी ही नहीं! 😂",
+ "sources": [
+  "Akbar-Birbal folk tale \"Birbal ki Khichdi\" (origin of the Hindi idiom)"
+ ],
+ "lines": [
+  {
+   "text": "बीरबल की खिचड़ी, जो कभी पकी ही नहीं!",
+   "sp": "N",
+   "caps": "Birbal ki *khichdi | kabhi *paki nahi!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अकबर ने ऐलान किया, जो रात भर ठंडे तालाब में खड़ा रहेगा, उसे इनाम मिलेगा.",
+   "sp": "N",
+   "caps": "Raat bhar | *thanda talaab",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "एक गरीब आदमी, पूरी रात बर्फीले पानी में खड़ा रहा.",
+   "sp": "N",
+   "caps": "Poori *raat | *barfeela paani",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सुबह उसने बताया, मैं दूर महल का एक दीया देखता रहा.",
+   "sp": "N",
+   "caps": "Door ka | *ek diya",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तो तुमने दीये की गर्मी ली! कोई इनाम नहीं!",
+   "sp": "AKBAR",
+   "caps": "Koi *inaam nahi!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अगले दिन बीरबल दरबार नहीं आए. अकबर उन्हें ढूँढते पहुँचे.",
+   "sp": "N",
+   "caps": "Birbal *gaayab",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "बीरबल ने आग से दस फुट ऊपर, खिचड़ी की हांडी लटका रखी थी!",
+   "sp": "N",
+   "caps": "*10 foot | *upar!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "जहाँपनाह, जब दूर के दीये से गर्मी मिल सकती है, तो ये खिचड़ी भी पक जाएगी!",
+   "sp": "BIRBAL",
+   "caps": "Ye bhi | *pak jayegi!",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अकबर समझ गए, और उस आदमी को इनाम मिला. बीरबल का जवाब कैसा लगा? तभी से कहते हैं,",
+   "sp": "N",
+   "caps": "*Inaam mila! | Kaisa laga?",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "AKBAR": "x3I60lc1eeBSTsQ7sT6I",
+  "BIRBAL": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}
