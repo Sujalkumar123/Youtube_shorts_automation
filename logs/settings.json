@@ -227,6 +227,23 @@
    "upload_by": "USER (by hand)",
    "duration_s": 52,
    "status": "public 6 Dec 20:33 IST; 417 views at ~18 h (7 Dec 14:50 IST); added to cursed_places playlist + first comment (UgxeGuftMLJQtdgwhYB4AaABAg) by the 7 Dec 14:45 run. media files removed from branch media."
+  },
+  "2026-12-07 16:30": {
+   "lane": "user's own pick (batch loop, Rezang La 1962)",
+   "slug": "rezangla",
+   "video_id": "rNeui1EXLlE",
+   "upload_by": "USER (by hand)",
+   "duration_s": 29,
+   "status": "public 7 Dec 16:32 IST; 336 views / 3 likes at 18:46 IST; 1080x1920; first comment posted by the 18:45 run (Ugw1nqZcqRri9leWPE54AaABAg)"
+  },
+  "2026-12-07 20:00": {
+   "lane": "B (user's own pick, batch loop: Lepakshi hanging pillar)",
+   "slug": "lepakshi (batch)",
+   "video_id": "8d7I-bTvDnY",
+   "upload_by": "USER (by hand, uploaded 17:56 IST)",
+   "duration_s": 25,
+   "scheduled_publishAt": "2026-12-07T14:53:00Z",
+   "status": "verified 18:46 IST: processed, PT25S, 1080x1920, private, publishAt 14:53Z (20:23 IST). No new video made. First comment + cursed_places playlist scheduled for 20:26 IST in this session."
   }
  },
  "voice_engine": "elevenlabs",
@@ -269,7 +286,7 @@
    "sent": "2026-12-06 ~15:00 IST via app push notification (Telegram send was blocked)",
    "first_comment": "ये टीपू की हार है या जीत? 👇",
    "playlist": "none fits (no kings playlist); leave unlisted in playlists",
-   "note": "Never upload it ourselves. Next run: check uploads for this title; if up -> first comment, drop from pending, git rm from media. | 6 Dec 18:45: not on channel; told the user on Telegram it is ready for 7 Dec 16:30. The 7 Dec 14:45 run should NOT make a new Lane A short if Tipu is still unposted - re-send it instead. | 7 Dec 14:45: still not on channel -> re-sent on Telegram (thumb, download button+tags+checklist, title, description) for 16:30; no new Lane A short made.",
+   "note": "Never upload it ourselves. Next run: check uploads for this title; if up -> first comment, drop from pending, git rm from media. | 6 Dec 18:45: not on channel; told the user on Telegram it is ready for 7 Dec 16:30. The 7 Dec 14:45 run should NOT make a new Lane A short if Tipu is still unposted - re-send it instead. | 7 Dec 14:45: still not on channel -> re-sent on Telegram (thumb, download button+tags+checklist, title, description) for 16:30; no new Lane A short made. | 7 Dec 18:45: user posted Rezang La (batch) at 16:32 instead; Tipu still not on channel, stays pending (not re-sent again today).",
    "sent_telegram_2": "2026-12-07 14:48 IST"
   }
  },
