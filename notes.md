@@ -8,3 +8,8 @@
 - 2026-12-06: 'शिवलिंग की पूरी परिक्रमा क्यों नहीं करते? 😱' 25 s LOOP short (RULES 0q test).
 - 2026-12-06 BATCH of 10 loop shorts (25-31 s, RULES 0q): kohinoor, jaswant (modern jawan figure), lepakshi, shanitel, akshay, khichdi, kuldhara, abhimanyu, ekdant (new ganesh figure), karna. Mix: 5 mythology, 2 history/real hero, 2 mystery, 1 Akbar-Birbal. Sent on Telegram 1/10..10/10 with PIN COMMENT lines. Pipeline helpers in tools/batch (new/voice/sheet/ship/host.sh).
 - 2026-12-07 BATCH 2 (10 loop shorts, 24-35 s), topics from YouTube trend scan (research/trend_dec7.json, last 2 weeks, IN/hi): ramsetu, yogendra (PVC alive twist), dhrit, tirupati, janjira, shabri, bhimpoonch, nishi (bhoot), rezangla, gajasur. Trends seen: army emotional real stories, Ramayan/Mahabharat secrets, temple rahasya, unconquered forts, bhoot kahani. Sent on Telegram B2 1/10..10/10.
+
+## Batch 3 (2026-12-08) — 10 loop shorts, sent to Telegram B3 1-10
+ravangyan, somnath, jagannath, ghatotkach, bhishma, bajiprabhu (Pavankhind), ellora (Kailash), shingnapur, urmila, hanumansurya.
+Mix chosen from what performed best: famous character + twist, warrior/army stories, temple mysteries. All 23-37 s, RULES 0q loop endings, binary/chant comment CTA.
+Pipeline: new.sh → script.py → voice.sh → put.py (spec helpers auto-saved to extra.js) → sheet.sh → ship.sh → host.sh.

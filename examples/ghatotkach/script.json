@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "घटोत्कच की मौत पर कृष्ण क्यों मुस्कुराए? 😱",
+ "sources": [
+  "Mahabharata, Drona Parva (Ghatotkacha-vadha): night battle on the 14th day; Karna forced to use Indra's single-use Vasavi Shakti (kept for Arjuna) on Ghatotkacha; he falls crushing Kaurava troops; Krishna rejoices because Arjuna is now safe"
+ ],
+ "lines": [
+  {
+   "text": "घटोत्कच की मौत पर, श्री कृष्ण, मुस्कुरा क्यों रहे थे?",
+   "caps": "Krishna *muskura | kyun rahe the?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "महाभारत का चौदहवाँ दिन. रात में युद्ध हुआ. मैदान में उतरा, भीम का बेटा घटोत्कच!",
+   "caps": "*Raat ka yuddh | *Ghatotkach",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "वो विशाल राक्षस, कौरव सेना पर, आसमान से टूट पड़ा.",
+   "caps": "*Vishaal | *aasmaan se",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कर्ण! इसे अभी मारो, वरना हम सब खत्म!",
+   "caps": "*Abhi maaro!",
+   "sp": "DURYO",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कर्ण के पास था, इंद्र का दिया शक्ति अस्त्र. सिर्फ एक बार चलने वाला. जो उसने, अर्जुन के लिए बचा रखा था.",
+   "caps": "*Shakti astra | *Arjun ke liye",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मजबूरी में, कर्ण ने वो शक्ति, घटोत्कच पर चला दी!",
+   "caps": "*Chala di!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "घटोत्कच गिरा, और गिरते-गिरते, कौरवों की पूरी टुकड़ी को कुचल गया.",
+   "caps": "*Gira | *kuchal gaya",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पांडव रो रहे थे. पर कृष्ण मुस्कुरा रहे थे. क्योंकि अब, अर्जुन की जान बच गई थी!",
+   "caps": "Krishna *muskuraye | *Arjun bach gaya!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कमेंट में लिखो, जय श्री कृष्ण. क्योंकि,",
+   "caps": "*Jai Shri Krishna",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "DURYO": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

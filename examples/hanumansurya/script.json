@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "हनुमान जी ने सूरज को फल समझकर निगल लिया! 😱",
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda / Uttara Kanda and Puranic tradition: infant Hanuman leaps at the sun thinking it a fruit; Indra strikes his jaw (hanu) with the vajra; Vayu withdraws the air; gods grant boons. Swallowing the sun is from later tradition (Hanuman Chalisa 'लील्यो ताहि मधुर फल जानू')"
+ ],
+ "lines": [
+  {
+   "text": "बचपन में हनुमान जी ने, सूरज को, फल समझकर निगल लिया था!",
+   "caps": "Sooraj ko | *phal samjha!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सुबह-सुबह नन्हे हनुमान को, बड़ी भूख लगी.",
+   "caps": "Nanhe *Hanuman | *bhookh",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "आसमान में दिखा, लाल-लाल, एक बड़ा सा फल!",
+   "caps": "Laal-laal | *phal!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "वाह! कितना मीठा फल है!",
+   "caps": "*Meetha phal!",
+   "sp": "BAAL",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "एक छलांग, और वो उड़ चले सूरज की तरफ. और उसे मुँह में रख लिया!",
+   "caps": "*Chhalaang! | *munh mein!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पूरी दुनिया में अंधेरा छा गया! देवता घबरा गए.",
+   "caps": "Duniya mein | *andhera!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इंद्र ने वज्र चलाया, जो सीधा उनकी ठोड़ी पर लगा. ठोड़ी को कहते हैं, हनु.",
+   "caps": "*Vajra | thodi = *Hanu",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इसीलिए उनका नाम पड़ा, हनुमान! कमेंट में जय बजरंगबली लिखो. क्योंकि,",
+   "caps": "*Hanuman! | Jai *Bajrangbali",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "BAAL": "uyv82ARGSiPieXDxTMOc"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

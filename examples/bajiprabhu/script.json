@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "300 मावलों ने 10,000 की सेना रोकी! 🚩 पावनखिंड",
+ "sources": [
+  "Battle of Pavan Khind (Ghodkhind), July 1660: Baji Prabhu Deshpande with ~300 Bandal/Maval soldiers held the narrow pass against Siddi Masud's much larger Adilshahi force so Shivaji could reach Vishalgad; Baji Prabhu fell after hearing the signal cannons; pass renamed Pavan Khind. Numbers per popular accounts"
+ ],
+ "lines": [
+  {
+   "text": "तीन सौ मावलों ने, दस हज़ार की सेना को, एक दर्रे में रोक दिया!",
+   "caps": "*300 vs | *10,000!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सोलह सौ साठ. छत्रपति शिवाजी महाराज, पन्हाला किले की घेराबंदी से निकलकर, विशालगढ़ जा रहे थे.",
+   "caps": "*Shivaji Maharaj | *Vishalgad",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पीछे, आदिलशाही सेना का पीछा. रास्ते में एक तंग दर्रा था, घोड़खिंड.",
+   "caps": "Peechha | *Ghodkhind",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "महाराज, आप आगे बढ़िए. जब तक तोप की आवाज़ नहीं सुनूँगा, एक भी दुश्मन आगे नहीं जाएगा!",
+   "caps": "*Top ki awaaz | tak!",
+   "sp": "BAJI",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "बाजी प्रभु देशपांडे, दोनों हाथों में तलवार लेकर, दर्रे के मुँह पर खड़े हो गए.",
+   "caps": "*Baji Prabhu | do *talwar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "घंटों तक लड़ाई चली. शरीर पर अनगिनत घाव, पर बाजी प्रभु नहीं हटे!",
+   "caps": "*Ghante bhar | *nahi hate!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और फिर, विशालगढ़ से तोपों की आवाज़ गूँजी. महाराज सुरक्षित पहुँच गए!",
+   "caps": "*Top ki goonj! | *surakshit!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "वो आवाज़ सुनकर ही, बाजी प्रभु ने आँखें मूंदीं. वो दर्रा कहलाया, पावनखिंड.",
+   "caps": "*Pavankhind",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "जय भवानी, जय शिवाजी लिखो. क्योंकि,",
+   "caps": "*Jai Bhavani | *Jai Shivaji",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "BAJI": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

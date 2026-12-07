@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "मरते रावण ने लक्ष्मण को सिखाईं 3 बातें! 😱",
+ "sources": [
+  "Popular Ramayana tradition (later retellings, not Valmiki): Rama sends Lakshmana to learn from the dying Ravana; Lakshmana stands at his feet; three lessons — don't delay good deeds, never underestimate an enemy, never reveal your secret. Told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "मरते हुए रावण ने, लक्ष्मण को तीन ऐसी बातें सिखाईं, जो आज भी काम आती हैं!",
+   "caps": "*3 baatein | aaj bhi *kaam ki!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, रावण ज़मीन पर पड़ा था. राम ने कहा, लक्ष्मण, जाओ उससे ज्ञान लो.",
+   "caps": "Ravan se | *gyaan lo",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "लक्ष्मण उसके सिर के पास जाकर खड़े हुए. पर रावण, चुप रहा.",
+   "caps": "Sir ke paas | *chup",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "राम बोले, ज्ञान लेना है, तो चरणों के पास बैठो.",
+   "caps": "*Charnon | ke paas",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पहली बात. अच्छे काम में देर मत करना. मैं स्वर्ग तक सीढ़ी बनाना चाहता था, पर टालता रहा.",
+   "caps": "*1. Der mat karo",
+   "sp": "RAVAN",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "दूसरी. दुश्मन को कभी छोटा मत समझना. मैंने वानरों को कमज़ोर समझा.",
+   "caps": "*2. Dushman | chhota nahi",
+   "sp": "RAVAN",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तीसरी. अपना राज़, किसी को मत बताना. मेरी नाभि का अमृत, विभीषण जानता था.",
+   "caps": "*3. Apna raaz | mat batana",
+   "sp": "RAVAN",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कौन सी बात सबसे सही लगी? एक, दो, या तीन? कमेंट करो. क्योंकि,",
+   "caps": "*1, 2 ya 3? | Comment karo",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "RAVAN": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

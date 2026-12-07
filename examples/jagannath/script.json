@@ -1,0 +1,94 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "भगवान जगन्नाथ के हाथ-पैर क्यों नहीं हैं? 😱",
+ "sources": [
+  "Puri tradition (Skanda Purana / Purushottama Kshetra Mahatmya, popular telling): King Indradyumna, the old carpenter (Vishwakarma / Vishnu in disguise), 21-day closed-door condition, Queen Gundicha opens the door, idols remain incomplete. Told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "भगवान जगन्नाथ के हाथ-पैर क्यों नहीं हैं? वजह थी, एक दरवाज़ा!",
+   "caps": "*Haath-pair | kyun nahi?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, राजा इंद्रद्युम्न, भगवान की मूर्ति बनवाना चाहते थे.",
+   "caps": "Raja *Indradyumna",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तभी एक बूढ़ा कारीगर आया. शर्त थी, इक्कीस दिन तक, कोई दरवाज़ा नहीं खोलेगा.",
+   "caps": "*21 din | darwaza *band",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अंदर से रोज़, छेनी-हथौड़ी की आवाज़ आती रही.",
+   "caps": "*Thak thak",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पर कुछ दिन बाद, आवाज़ आना, बंद हो गई.",
+   "caps": "Awaaz *band!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "रानी घबरा गईं. कहीं कारीगर को कुछ हो तो नहीं गया? उन्होंने दरवाज़ा खुलवा दिया!",
+   "caps": "Darwaza *khol diya!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अंदर कारीगर गायब था. और मूर्तियाँ अधूरी. बिना हाथ, बिना पैर!",
+   "caps": "Kaarigar *gaayab | *adhoori!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "वो कारीगर, खुद विश्वकर्मा थे. और भगवान ने कहा, मैं इसी रूप में पूजा जाऊँगा.",
+   "caps": "*Vishwakarma | *isi roop mein",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कमेंट में जय जगन्नाथ लिखो. क्योंकि,",
+   "caps": "*Jai Jagannath",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

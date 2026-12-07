@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "एक ही पत्थर को ऊपर से काटकर बना ये मंदिर! 😱 कैलाश",
+ "sources": [
+  "Kailasa temple (Cave 16), Ellora, Maharashtra: monolithic rock-cut temple excavated top-down from a basalt cliff, attributed to Rashtrakuta king Krishna I (8th century); estimates of ~2 lakh tonnes of rock removed (popular figure, approximate)"
+ ],
+ "lines": [
+  {
+   "text": "ये मंदिर बनाया नहीं गया, पहाड़ में से, काटकर निकाला गया!",
+   "caps": "Banaya *nahi | *kaata gaya!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "महाराष्ट्र की एलोरा गुफाएँ. यहाँ है, कैलाश मंदिर.",
+   "caps": "*Ellora | *Kailash Mandir",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "आमतौर पर मंदिर, नीचे से ऊपर बनते हैं. पत्थर पर पत्थर रखकर.",
+   "caps": "Neeche se | *upar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पर ये मंदिर, एक ही विशाल चट्टान को, ऊपर से नीचे काटकर बनाया गया!",
+   "caps": "*Upar se | *neeche!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, करीब दो लाख टन पत्थर, हटाया गया था. और एक भी गलती नहीं!",
+   "caps": "*2 laakh ton | ek bhi *galti nahi!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "खंभे, हाथी, मूर्तियाँ, सीढ़ियाँ. सब, एक ही पत्थर का हिस्सा.",
+   "caps": "Sab *ek hi patthar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "ये बना था, आठवीं सदी में. बिना किसी मशीन के, सिर्फ छेनी और हथौड़ी से!",
+   "caps": "*8vi sadi | sirf *chheni-hathoda",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "क्या आज की मशीनें, ऐसा बना सकती हैं? कमेंट करो. क्योंकि,",
+   "caps": "Aaj *bana sakte? | *Comment karo",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

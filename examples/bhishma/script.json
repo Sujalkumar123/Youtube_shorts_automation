@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "भीष्म 58 दिन बाणों पर क्यों लेटे रहे? 😱",
+ "sources": [
+  "Mahabharata, Bhishma Parva / Anushasana Parva: Bhishma falls on the 10th day on a bed of arrows; boon of iccha-mrityu from Shantanu; waits for Uttarayana (traditionally ~58 days); Arjuna makes a pillow of arrows and draws water from the earth"
+ ],
+ "lines": [
+  {
+   "text": "एक योद्धा, जो अट्ठावन दिन तक, बाणों की सेज पर लेटा रहा. पर मरा नहीं!",
+   "caps": "*58 din | *baanon par!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "महाभारत का दसवाँ दिन. अर्जुन के बाणों ने, भीष्म पितामह को गिरा दिया.",
+   "caps": "*Bheeshm | gir gaye",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इतने बाण लगे थे, कि उनका शरीर, ज़मीन तक छू नहीं पाया!",
+   "caps": "*Zameen tak | nahi chhua!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सिर नीचे लटक रहा था. अर्जुन ने तीन बाण मारकर, उन्हें तकिया दिया.",
+   "caps": "*3 baan | *takiya",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "प्यास लगी, तो अर्जुन ने धरती में बाण मारा, और गंगा की धारा फूट पड़ी!",
+   "caps": "Dharti mein baan | *Ganga!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "भीष्म को वरदान था, इच्छा मृत्यु का. वो चाहें, तभी उनकी मौत आएगी.",
+   "caps": "*Ichha mrityu",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मैं तब तक नहीं जाऊँगा, जब तक सूर्य उत्तरायण न हो जाए.",
+   "caps": "*Uttarayan | tak nahi",
+   "sp": "BHISHMA",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और अट्ठावन दिन बाद, उत्तरायण के दिन, उन्होंने खुद प्राण त्यागे.",
+   "caps": "*58 din baad | *praan tyaage",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "ऐसा वचन और कहाँ? कमेंट में लिखो, भीष्म पितामह. क्योंकि,",
+   "caps": "*Bheeshm Pitamah",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "BHISHMA": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

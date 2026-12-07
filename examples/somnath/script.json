@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "टूटे हाथ से 700 दुश्मनों को रोका! 🇮🇳 पहला परमवीर चक्र",
+ "sources": [
+  "Major Somnath Sharma, D Company 4 Kumaon, Battle of Badgam, 3 Nov 1947: arm in plaster, held off a raider force of about 500-700 near Srinagar airfield; last radio message ('not withdraw an inch... last man and last round'); first recipient of the Param Vir Chakra (posthumous)"
+ ],
+ "lines": [
+  {
+   "text": "हाथ पर प्लास्टर था, फिर भी इस मेजर ने, सात सौ दुश्मनों को रोक दिया!",
+   "caps": "Haath par *plaster | *700 dushman!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "नवंबर उन्नीस सौ सैंतालीस. कश्मीर का बडगाम. हमलावर, श्रीनगर एयरफ़ील्ड की तरफ बढ़ रहे थे.",
+   "caps": "*1947 Badgam | *Srinagar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मेजर सोमनाथ शर्मा का हाथ टूटा हुआ था. फिर भी वो, अपनी कंपनी के साथ मोर्चे पर पहुँच गए.",
+   "caps": "Toota *haath | phir bhi *morcha",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उनके पास, सौ से भी कम जवान. सामने करीब सात सौ हमलावर!",
+   "caps": "*100 se kam | *700 hamlavar!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "वो खुद दौड़-दौड़कर, जवानों की मैगज़ीन भरते रहे.",
+   "caps": "Khud *magazine | bharte rahe",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उनका आखिरी रेडियो संदेश था.",
+   "caps": "Aakhri *radio sandesh",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "दुश्मन सिर्फ पचास गज दूर है. हम एक इंच पीछे नहीं हटेंगे. आखिरी आदमी, आखिरी गोली तक लड़ेंगे!",
+   "caps": "*Ek inch | *peeche nahi!",
+   "sp": "SOM",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कुछ ही पल बाद, वो शहीद हो गए. पर दुश्मन, श्रीनगर तक नहीं पहुँच पाया.",
+   "caps": "*Shaheed | Srinagar *bach gaya",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "भारत के पहले परमवीर चक्र विजेता. जय हिंद लिखो. क्योंकि,",
+   "caps": "*Pehla Param Vir Chakra",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "SOM": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}
