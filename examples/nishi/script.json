@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "रात में कोई 2 बार नाम पुकारे तो जवाब मत देना! 😨",
+ "sources": [
+  "Bengali folklore: Nishi (Nishi Daak) — a night spirit that calls a person by name in a loved one's voice; tradition says it calls only twice, so answer only on the third call. Told as folklore / कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "रात में कोई आपका नाम, दो बार पुकारे, तो जवाब मत देना!",
+   "caps": "*Do baar | jawab *mat dena!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "बंगाल के गाँवों में इसे कहते हैं, निशि डाक. यानी, रात की पुकार.",
+   "caps": "*Nishi Daak | raat ki *pukaar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "आधी रात को बाहर से आवाज़ आती है. बिल्कुल आपकी माँ जैसी.",
+   "caps": "Aadhi raat | *maa jaisi awaaz",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "राजू... राजू...",
+   "caps": "*Raju... | Raju...",
+   "sp": "NISHI",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, जिसने जवाब दिया, वो नींद में चलता हुआ, उस आवाज़ के पीछे चला जाता है.",
+   "caps": "Jisne *jawab diya | *peeche chala",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और फिर कभी, वापस नहीं लौटता.",
+   "caps": "Kabhi *wapas nahi!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पर याद रखना. निशि सिर्फ दो बार पुकारती है. तीसरी बार कभी नहीं.",
+   "caps": "Sirf *do baar | *teesri nahi",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तो जवाब तभी देना, जब तीसरी पुकार आए. कमेंट करो, आपने कभी सुनी है? क्योंकि,",
+   "caps": "*Teesri pukaar | *Comment karo",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "NISHI": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

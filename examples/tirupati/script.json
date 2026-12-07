@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "बालाजी की ठोड़ी पर कपूर क्यों लगता है? 😱 तिरुपति",
+ "sources": [
+  "Tirumala tradition: legend of Anantalwar (Ananthalwar), the crowbar thrown at a boy, and the camphor (pachai karpooram) applied to Lord Venkateswara's chin; the crowbar is shown at the temple. Told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "तिरुपति बालाजी की ठोड़ी पर, सफेद कपूर क्यों लगाया जाता है?",
+   "caps": "Thodi par | *kapoor kyun?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, उनके भक्त अनंताळ्वार, भगवान के लिए एक बगीचा बना रहे थे.",
+   "caps": "Bhakt *Anantalwar | ek *bageecha",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तभी एक छोटा लड़का, रोज़ आकर उनकी मदद करने लगा.",
+   "caps": "Ek *chhota ladka",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मुझे किसी की मदद नहीं चाहिए! ये सेवा सिर्फ मेरी है!",
+   "caps": "*Madad nahi | chahiye!",
+   "sp": "ANANT",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "गुस्से में उन्होंने लोहे का सरिया फेंका. वो सीधा लड़के की ठोड़ी पर लगा!",
+   "caps": "Lohe ka *sariya | *thodi par!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "लड़का भागा, और मंदिर में जाकर गायब हो गया.",
+   "caps": "Mandir mein | *gaayab!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अंदर देखा, तो भगवान की मूर्ति की ठोड़ी से, खून बह रहा था!",
+   "caps": "Moorti ki thodi | *khoon!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उन्होंने घाव पर कपूर लगाया. तभी से, बालाजी की ठोड़ी पर कपूर लगता है.",
+   "caps": "*Kapoor | tabhi se",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कमेंट में लिखो, गोविंदा गोविंदा. क्योंकि,",
+   "caps": "*Govinda Govinda",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "ANANT": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

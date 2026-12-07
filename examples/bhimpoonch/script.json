@@ -1,0 +1,96 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "महाबली भीम एक बूढ़े बंदर की पूंछ नहीं उठा पाए! 😱",
+ "sources": [
+  "Mahabharata, Vana Parva (Tirtha-yatra / Saugandhika episode): Bhima meets Hanuman as an old monkey whose tail blocks the path and cannot lift it; Hanuman reveals himself as his elder brother (both sons of Vayu)"
+ ],
+ "lines": [
+  {
+   "text": "महाबली भीम, एक बूढ़े बंदर की पूंछ तक नहीं उठा पाए!",
+   "caps": "Bheem bhi | *poonch nahi utha paye!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "वनवास में, द्रौपदी के लिए फूल लेने, भीम जंगल में आगे बढ़ रहे थे.",
+   "caps": "*Bheem | jungle mein",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "रास्ते में एक बूढ़ा बंदर लेटा था. उसकी पूंछ, पूरा रास्ता रोके हुए थी.",
+   "caps": "Boodha *bandar | *poonch",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "ऐ बंदर! अपनी पूंछ हटाओ!",
+   "caps": "*Poonch hatao!",
+   "sp": "BHIM",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मैं बहुत बूढ़ा हूँ बेटा. तुम ही हटा दो.",
+   "caps": "Tum hi | *hata do",
+   "sp": "VANAR",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "भीम ने एक हाथ से उठाने की कोशिश की. पूंछ हिली तक नहीं!",
+   "caps": "Ek haath | *hili tak nahi!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "दोनों हाथ लगाए, पूरा ज़ोर लगाया. पसीना छूट गया!",
+   "caps": "*Poora zor | *paseena!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तब बंदर ने अपना असली रूप दिखाया. वो थे, हनुमान जी! भीम के बड़े भाई.",
+   "caps": "Asli roop | *Hanuman ji!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "घमंड उसी पल टूट गया. जय बजरंगबली लिखो. क्योंकि,",
+   "caps": "*Ghamand toota | *Jai Bajrangbali",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "BHIM": "x3I60lc1eeBSTsQ7sT6I",
+  "VANAR": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

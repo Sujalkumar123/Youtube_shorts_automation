@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "वो किला जिसे 350 साल तक कोई जीत नहीं पाया! 😱 जंजीरा",
+ "sources": [
+  "Murud-Janjira sea fort, Raigad, Maharashtra: held by the Siddis; withstood attacks by the Marathas (Shivaji, Sambhaji — who built Padmadurg and is said to have attempted a tunnel), Portuguese and British; merged with India in 1948. Tunnel told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "भारत का वो किला, जिसे साढ़े तीन सौ साल तक, कोई जीत ही नहीं पाया!",
+   "caps": "Koi *jeet nahi | paaya!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "महाराष्ट्र के समुद्र के बीचों-बीच, मुरुड जंजीरा का किला.",
+   "caps": "*Murud Janjira",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "चारों तरफ गहरा समुद्र, और ऊँची-ऊँची पत्थर की दीवारें.",
+   "caps": "Gehra *samudra | oonchi *deewar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "छत्रपति शिवाजी महाराज ने, कई बार इस पर हमला किया. पर किला नहीं टूटा!",
+   "caps": "*Shivaji Maharaj | *nahi toota!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, संभाजी महाराज ने तो, समुद्र के नीचे से सुरंग तक खुदवाने की कोशिश की!",
+   "caps": "Samudra ke neeche | *surang!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पुर्तगाली आए, अंग्रेज़ आए. कोई भी इसे जीत नहीं पाया.",
+   "caps": "*Portuguese | *Angrez",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और आखिर में, आज़ादी के बाद, ये बिना एक भी युद्ध के, भारत का हिस्सा बन गया!",
+   "caps": "Bina *yuddh | *Bharat ka hissa!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कमेंट में लिखो, जय भवानी जय शिवाजी. क्योंकि ये है,",
+   "caps": "*Jai Bhavani | *Jai Shivaji",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

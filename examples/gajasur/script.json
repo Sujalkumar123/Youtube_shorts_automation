@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "महादेव एक राक्षस के पेट में कैद हो गए थे! 😱 गजासुर",
+ "sources": [
+  "Popular legend of Gajasura (variant of Shiva Purana / Kashi tradition): Shiva grants Gajasura's wish to dwell in his belly; Vishnu with Nandi as street performers win Shiva back; Gajasura asks Shiva to wear his hide — Shiva as Gajacharmambaradhari. Told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "महादेव, एक राक्षस के पेट के अंदर, कैद हो गए थे!",
+   "caps": "Mahadev | *pet mein kaid!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, गजासुर नाम के राक्षस ने, कठोर तपस्या से शिव जी को प्रसन्न किया.",
+   "caps": "*Gajasur | *tapasya",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "प्रभु! आप हमेशा, मेरे पेट में निवास करें!",
+   "caps": "Mere *pet mein | rahiye!",
+   "sp": "GAJA",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "भोलेनाथ ने वरदान दे दिया, और समा गए, उसके पेट में!",
+   "caps": "*Vardaan | pet mein *sama gaye!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कैलाश सूना हो गया. माता पार्वती ने, विष्णु जी से मदद माँगी.",
+   "caps": "Kailash *soona | *Vishnu ji",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "विष्णु जी, नंदी को लेकर मदारी बनकर पहुँचे. नंदी के नृत्य पर, गजासुर झूम उठा!",
+   "caps": "*Nandi ka nritya | *jhoom utha!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इनाम में विष्णु ने माँगा, शिव जी को वापस!",
+   "caps": "Inaam mein | *Shiv ji!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "गजासुर समझ गया. उसने शिव को लौटाया, और बस इतना माँगा, मेरी खाल धारण करना.",
+   "caps": "Meri *khaal | *dhaaran karna",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इसीलिए महादेव कहलाए, गजचर्मधारी. हर हर महादेव लिखो. क्योंकि,",
+   "caps": "*Gajacharmdhari | *Har Har Mahadev",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "GAJA": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

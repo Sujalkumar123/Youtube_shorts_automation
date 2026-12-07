@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "श्री राम ने खुद राम सेतु क्यों तोड़ा? 😱",
+ "sources": [
+  "Popular tradition (Padma Purana/ local legend of Dhanushkodi): at Vibhishana's request Rama broke the bridge with the tip of his bow; 'Dhanushkodi' = end of the bow. Told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "रावण को हराने के बाद, श्री राम ने, खुद ही राम सेतु तोड़ दिया था!",
+   "caps": "Ram ne *khud | *Ram Setu toda!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "वानर सेना ने पत्थरों पर राम नाम लिखा, और समुद्र पर पुल बना दिया.",
+   "caps": "Pattharon par *Ram | *setu",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "युद्ध जीतकर जब राम लौटने लगे, तब विभीषण ने एक विनती की.",
+   "caps": "*Vibhishan ki | vinti",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "प्रभु, ये पुल रहा, तो कोई भी लंका पर हमला कर देगा!",
+   "caps": "Koi bhi *hamla | kar dega!",
+   "sp": "VIB",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "राम ने अपने धनुष की नोक से, सेतु का सिरा तोड़ दिया!",
+   "caps": "*Dhanush ki nok | *tod diya!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, इसीलिए उस जगह का नाम पड़ा, धनुषकोडी. यानी, धनुष का सिरा.",
+   "caps": "*Dhanushkodi | dhanush ka *sira",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "आज भी वहाँ समुद्र में, पत्थरों की एक लंबी कतार दिखती है.",
+   "caps": "Aaj bhi | *patthar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कमेंट में जय श्री राम लिखो. क्योंकि,",
+   "caps": "*Jai Shri Ram",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "VIB": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

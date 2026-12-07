@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "जिसे शहीद घोषित किया, वो ज़िंदा निकला! 🇮🇳 परमवीर चक्र",
+ "sources": [
+  "Grenadier Yogendra Singh Yadav, 18 Grenadiers, Tiger Hill, Kargil 1999: hit by ~15+ bullets, youngest Param Vir Chakra recipient (19); PVC was initially announced posthumously because a soldier of the same name had died — he was found alive in hospital"
+ ],
+ "lines": [
+  {
+   "text": "जिस सैनिक को परमवीर चक्र, मरणोपरांत घोषित हुआ, वो ज़िंदा निकला!",
+   "caps": "Shaheed ghoshit | *zinda nikla!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उन्नीस सौ निन्यानवे, कारगिल. टाइगर हिल की खड़ी चट्टान पर, दुश्मन ऊपर बैठा था.",
+   "caps": "*1999 Kargil | *Tiger Hill",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उन्नीस साल का ग्रेनेडियर योगेंद्र सिंह यादव, रस्सी से सबसे आगे चढ़ रहा था.",
+   "caps": "*19 saal | Yogendra *Yadav",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "ऊपर से गोलियों की बौछार हुई. उसे पंद्रह से ज़्यादा गोलियाँ लगीं!",
+   "caps": "*15 goliyan!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "फिर भी वो रेंगता रहा, और दुश्मन के बंकर पर, ग्रेनेड फेंक दिया!",
+   "caps": "Rengta raha | *grenade!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "देश को खबर मिली, योगेंद्र शहीद हो गए. परमवीर चक्र, मरणोपरांत.",
+   "caps": "*Shaheed | *Param Vir Chakra",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पर कुछ दिन बाद पता चला, शहीद हुआ था, उसी नाम का दूसरा सैनिक. योगेंद्र, अस्पताल में ज़िंदा थे!",
+   "caps": "Doosra *sainik | *zinda the!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सबसे कम उम्र के परमवीर चक्र विजेता. जय हिंद लिखो. क्योंकि,",
+   "caps": "Sabse *kam umar | *Jai Hind",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

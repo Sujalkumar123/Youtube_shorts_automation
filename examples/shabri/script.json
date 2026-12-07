@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "लक्ष्मण ने जो बेर फेंके, उन्होंने ही जान बचाई! 😱",
+ "sources": [
+  "Ramayana: Shabari offers Rama berries she has tasted; popular folk legend that the berries Lakshmana discarded grew into the herb later brought as Sanjeevani — told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "शबरी के जूठे बेर, जिन्हें लक्ष्मण ने फेंक दिया, बाद में उन्होंने ही, उनकी जान बचाई!",
+   "caps": "Jo *ber phenke | wahi *jaan bachaye!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "बूढ़ी शबरी, सालों से श्री राम का इंतज़ार कर रही थी.",
+   "caps": "*Shabri | saalon se *intezaar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "रोज़ वो बेर चुनती, और हर बेर चखकर देखती, कि कहीं खट्टा तो नहीं.",
+   "caps": "Har ber *chakhkar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "राम आए, और प्रेम से, उसके जूठे बेर खा गए.",
+   "caps": "*Ram ne khaaye | *joothe ber",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पर लक्ष्मण ने, चुपके से अपने बेर फेंक दिए.",
+   "caps": "*Lakshman ne | *phenk diye",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, वहीं पर वो बेर, एक जड़ी-बूटी बनकर उग आए.",
+   "caps": "*Jadi-booti | bankar uge",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "युद्ध में जब लक्ष्मण को शक्ति बाण लगा, तो हनुमान जी वही संजीवनी बूटी लाए!",
+   "caps": "*Shakti baan | *Sanjeevani!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "जिन बेरों को ठुकराया, उन्होंने ही जान बचाई. जय श्री राम लिखो. क्योंकि,",
+   "caps": "*Jai Shri Ram",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

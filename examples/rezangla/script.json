@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "120 जवान vs हज़ारों दुश्मन! 🇮🇳 रेज़ांग ला",
+ "sources": [
+  "Battle of Rezang La, 18 Nov 1962, Ladakh: Major Shaitan Singh and C (Charlie) Company, 13 Kumaon (~120 men) against a much larger Chinese force; bodies found months later frozen in their positions holding weapons; Major Shaitan Singh awarded the Param Vir Chakra (posthumous)"
+ ],
+ "lines": [
+  {
+   "text": "एक सौ बीस भारतीय जवान, हज़ारों दुश्मनों के सामने, आखिरी साँस तक डटे रहे!",
+   "caps": "*120 jawan | *hazaron dushman!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अठारह नवंबर, उन्नीस सौ बासठ. लद्दाख की रेज़ांग ला चोटी. माइनस तीस डिग्री की ठंड.",
+   "caps": "*Rezang La | *-30°",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मेजर शैतान सिंह, और तेरह कुमाऊँ की चार्ली कंपनी. सिर्फ एक सौ बीस जवान.",
+   "caps": "Major *Shaitan Singh | *13 Kumaon",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सामने से हज़ारों चीनी सैनिक, तोपों के साथ टूट पड़े.",
+   "caps": "*Hazaron | *topein",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "गोलियाँ खत्म हुईं, तो जवान हाथों से लड़े. आखिरी जवान, आखिरी गोली तक!",
+   "caps": "*Aakhri goli | tak!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मेजर शैतान सिंह घायल होकर भी, एक पोस्ट से दूसरी पोस्ट जाकर, हौसला बढ़ाते रहे.",
+   "caps": "*Ghayal | phir bhi *lade",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तीन महीने बाद जब बर्फ हटी, तो जवान अपनी पोज़िशन पर, हथियार थामे, जमे हुए मिले!",
+   "caps": "*3 mahine baad | *hathiyar thaame!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मेजर शैतान सिंह को, परमवीर चक्र मिला. जय हिंद लिखो. क्योंकि,",
+   "caps": "*Param Vir Chakra | *Jai Hind",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "धृतराष्ट्र के 100 बेटे क्यों मारे गए? 😱 कर्मों का फल",
+ "sources": [
+  "Popular post-Mahabharata tradition (Krishna reveals Dhritarashtra's past life: a king who killed a swan's hundred cygnets while the mother watched) — told as कहा जाता है"
+ ],
+ "lines": [
+  {
+   "text": "धृतराष्ट्र के सौ बेटे, उसके जीते जी क्यों मारे गए? वजह थी, पिछला जन्म!",
+   "caps": "*100 bete | *pichla janm!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "महाभारत के बाद, धृतराष्ट्र ने श्री कृष्ण से पूछा.",
+   "caps": "Dhritarashtra ka | *sawaal",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मेरे सौ के सौ बेटे क्यों मरे? मैंने ऐसा कौन सा पाप किया था?",
+   "caps": "Kaun sa *paap?",
+   "sp": "DHRIT",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, पिछले जन्म में वो एक क्रूर राजा था. शिकार पर उसने, झील में एक हंसिनी देखी.",
+   "caps": "*Kroor raja | ek *hansini",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और उसके साथ थे, उसके सौ नन्हे बच्चे.",
+   "caps": "*100 bachche",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "राजा ने सिर्फ मज़े के लिए, सौ के सौ बच्चे मरवा दिए. और माँ हंसिनी, बेबस देखती रही.",
+   "caps": "*Maze ke liye! | maa *bebas",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उसी पाप का फल था. इस जन्म में वो अंधा पैदा हुआ, और उसके सौ बेटे, उसके सामने मारे गए.",
+   "caps": "*Andha | *100 bete",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कर्म किसी को नहीं छोड़ता. कमेंट में लिखो, कर्म ही धर्म. क्योंकि,",
+   "caps": "*Karm | kisi ko nahi chhodta",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "DHRIT": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}
