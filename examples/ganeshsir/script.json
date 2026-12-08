@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "गणेश जी का असली सिर आज कहाँ है? 😱",
+ "sources": [
+  "Shiva Purana, Rudra Samhita (Kumara Khanda): Parvati creates Ganesha as guardian; Shiva, not recognising him, beheads him; an elephant's head is placed and Ganesha is revived and made first-worshipped. Popular belief (मान्यता): the original head rests as a rock formation in Patal Bhuvaneshwar cave, Pithoragarh district, Uttarakhand, with a Brahmakamal-shaped rock dripping water onto it"
+ ],
+ "lines": [
+  {
+   "text": "गणेश जी का असली सिर, आज भी, एक गुफा में रखा है!",
+   "caps": "Asli sir | *gufa mein!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "माता पार्वती ने, अपने उबटन से, एक बालक बनाया. और उसे द्वार पर पहरा देने को कहा.",
+   "caps": "Ubtan se *baalak",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तभी आए, भगवान शिव. बालक ने उन्हें अंदर जाने से, रोक दिया.",
+   "caps": "*Shiv ji ko | *roka!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "क्रोध में महादेव ने, त्रिशूल चला दिया!",
+   "caps": "*Trishool!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मेरे बेटे को वापस लाओ, वरना पूरी सृष्टि खत्म कर दूँगी!",
+   "caps": "*Beta waapas lao!",
+   "sp": "PARVATI",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तब एक हाथी का सिर लगाकर, गणेश जी को फिर से जीवन मिला. और वो बने, प्रथम पूज्य.",
+   "caps": "Haathi ka sir | *Pratham Poojya",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पर असली सिर? मान्यता है, वो उत्तराखंड की, पाताल भुवनेश्वर गुफा में है. जहाँ ऊपर से, आज भी पानी की बूँदें गिरती हैं.",
+   "caps": "*Paatal Bhuvaneshwar | boonden *girti",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "क्या आप वहाँ जाना चाहोगे? कमेंट में, जय गणेश लिखो. क्योंकि,",
+   "caps": "Jai *Ganesh!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "PARVATI": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

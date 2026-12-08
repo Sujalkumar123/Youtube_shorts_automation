@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "मरने के बाद भी बॉर्डर पर ड्यूटी करता है ये सैनिक! 🇮🇳",
+ "sources": [
+  "Baba Harbhajan Singh: Sepoy, 23rd Punjab Regiment, died October 1968 near Nathu La, East Sikkim (swept away by a stream while leading a mule column). Army lore: appeared in a fellow soldier's dream to reveal where his body was; Baba Mandir shrine maintained by the Army; soldiers believe he warns of danger; customs of annual leave and a reserved seat. Presented as मान्यता / belief"
+ ],
+ "lines": [
+  {
+   "text": "ये सैनिक, पचास साल पहले मर चुका है. पर आज भी, बॉर्डर पर ड्यूटी करता है!",
+   "caps": "*50 saal pehle | aaj bhi *duty!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उन्नीस सौ अड़सठ. सिक्किम, नाथू ला. सिपाही हरभजन सिंह, खच्चरों का काफ़िला ले जा रहे थे.",
+   "caps": "*1968 | *Nathu La",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "बर्फ़ीली नदी में पैर फिसला, और वो बह गए. तीन दिन तक, कोई निशान नहीं मिला.",
+   "caps": "Nadi mein *beh gaye | *3 din",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "फिर एक साथी के सपने में आए.",
+   "caps": "*Sapne mein!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "मेरा शरीर, उस चट्टान के नीचे है. और मैं, अब भी यहीं हूँ.",
+   "caps": "*Main yahin hoon",
+   "sp": "BABA",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अगले दिन, ठीक उसी जगह, उनका शरीर मिला!",
+   "caps": "*Usi jagah | *mila!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सैनिक मानते हैं, आज भी बाबा हरभजन, रात में गश्त करते हैं, और ख़तरे से पहले, आगाह करते हैं.",
+   "caps": "Raat mein *gasht | *aagaah",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उनका मंदिर बना, उनका बिस्तर आज भी लगता है. जय हिंद लिखो. क्योंकि,",
+   "caps": "*Baba Mandir | Jai *Hind",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "BABA": "x3I60lc1eeBSTsQ7sT6I"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

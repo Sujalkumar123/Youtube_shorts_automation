@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "\"ये दिल माँगे मोर!\" — कारगिल का शेरशाह 🇮🇳",
+ "sources": [
+  "Capt. Vikram Batra, 13 JAK Rifles, Kargil War 1999: captured Point 5140 on 20 June 1999 and radioed 'Yeh Dil Maange More'; killed 7 July 1999 at Point 4875 while rescuing an injured officer; Param Vir Chakra (posthumous); Point 4875 named Batra Top; codename Sher Shah; widely reported quote about returning with or wrapped in the Tricolour"
+ ],
+ "lines": [
+  {
+   "text": "जंग जीतने के बाद, इस सैनिक ने रेडियो पर कहा, ये दिल माँगे मोर!",
+   "caps": "*Yeh Dil | *Maange More!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उन्नीस सौ निन्यानवे, कारगिल. दुश्मन, ऊँची चोटियों पर बैठा था.",
+   "caps": "*Kargil 1999",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कैप्टन विक्रम बत्रा, कोड नेम, शेरशाह. उन्हें मिली, पॉइंट फ़ाइव वन फ़ोर ज़ीरो.",
+   "caps": "Capt. *Vikram Batra | *Sher Shah",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "रात के अंधेरे में, सीधी चढ़ाई. और सुबह होते ही, चोटी पर तिरंगा!",
+   "caps": "Seedhi *chadhaai | *Tiranga!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "फिर अगली चोटी, पॉइंट फ़ोर एट सेवन फ़ाइव. एक साथी अफ़सर घायल पड़ा था.",
+   "caps": "*Point 4875 | saathi *ghaayal",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तू बाल-बच्चेदार है, पीछे हट जा. मैं जाता हूँ!",
+   "caps": "*Main jaata hoon!",
+   "sp": "BATRA",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "साथी को बचाते हुए, विक्रम बत्रा शहीद हो गए. सिर्फ़ चौबीस साल की उम्र में.",
+   "caps": "*Shaheed | sirf *24 saal",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "उन्हें मिला, परमवीर चक्र. वो चोटी आज कहलाती है, बत्रा टॉप. जय हिंद लिखो. क्योंकि,",
+   "caps": "*Param Vir Chakra | *Batra Top",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "BATRA": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

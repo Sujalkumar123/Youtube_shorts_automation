@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "1600 साल से इस लोहे पर जंग क्यों नहीं लगा? 😱",
+ "sources": [
+  "Iron Pillar of Delhi, Qutub complex: about 7.2 m tall, roughly 6 tonnes, attributed to the Gupta era (c. 4th-5th century CE, inscription of 'Chandra'); its corrosion resistance explained by high phosphorus content forming a protective passive layer (misawite), per IIT Kanpur metallurgist R. Balasubramaniam (Current Science, 2002); fenced off in 1997 partly because of the custom of embracing it"
+ ],
+ "lines": [
+  {
+   "text": "ये लोहा, सोलह सौ साल से बारिश में खड़ा है. पर आज तक, जंग नहीं लगा!",
+   "caps": "*1600 saal | jung *nahi!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "दिल्ली, क़ुतुब मीनार के पास. ये है, लौह स्तंभ.",
+   "caps": "*Qutub Minar | *Lauh Stambh",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सात मीटर ऊँचा, क़रीब छह टन वज़न. गुप्त काल में बना.",
+   "caps": "*7 meter | *6 ton",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "आज का नया लोहा भी, कुछ सालों में, लाल पड़कर गल जाता है.",
+   "caps": "Naya loha | *gal jaata",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तो इसका राज़ क्या है? वैज्ञानिकों ने जाँच की.",
+   "caps": "Raaz *kya hai?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इस लोहे में, फ़ॉस्फ़ोरस ज़्यादा है. जो इसके ऊपर, एक पतली सुरक्षा परत बना देता है.",
+   "caps": "*Phosphorus | suraksha *parat",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "यानी, सदियों पहले, हमारे लोहारों को वो पता था, जो आज की लैब ढूँढ रही है!",
+   "caps": "*Sadiyon pehle | *pata tha!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "भारत का ज्ञान, या किस्मत? कमेंट करो. क्योंकि,",
+   "caps": "*Gyaan ya Kismat?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

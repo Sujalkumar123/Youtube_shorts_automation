@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "एकलव्य से अंगूठा क्यों माँगा गया? 😱",
+ "sources": [
+  "Mahabharata, Adi Parva: Ekalavya, a Nishada prince refused by Drona, practises before a clay image of Drona; silences a barking dog with seven arrows; Drona asks for his right thumb as guru-dakshina so Arjuna remains the greatest archer. Modern Olympic archery uses the 'Mediterranean draw' with fingers, not the thumb"
+ ],
+ "lines": [
+  {
+   "text": "एक शिष्य, जिसने गुरु को, अपना अंगूठा काटकर दे दिया!",
+   "caps": "*Angootha kaatkar | de diya!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "एकलव्य, एक भील राजकुमार. गुरु द्रोणाचार्य ने उसे, सिखाने से मना कर दिया.",
+   "caps": "*Eklavya | Drona ka *inkaar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तो उसने जंगल में, द्रोण की मिट्टी की मूर्ति बनाई, और अकेले अभ्यास किया.",
+   "caps": "Mitti ki *moorti",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "एक दिन एक कुत्ता भौंका. एकलव्य ने सात तीरों से, उसका मुँह बंद कर दिया. और उसे खरोंच तक नहीं आई!",
+   "caps": "*7 teer | kharonch *nahi!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "ये देखकर अर्जुन घबरा गए. द्रोण ने वादा किया था, अर्जुन सबसे बड़ा धनुर्धर बनेगा.",
+   "caps": "Arjun *ghabraaye",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "गुरु दक्षिणा में, मुझे अपने दाएँ हाथ का, अंगूठा दे दो.",
+   "caps": "*Daayaan angootha!",
+   "sp": "DRONA",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "एकलव्य मुस्कुराया, और बिना एक पल सोचे, अंगूठा काटकर, गुरु के चरणों में रख दिया.",
+   "caps": "Bina soche | *kaat diya",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और आज भी, तीरंदाज़ी में, तीर अंगूठे से नहीं, उंगलियों से खींचा जाता है. एकलव्य सही था या द्रोण? कमेंट करो. क्योंकि,",
+   "caps": "*Eklavya ya Drona?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "DRONA": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

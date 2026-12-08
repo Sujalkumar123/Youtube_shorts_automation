@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "अर्जुन को एक साल किन्नर क्यों बनना पड़ा? 😱",
+ "sources": [
+  "Mahabharata, Vana Parva: in Indra's heaven the apsara Urvashi approaches Arjuna, who honours her as a mother of the Kuru line; she curses him to live as a eunuch; Indra limits the curse to one year of Arjuna's choosing. Virata Parva: during the 13th year of incognito exile Arjuna lives as Brihannala, dance teacher to princess Uttara at King Virata's court"
+ ],
+ "lines": [
+  {
+   "text": "महाभारत का सबसे बड़ा योद्धा, एक साल, किन्नर बनकर रहा!",
+   "caps": "Sabse bada *yoddha | *kinnar bana!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "दिव्य अस्त्र लेने, अर्जुन स्वर्ग गए. वहाँ अप्सरा उर्वशी, उन पर मोहित हो गईं.",
+   "caps": "Swarg mein | *Urvashi",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "पर अर्जुन ने, हाथ जोड़कर कहा, आप तो हमारे कुल की माता समान हैं.",
+   "caps": "Aap toh *Mata samaan",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अपमान! जा, तू पुरुष नहीं रहेगा. किन्नर बनकर जिएगा!",
+   "caps": "*Kinnar banega!",
+   "sp": "URVASHI",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इंद्र ने श्राप को छोटा किया. सिर्फ़ एक साल, और वो साल, अर्जुन ख़ुद चुनेंगे.",
+   "caps": "Sirf *1 saal",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "फिर आया, अज्ञातवास का तेरहवाँ साल. पकड़े गए, तो फिर से बारह साल वनवास!",
+   "caps": "*Agyaatvaas | pakde toh *12 saal!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तब अर्जुन बने, बृहन्नला. राजा विराट की बेटी के, नृत्य गुरु. और कोई उन्हें, पहचान नहीं पाया!",
+   "caps": "*Brihannala | koi *pehchaan nahi!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "श्राप बना, सबसे बड़ा वरदान. कमेंट में, जय श्री कृष्ण लिखो. क्योंकि,",
+   "caps": "Shraap = *Vardaan",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "URVASHI": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

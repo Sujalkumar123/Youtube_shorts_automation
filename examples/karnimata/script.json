@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "इस मंदिर में 25,000 चूहे पूजे जाते हैं! 😱",
+ "sources": [
+  "Karni Mata Temple, Deshnoke near Bikaner, Rajasthan: home to roughly 25,000 rats called kabbas, revered as reincarnated members of Karni Mata's clan; legend that when Lakshman (a son of her clan) drowned, Yama refused to revive him, so Karni Mata ordained her clan be reborn as rats; sighting a white rat is considered especially auspicious; prasad shared with rats. Legend presented as मान्यता"
+ ],
+ "lines": [
+  {
+   "text": "इस मंदिर में, पच्चीस हज़ार चूहे रहते हैं. और लोग, उनका झूठा प्रसाद खाते हैं!",
+   "caps": "*25,000 choohe! | jhootha *prasad",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "राजस्थान, बीकानेर के पास, देशनोक. यहाँ है, करणी माता का मंदिर.",
+   "caps": "*Deshnoke | *Karni Mata",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "यहाँ चूहों को चूहा नहीं, काबा कहते हैं. यानी, परिवार के सदस्य.",
+   "caps": "Inhe kehte *Kaaba",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहानी है, करणी माता के परिवार का एक बेटा, सरोवर में डूब गया.",
+   "caps": "Sarovar mein *doob gaya",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "माता ने यमराज से, उसे वापस माँगा. यमराज ने मना कर दिया.",
+   "caps": "*Yamraj ka | inkaar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "तो आज से मेरा परिवार, यमलोक नहीं जाएगा. वो यहीं, चूहे बनकर जन्म लेगा!",
+   "caps": "*Choohe banke | janm!",
+   "sp": "KARNI",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और यहाँ अगर किसी को, सफ़ेद चूहा दिख जाए, तो माना जाता है, माता ने ख़ुद दर्शन दिए!",
+   "caps": "*Safed chooha | = *darshan!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "क्या आप यहाँ जाओगे? हाँ या ना, कमेंट करो. क्योंकि,",
+   "caps": "*Haan ya Na?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "KARNI": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

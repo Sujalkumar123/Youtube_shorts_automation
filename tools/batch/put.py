@@ -8,11 +8,14 @@ i=s.index('export function buildShots()')
 import re
 base=s[:i]
 ex=open('/root/work/bin/extra.js').read()
-add=''
-for m in re.finditer(r'^function (\w+)\(.*?(?=^function |\Z)', ex, re.S|re.M):
-  n=m.group(1)
-  if re.search(r'^function %s\('%n, base, re.M) or re.search(r'^function %s\('%n, helpers, re.M): continue
-  if re.search(r'\b%s\('%n, helpers+body): add+=m.group(0)
+add='';got=set()
+while True:
+  ch=False
+  for m in re.finditer(r'^function (\w+)\(.*?(?=^function |\Z)', ex, re.S|re.M):
+    n=m.group(1)
+    if n in got or re.search(r'^function %s\('%n, base, re.M) or re.search(r'^function %s\('%n, helpers, re.M): continue
+    if re.search(r'\b%s\('%n, helpers+body+add): add+=m.group(0); got.add(n); ch=True
+  if not ch: break
 helpers=add+helpers
 head='''export function buildShots() {
   const S = [], CUES = [], add = (o) => (S.push(o), o), cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });

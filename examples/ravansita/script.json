@@ -1,0 +1,88 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "रावण ने सीता जी को कभी छुआ क्यों नहीं? 😱",
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda (and Yuddha Kanda reference): Ravana insults the apsara Rambha, betrothed to Nalakubara (son of Kubera); Nalakubara curses that if Ravana forces himself on any unwilling woman, his head will shatter into pieces. This is why Sita remained untouched in Ashok Vatika"
+ ],
+ "lines": [
+  {
+   "text": "सीता जी, पूरे एक साल, रावण की लंका में रहीं. पर रावण, उन्हें छू भी नहीं पाया!",
+   "caps": "*1 saal Lanka mein | chhoo *nahi paaya!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "ताक़त थी, सेना थी, पूरी लंका थी. फिर डर किस बात का?",
+   "caps": "Phir *darr kis baat ka?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "राज़ छिपा था, एक पुराने श्राप में.",
+   "caps": "Ek *shraap!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "सालों पहले, रावण ने अप्सरा रंभा का अपमान किया था. रंभा, कुबेर के बेटे, नलकूबर की होने वाली पत्नी थी.",
+   "caps": "Apsara *Rambha | *Nalakubar",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "रावण! आज के बाद, अगर तूने किसी स्त्री को, उसकी मर्ज़ी के बिना छुआ, तो तेरे सिर के सौ टुकड़े हो जाएँगे!",
+   "caps": "Sir ke *100 tukde!",
+   "sp": "NALA",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इसीलिए अशोक वाटिका में, रावण सिर्फ़ धमकी देता रहा. पास आने की हिम्मत, कभी नहीं हुई.",
+   "caps": "Sirf *dhamki | himmat *nahi",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और सीता जी की पवित्रता, एक श्राप की ढाल बनकर, सुरक्षित रही.",
+   "caps": "Shraap bana *dhaal",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "क्या आप ये राज़ जानते थे? कमेंट करो. क्योंकि,",
+   "caps": "Kya aap *jaante the?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "NALA": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

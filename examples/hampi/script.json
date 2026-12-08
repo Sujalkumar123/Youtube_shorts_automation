@@ -1,0 +1,87 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "tension",
+ "music_db": -29,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "pattachitra",
+ "title": "इस मंदिर के पत्थर संगीत बजाते हैं! 🎵😱",
+ "sources": [
+  "Vijaya Vittala Temple, Hampi, Karnataka (Vijayanagara empire, 15th-16th century): the Ranga Mantapa has 56 slender 'musical pillars' (SaReGaMa pillars) that ring with musical tones when tapped; tapping is now prohibited to protect them. The story that the British cut two pillars to find the source is popular lore (कहा जाता है)"
+ ],
+ "lines": [
+  {
+   "text": "इन पत्थरों को छुओ, तो सा, रे, ग, म, बजने लगता है!",
+   "caps": "*Sa Re Ga Ma!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कर्नाटक, हम्पी. विजय विट्ठल मंदिर. यहाँ हैं, छप्पन संगीत खंभे.",
+   "caps": "*Hampi | *56 khambe",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "हल्के से थपथपाओ, और हर खंभे से, अलग सुर निकलता है. कोई तबला, कोई घंटी, कोई वीणा!",
+   "caps": "Har khambe se | *alag sur!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "और ये सब, एक ही ठोस पत्थर से, पाँच सौ साल पहले बना.",
+   "caps": "*500 saal pehle",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "कहा जाता है, अंग्रेज़ों ने, राज़ जानने के लिए, दो खंभे काटकर देखे.",
+   "caps": "Angrezon ne | *kaat diye!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "अंदर कुछ भी नहीं मिला. ना तार, ना खोखलापन. बस पत्थर!",
+   "caps": "Andar *kuch nahi!",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "आज इन्हें बजाना मना है, ताकि ये सुर, हमेशा ज़िंदा रहें.",
+   "caps": "Bajaana *mana hai",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  },
+  {
+   "text": "इंजीनियरिंग या चमत्कार? कमेंट करो. क्योंकि,",
+   "caps": "*Engineering ya Chamatkaar?",
+   "sp": "N",
+   "speed": 1.15,
+   "gap": 0.03
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": true
+}

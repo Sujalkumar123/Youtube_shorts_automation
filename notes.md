@@ -13,3 +13,9 @@
 ravangyan, somnath, jagannath, ghatotkach, bhishma, bajiprabhu (Pavankhind), ellora (Kailash), shingnapur, urmila, hanumansurya.
 Mix chosen from what performed best: famous character + twist, warrior/army stories, temple mysteries. All 23-37 s, RULES 0q loop endings, binary/chant comment CTA.
 Pipeline: new.sh → script.py → voice.sh → put.py (spec helpers auto-saved to extra.js) → sheet.sh → ship.sh → host.sh.
+
+## Batch 4 (2026-12-08) — 10 loop shorts, Telegram B4 1-10
+makardhwaj, harbhajan (Baba Harbhajan Singh), ravansita (Nalakubar curse), eklavya, batra (Kargil), ganeshsir (Patal Bhuvaneshwar), karnimata, brihannala, lohstambh (Delhi iron pillar), hampi (musical pillars).
+Steered by channel data on 12-08: top performers = Kumbhakarna 2.2K, Barbarik 1.4K, thand/Hanuman shakti/Krishna yoddha ~1.3K, army 72 ghante 1.2K → famous character + twist, army heroes, temple/science mysteries.
+put.py now pulls extra.js helpers recursively (garden → gopuram etc.).
+Note: Whisper word timing sometimes fails on ElevenLabs Hindi ("heard 6"); line timing still exact, captions fall back to even spread.
