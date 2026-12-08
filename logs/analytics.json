@@ -1042,5 +1042,60 @@
    "razai": 1323,
    "narasimha": 1236
   }
+ },
+ {
+  "date": "2026-12-08",
+  "window": "2026-12-01..2026-12-08",
+  "rows": {
+   "ai9xxtgLiMw": [
+    1349,
+    65.57,
+    0
+   ],
+   "5W1JtE7b2gM": [
+    1228,
+    58.83,
+    0
+   ],
+   "w4xpqGI3Ofo": [
+    1158,
+    57.91,
+    2
+   ],
+   "eaG2TOjb03o": [
+    216,
+    54.64,
+    1
+   ],
+   "M4quC0oV4QE": [
+    59,
+    45.81,
+    0
+   ],
+   "2xZvO0JDZVc": [
+    58,
+    46.39,
+    0
+   ],
+   "oDQHGID7SoE": [
+    28,
+    54.57,
+    0
+   ],
+   "DbpIBrPFvTQ": [
+    23,
+    73.19,
+    0
+   ]
+  },
+  "cols": "views, averageViewPercentage, subscribersGained",
+  "public_now": {
+   "pillar 8d7I-bTvDnY (25s)": 531,
+   "rezangla rNeui1EXLlE (29s)": 1234,
+   "lepakshi o7wu5L8b4AY (52s)": 431,
+   "parikrama nmbkngMCPNM (26s)": 961,
+   "hanumad AxtniiYrMjQ": 1,
+   "nizam 2xZvO0JDZVc": 75
+  }
  }
 ]
