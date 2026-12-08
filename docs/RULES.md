@@ -245,3 +245,11 @@ Reference the user sent: Abhishek Side "Why are your YouTube Shorts views stuck 
 3. SEAMLESS LOOP: last line ends mid-thought ("…और याद रखना,") and the last shot reuses the hook composition, so the replay reads as one sentence.
 4. Binary comment question in the script ("पूरी या आधी?") + user pins the same question as first comment, replies to every comment in hour 1, shares to 2-3 groups. Never delete/re-upload.
 First test: examples/parikrama (25.3 s loop).
+
+## 0r. "doc" style (2026-12-09, from Deva Loka analysis: 1M-view Hindi mythology shorts in flat 2D)
+- Title = a question that challenges a common belief ("क्या … सच में …?"). Hook = calm question, no "!!!", no slam, no big title text.
+- Script: belief ("ज़्यादातर लोग मानते हैं") → "लेकिन गहराई से समझें" → scripture citation → 1-2 interpretations (मान्यता) → open question, "आप क्या मानते हो?". 40-60 s, speed 1.0, gap 0.18.
+- Visuals: one character centred, moon/halo/diya light, deep indigo + gold, mist; slow push-in, 0.6 s crossfades only. Name pill at top.
+- Captions: small serif small-caps (Caladea), mid-screen y≈1060, one gold word. script.json "style": "doc" switches camera/transitions/captions (ravan10 engine).
+- Thumbnail: the plain hook frame with its small caption — no big text.
+- Base project for doc shorts: /root/work/ravan10 (render >25 min: split render with capture start/end if needed).
