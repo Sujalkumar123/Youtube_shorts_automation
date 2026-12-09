@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या भीम में सच में 10,000 हाथियों का बल था? 🐘",
+ "sources": [
+  "Mahabharata, Adi Parva (Sambhava Parva, Ganguli section 128): Duryodhana poisons Bhima's food, binds him and throws him into the Ganga; snake bites neutralise the poison; Aryaka and Vasuki let him drink from the rasa-kundas, 'the strength of a thousand elephants in each one of those vessels', and Bhima drinks eight. The popular '10,000 elephants' figure is the common retelling"
+ ],
+ "lines": [
+  {
+   "text": "क्या भीम में, सच में दस हज़ार हाथियों का बल था?",
+   "caps": "Kya *Bheem mein, | sach mein | *das hazaar | haathiyon ka | *bal tha?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "बचपन में, भीम सबसे ताक़तवर था. और दुर्योधन, उससे जलता था.",
+   "caps": "*Bachpan mein, | Bheem sabse | *taaqatvar tha. | Aur *Duryodhan, | usse *jalta tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "एक दिन, दुर्योधन ने उसकी खीर में, ज़हर मिला दिया.",
+   "caps": "Ek din, | Duryodhan ne | uski *kheer mein, | *zehar | mila diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "भीम बेहोश हुए, तो उन्हें बाँधकर, गंगा में फेंक दिया.",
+   "caps": "Bheem *behosh hue, | to unhein | *baandhkar, | *Ganga mein | phenk diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वो डूबते हुए, नागलोक पहुँच गए. वहाँ ज़हरीले साँपों ने उन्हें डसा.",
+   "caps": "Vo *doobte hue, | *Naaglok | pahunch gaye. | Vahaan zehreele | *saanpon ne | unhein dasa",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और कहते हैं, साँपों का ज़हर, खीर के ज़हर को काट गया!",
+   "caps": "Aur kehte hain, | *saanpon ka zehar, | kheer ke zehar ko | *kaat gaya!",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "भीम जाग गए. नागराज वासुकि ने, उन्हें दिव्य रस के कुंड दिए.",
+   "caps": "Bheem *jaag gaye. | Naagraj *Vasuki ne, | unhein *divya ras ke | kund diye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "हर कुंड में, हज़ार हाथियों का बल था. और भीम ने, एक साँस में, आठ कुंड पी लिए!",
+   "caps": "Har kund mein, | *hazaar haathiyon | ka bal tha. | Aur Bheem ne, | ek saans mein, | *aath kund | pee liye!",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यानी महाभारत के हिसाब से, बल हुआ, आठ हज़ार हाथियों का.",
+   "caps": "Yaani *Mahabharat ke | hisaab se, | bal hua, | *aath hazaar | haathiyon ka",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो फिर, दस हज़ार की बात, कहाँ से आई? शायद, कहानी सुनाते-सुनाते, गिनती बढ़ती गई.",
+   "caps": "To phir, | *das hazaar | ki baat, | *kahaan se aayi? | Shaayad, | kahaani *sunaate-sunaate, | ginti | badhti gayi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आठ हज़ार या दस हज़ार, आपने कौन सा सुना था? कमेंट में बताओ.",
+   "caps": "*Aath hazaar | ya *das hazaar, | aapne kaun sa | suna tha? | *Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

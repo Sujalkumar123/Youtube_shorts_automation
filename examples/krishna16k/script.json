@@ -1,0 +1,101 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या कृष्ण की सच में 16,108 पत्नियाँ थीं? 😳",
+ "sources": [
+  "Bhagavata Purana, Canto 10 (ch. 59): Krishna slays Narakasura and frees 16,100 imprisoned maidens, who choose him as husband; with the eight principal queens (Ashtabharya) the count becomes 16,108. The social-acceptance reason and the 'souls of devotees' reading are later interpretations, presented as such"
+ ],
+ "lines": [
+  {
+   "text": "क्या कृष्ण की, सच में सोलह हज़ार एक सौ आठ पत्नियाँ थीं?",
+   "caps": "Kya *Krishna ki | sach mein | *solah hazaar | ek sau aath | *patniyaan thin?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "ज़्यादातर लोग, ये सुनकर, हैरान हो जाते हैं.",
+   "caps": "Zyaadatar log, | ye *sunkar, | *hairaan | ho jaate hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन, इसके पीछे की कहानी, बहुत कम लोग जानते हैं.",
+   "caps": "*Lekin, | iske peechhe ki | *kahaani, | bahut kam log | jaante hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "एक असुर था, नरकासुर. उसने सोलह हज़ार एक सौ राजकुमारियों को, क़ैद कर रखा था.",
+   "caps": "Ek *asur tha, | *Narakasur. | Usne solah hazaar | ek sau | *rajkumaariyon ko | qaid kar | rakha tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कृष्ण ने युद्ध में, नरकासुर का वध किया, और सबको आज़ाद कराया.",
+   "caps": "Krishna ne | *yuddh mein, | Narakasur ka | *vadh kiya, | aur sabko | *aazaad karaaya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कहा जाता है, उस समय, क़ैद से लौटी लड़कियों को, समाज अपनाता नहीं था.",
+   "caps": "Kaha jaata hai, | us samay, | *qaid se lauti | ladkiyon ko | *samaaj | apnaata nahi tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तब कृष्ण ने, सबको सम्मान देने के लिए, उन सबसे विवाह किया.",
+   "caps": "Tab *Krishna ne, | sabko *sammaan | dene ke liye, | un sabse | *vivaah kiya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और आठ पटरानियाँ मिलाकर, संख्या हुई, सोलह हज़ार एक सौ आठ.",
+   "caps": "Aur *aath patraaniyaan | milaakar, | sankhya hui, | *solah hazaar | ek sau aath",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "एक आध्यात्मिक व्याख्या कहती है, ये हज़ारों पत्नियाँ, असल में भक्तों की आत्माएँ हैं, जो कृष्ण से जुड़ना चाहती थीं.",
+   "caps": "Ek *aadhyaatmik | vyaakhya | kehti hai, | ye *hazaaron patniyaan | asal mein | *bhakton ki | aatmaayein hain, | jo *Krishna se | judna | chaahti thin",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो ये विवाह, सम्मान की रक्षा थे, या भक्ति का प्रतीक? कमेंट में बताओ.",
+   "caps": "To ye *vivaah, | *sammaan ki | raksha the, | ya *bhakti ka | prateek? | *Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

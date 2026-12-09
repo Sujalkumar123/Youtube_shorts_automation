@@ -1,0 +1,109 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या शकुनि के पासे सच में जादुई थे? 🎲",
+ "sources": [
+  "Vyasa Mahabharata, Sabha Parva: Shakuni is a master dice player who wins the game for Duryodhana by skill/deceit; the Pandavas lose their kingdom and Draupadi. The story of the Gandhara family imprisoned on a handful of rice and dice made from his father Subala's bones is a later folk tale, not in the Vyasa text"
+ ],
+ "lines": [
+  {
+   "text": "क्या शकुनि के पासे, सच में जादुई थे?",
+   "caps": "Kya Shakuni ke | *paase | sach mein | *jaadui the?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कहते हैं, शकुनि जो अंक बोलता था, पासे पर वही आता था.",
+   "caps": "Kehte hain, | *Shakuni jo | ank bolta tha | paase par | *wahi aata tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और इसी खेल में, पांडव अपना राज्य, और द्रौपदी तक हार गए.",
+   "caps": "Aur isi | *khel mein | Pandav apna | *rajya | aur Draupadi tak | *haar gaye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "एक लोक कथा कहती है, हस्तिनापुर ने, शकुनि के पूरे परिवार को, क़ैद कर लिया था.",
+   "caps": "Ek *lok katha | kehti hai | *Hastinapur ne | Shakuni ke | poore *parivaar ko | qaid kar | liya tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "रोज़ सबको, सिर्फ़ एक मुट्ठी चावल मिलता था.",
+   "caps": "Roz sabko | sirf ek | *mutthi chaawal | milta tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो सबने अपना हिस्सा, शकुनि को दे दिया, ताकि कम से कम एक, ज़िंदा रहे और बदला ले.",
+   "caps": "To sabne | apna *hissa | Shakuni ko | de diya | taaki kam se kam | ek *zinda rahe | aur *badla le",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "मरते समय, पिता ने कहा,",
+   "caps": "Marte samay, | *pita ne kaha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "मेरी हड्डियों से पासे बनाना. वो हमेशा, तेरी बात मानेंगे.",
+   "caps": "Meri *haddiyon se | paase banaana | vo hamesha | teri baat *maanenge",
+   "sp": "SUBALA",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन, वेद व्यास की महाभारत में, ऐसी कोई कहानी नहीं है.",
+   "caps": "*Lekin, | Ved Vyas ki | *Mahabharat mein | aisi koi kahaani | *nahi hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वहाँ शकुनि बस, पासों का, सबसे बड़ा खिलाड़ी है. और जीत, उसकी चालाकी से आती है.",
+   "caps": "Vahaan Shakuni bas | paason ka | sabse bada *khiladi hai | aur *jeet | uski *chaalaaki se | aati hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो पासे जादुई थे, या शकुनि का दिमाग? कमेंट में बताओ.",
+   "caps": "To paase | *jaadui the, | ya Shakuni ka | *dimaag? | *Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "SUBALA": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

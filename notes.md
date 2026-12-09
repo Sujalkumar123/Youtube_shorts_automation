@@ -19,3 +19,15 @@ makardhwaj, harbhajan (Baba Harbhajan Singh), ravansita (Nalakubar curse), eklav
 Steered by channel data on 12-08: top performers = Kumbhakarna 2.2K, Barbarik 1.4K, thand/Hanuman shakti/Krishna yoddha ~1.3K, army 72 ghante 1.2K → famous character + twist, army heroes, temple/science mysteries.
 put.py now pulls extra.js helpers recursively (garden → gopuram etc.).
 Note: Whisper word timing sometimes fails on ElevenLabs Hindi ("heard 6"); line timing still exact, captions fall back to even spread.
+
+## Batch 5 (2026-12-09) — 10 "doc style" shorts (Deva Loka format), Telegram B5 1-10
+shakuni, draupadi5 (5 husbands), krishna16k, brahma (why no puja), bheembal (8,000 vs 10,000 elephants), hanumanzinda (chiranjeevi), vishnunidra (Chaturmas), sitadharti (Valmiki vs Adbhut Ramayan), duryodhan (vajra body: folk vs Vyasa), sonelanka (Vishwakarma/Kuber/Shiv folk tale).
+Format (RULES 0r): calm "क्या … सच में …?" hook → popular belief → "लेकिन" + scripture → मान्यता/लोककथा → open question CTA. 40-48 s, one shot per caption chunk, fades only, small Caladea captions mid-screen, plain-frame thumbnails (frame 0.6 s, &nocap=1).
+Lessons:
+- extra.js had OLD diya(x,y,s,t)/smoke(x,y,k): doc specs calling smoke(x,y,t,a) drew a giant pale dome. diya now takes a flame param; doc smoke is smokeCurl().
+- Whisper clumps words on ElevenLabs Hindi → captions with 0 s duration. Run tools/batch/fixwords.py <proj> after voice.sh (re-spreads bad lines by word length), then capcheck.py <proj> (lists captions shown < 0.4 s).
+- Gold words never in the caption band (y 950-1150) or over a body/sun: use darkWord (dark radial backing) or move to y≈330/1720.
+- Helper name collisions with base shots.js (leaf, ring, hall, gandhari) → SyntaxError at boot; check with grep before put.
+- Metallic/silhouette tint without ctx.filter: tinted() in examples/duryodhan/spec.js (offscreen canvas + source-atop, needs setCtx import).
+- Boy characters: raja({boy:true}) skips the moustache (patched cast.js in examples/vishnunidra).
+- render2.sh = two halves in parallel (~5 min for 45 s); fix one shot by rendering a segment and splicing with ffmpeg trim/concat over mix.wav.

@@ -1,0 +1,110 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या द्रौपदी के सच में 5 पति थे? 😳",
+ "sources": [
+  "Mahabharata, Adi Parva: Arjuna wins Draupadi at her swayamvara; returning home the brothers announce their 'alms' and Kunti, without looking, tells them to share it equally; Vyasa then tells Drupada that in a previous birth Draupadi asked Shiva five times for a husband and was granted five husbands in her next birth. The fish-eye target is the popular telling of the swayamvara test"
+ ],
+ "lines": [
+  {
+   "text": "क्या द्रौपदी के, सच में पाँच पति थे?",
+   "caps": "Kya *Draupadi ke | sach mein | *paanch pati the?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "स्वयंवर में, मछली की आँख, सिर्फ़ अर्जुन ने भेदी थी.",
+   "caps": "*Swayamvar mein | machhli ki *aankh | sirf *Arjun ne | bhedi thi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो फिर, पाँचों भाइयों की पत्नी, वो कैसे बनीं?",
+   "caps": "To phir, | *paanchon bhaiyon ki | patni | vo *kaise bani?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पांडव घर लौटे, और दरवाज़े से बोले,",
+   "caps": "*Pandav ghar laute, | aur *darwaaze se | bole",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "माँ, देखो हम क्या लाए हैं!",
+   "caps": "*Maa, | dekho hum | *kya laaye hain!",
+   "sp": "ARJUN",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "जो भी लाए हो, पाँचों आपस में बाँट लो.",
+   "caps": "Jo bhi | laaye ho, | *paanchon | aapas mein | *baant lo",
+   "sp": "KUNTI",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "माँ का वचन, टल नहीं सकता था.",
+   "caps": "Maa ka *vachan | tal nahi | sakta tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन, महाभारत एक और वजह बताती है.",
+   "caps": "*Lekin, | Mahabharat | ek aur *vajah | bataati hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पिछले जन्म में, द्रौपदी ने शिव जी की तपस्या की, और पति का वरदान, पाँच बार माँगा.",
+   "caps": "*Pichhle janm mein, | Draupadi ne | *Shiv ji ki | tapasya ki, | aur pati ka | vardaan, | *paanch baar | maanga",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शिव जी ने कहा, तो अगले जन्म में, तुम्हें पाँच पति मिलेंगे.",
+   "caps": "Shiv ji ne kaha, | to *agle janm mein | tumhein | *paanch pati | milenge",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो ये, कुंती का एक वाक्य था, या शिव जी का वरदान? कमेंट में बताओ.",
+   "caps": "To ye, | *Kunti ka | ek vaakya tha, | ya *Shiv ji ka | vardaan? | *Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "ARJUN": "HvtjkB4qXezhvD9lP84O",
+  "KUNTI": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

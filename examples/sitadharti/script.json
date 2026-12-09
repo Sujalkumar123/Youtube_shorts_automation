@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या सीता जी सच में धरती से निकली थीं? 😳",
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda: Janaka finds Sita in the furrow while ploughing the sacrificial ground; 'sita' means furrow. Adbhuta Ramayana: Sita is born of Mandodari, who buries the child far away in a field later ploughed by Janaka. Jain tradition (Vasudevahindi, Uttarapurana) also makes Sita Ravana's daughter. Presented as differing versions"
+ ],
+ "lines": [
+  {
+   "text": "क्या सीता जी, सच में, धरती से निकली थीं?",
+   "caps": "Kya *Sita ji, | sach mein, | *dharti se | nikli thin?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वाल्मीकि रामायण कहती है, राजा जनक, यज्ञ के लिए खेत जोत रहे थे.",
+   "caps": "*Valmiki Ramayan | kehti hai, | Raja *Janak, | yagya ke liye | *khet | jot rahe the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तभी हल की नोक से, धरती में से, एक नन्ही बच्ची प्रकट हुई.",
+   "caps": "Tabhi *hal ki nok se, | dharti mein se, | ek *nanhi bachchi | prakat hui",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "हल की रेखा को, सीता कहते हैं. इसलिए उनका नाम पड़ा, सीता.",
+   "caps": "Hal ki *rekha ko, | *Sita kehte hain. | Isliye unka | naam pada, | *Sita",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन, एक और रामायण, कुछ और ही कहती है.",
+   "caps": "*Lekin, | ek aur *Ramayan, | kuch aur hi | kehti hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "अद्भुत रामायण के अनुसार, सीता जी, रावण की पत्नी मंदोदरी की बेटी थीं!",
+   "caps": "*Adbhut Ramayan | ke anusaar, | Sita ji, | Raavan ki patni | *Mandodari ki | *beti thin!",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कहते हैं, मंदोदरी ने, उस बच्ची को, दूर एक खेत में, ज़मीन में छिपा दिया.",
+   "caps": "Kehte hain, | *Mandodari ne, | us bachchi ko, | door ek *khet mein, | zameen mein | *chhipa diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और वही खेत था, राजा जनक का.",
+   "caps": "Aur *wahi khet tha, | Raja *Janak ka",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "जैन रामायण में भी, सीता को, रावण की बेटी बताया गया है.",
+   "caps": "*Jain Ramayan | mein bhi, | Sita ko, | *Raavan ki beti | bataaya gaya hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "अगर ये सच है, तो रावण, अपनी ही बेटी को, हर कर ले गया था.",
+   "caps": "Agar ye *sach hai, | to Raavan, | apni hi *beti ko, | *har kar | le gaya tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आप किसे मानते हो, वाल्मीकि, या अद्भुत रामायण? कमेंट में बताओ.",
+   "caps": "Aap kise | *maante ho, | *Valmiki, | ya *Adbhut Ramayan? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

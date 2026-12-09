@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या सोने की लंका सच में रावण की थी? 🏰",
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda: Lanka on Mount Trikuta was built by Vishwakarma; the rakshasas Mali, Sumali and Malyavan lived there first, then it was given to Kubera (Vaishravana), son of Vishrava; Ravana, Kubera's half-brother, demanded Lanka after Brahma's boons and Kubera left; Ravana later seized the Pushpaka vimana. The story of Shiva's golden palace for Parvati given to Ravana as dakshina after the griha-pravesh puja, and Parvati's curse, is a folk tale — presented as लोककथा / कहते हैं."
+ ],
+ "lines": [
+  {
+   "text": "क्या सोने की लंका, सच में रावण ने बनाई थी?",
+   "caps": "Kya *sone ki Lanka, | sach mein | *Raavan ne | banaai thi?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन वाल्मीकि रामायण, कुछ और कहती है.",
+   "caps": "*Lekin | *Valmiki Ramayan, | kuch aur | kehti hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लंका को, देवताओं के शिल्पी, विश्वकर्मा ने बनाया था. त्रिकूट पर्वत पर.",
+   "caps": "Lanka ko, | devtaaon ke *shilpi, | *Vishwakarma ne | banaaya tha. | *Trikoot | parvat par",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पहले वहाँ राक्षस रहते थे. फिर ये नगरी, कुबेर को मिली.",
+   "caps": "Pehle vahaan | *raakshas | rehte the. | Phir ye nagri, | *Kuber ko | mili",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "धन के देवता कुबेर, रावण के सौतेले भाई थे.",
+   "caps": "*Dhan ke devta | Kuber, | Raavan ke | *sautele bhai the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "रावण ने वरदान पाकर, कुबेर से लंका छीन ली. और पुष्पक विमान भी.",
+   "caps": "Raavan ne | *vardaan paakar, | Kuber se | Lanka *chheen li. | Aur *Pushpak | vimaan bhi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन एक लोककथा, और भी दिलचस्प है.",
+   "caps": "Lekin ek | *lokkatha, | aur bhi | *dilchasp hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शिव जी ने, पार्वती जी के लिए, सोने का महल बनवाया.",
+   "caps": "*Shiv ji ne, | *Parvati ji | ke liye, | *sone ka mahal | banwaaya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "गृह प्रवेश की पूजा, रावण ने कराई. और दक्षिणा में, वही महल माँग लिया.",
+   "caps": "*Grih pravesh | ki pooja, | Raavan ne karaai. | Aur *dakshina mein, | vahi *mahal | maang liya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शिव जी ने, हँसकर दे दिया. कहते हैं, पार्वती जी के श्राप से, वही लंका जली.",
+   "caps": "*Shiv ji ne, | hanskar | de diya. | Kehte hain, | *Parvati ji ke | *shraap se, | vahi Lanka | jali",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो लंका किसकी थी? विश्वकर्मा, कुबेर, या शिव जी की? कमेंट में बताओ.",
+   "caps": "To *Lanka | kiski thi? | *Vishwakarma, | *Kuber, | ya *Shiv ji ki? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

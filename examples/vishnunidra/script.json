@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या विष्णु जी सच में 4 महीने सोते हैं? 😴",
+ "sources": [
+  "Chaturmas: from Devshayani (Ashadha Shukla) Ekadashi to Prabodhini/Devuthani (Kartik Shukla) Ekadashi, Vishnu is said to sleep on Shesha in the Kshira Sagara and auspicious ceremonies such as weddings are avoided. Vamana avatara (Bhagavata Purana, Canto 8): Bali gives three steps of land; the folk/Puranic tradition links Vishnu staying at Bali's door in Patala for four months to Chaturmas. Yoga-nidra interpretation presented as a view of scholars"
+ ],
+ "lines": [
+  {
+   "text": "क्या भगवान विष्णु, सच में चार महीने सोते हैं?",
+   "caps": "Kya Bhagwan *Vishnu, | sach mein | *chaar mahine | sote hain?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "देवशयनी एकादशी से, देवउठनी एकादशी तक, शादी जैसे शुभ काम, रोक दिए जाते हैं.",
+   "caps": "*Devshayani Ekadashi se, | *Devuthani Ekadashi tak, | shaadi jaise | *shubh kaam, | rok diye | jaate hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "इसे चातुर्मास कहते हैं. मान्यता है, इन दिनों विष्णु जी, क्षीर सागर में सोते हैं.",
+   "caps": "Ise *Chaturmaas | kehte hain. | *Maanyata hai, | in dinon | Vishnu ji, | *Ksheer Saagar mein | sote hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन, भगवान को नींद की ज़रूरत क्यों होगी?",
+   "caps": "*Lekin, | Bhagwan ko | *neend ki zaroorat | kyon hogi?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वामन अवतार की कथा, एक जवाब देती है.",
+   "caps": "*Vaaman avataar | ki katha, | ek *jawaab | deti hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "राजा बलि ने, तीन पग धरती दान में दी. विष्णु ने दो पग में, पूरा ब्रह्मांड नाप लिया.",
+   "caps": "Raja *Bali ne, | *teen pag dharti | daan mein di. | Vishnu ne *do pag mein, | poora *brahmaand | naap liya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तीसरे पग के लिए, बलि ने अपना सिर आगे कर दिया.",
+   "caps": "*Teesre pag ke liye, | Bali ne apna | *sir | aage kar diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "खुश होकर विष्णु ने वरदान दिया, और चार महीने, पाताल में बलि के द्वार पर रहने का वचन दिया.",
+   "caps": "*Khush hokar | Vishnu ne | vardaan diya, | aur *chaar mahine, | *Paataal mein | Bali ke dwaar par | rehne ka | *vachan diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यानी वो सो नहीं रहे, बल्कि अपने भक्त के, वचन निभा रहे हैं.",
+   "caps": "Yaani vo *so nahi rahe, | balki apne *bhakt ke, | *vachan | nibha rahe hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और कुछ विद्वान कहते हैं, ये योग निद्रा है. यानी, गहरी ध्यान अवस्था, नींद नहीं.",
+   "caps": "Aur kuch *vidvaan | kehte hain, | ye *Yog Nidra hai. | Yaani, | gehri *dhyaan avastha, | neend nahi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "नींद, वचन, या ध्यान? आप क्या मानते हो? कमेंट में बताओ.",
+   "caps": "*Neend, | *vachan, | ya *dhyaan? | Aap kya maante ho? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

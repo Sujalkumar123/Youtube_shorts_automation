@@ -1,0 +1,122 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "ब्रह्मा जी की पूजा क्यों नहीं होती? 😳",
+ "sources": [
+  "Shiva Purana (Vidyeshvara Samhita) Lingodbhava: Brahma and Vishnu dispute supremacy; an infinite pillar of fire appears; Vishnu admits he found no end, Brahma falsely claims he saw the top; Shiva curses Brahma that he will not be worshipped. Padma Purana / Skanda tradition at Pushkar: Savitri is late for Brahma's yajna, Brahma marries Gayatri to complete it, and Savitri curses him to be worshipped only at Pushkar. Brahma temples are rare but a few exist besides Pushkar"
+ ],
+ "lines": [
+  {
+   "text": "ब्रह्मा जी ने पूरी सृष्टि बनाई. फिर उनके मंदिर, इतने कम क्यों हैं?",
+   "caps": "*Brahma ji ne | poori *srishti | banaayi. | Phir unke *mandir | itne kam | *kyon hain?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शिव और विष्णु के, लाखों मंदिर हैं. पर ब्रह्मा जी के, गिने-चुने.",
+   "caps": "Shiv aur *Vishnu ke, | *laakhon mandir hain. | Par Brahma ji ke, | *gine-chune",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पहली कथा, शिव पुराण में है.",
+   "caps": "*Pehli katha, | *Shiv Puraan | mein hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "एक बार ब्रह्मा और विष्णु में बहस हुई, कि बड़ा कौन है.",
+   "caps": "Ek baar | *Brahma aur Vishnu mein | *bahas hui, | ki *bada | kaun hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तभी, आग का एक अनंत स्तंभ प्रकट हुआ.",
+   "caps": "Tabhi, | aag ka ek | *anant stambh | prakat hua",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शर्त थी, जो इसका अंत ढूँढेगा, वही बड़ा.",
+   "caps": "*Shart thi, | jo iska *ant | dhoondhega, | *wahi bada",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "विष्णु नीचे गए, ब्रह्मा ऊपर. दोनों को अंत नहीं मिला.",
+   "caps": "*Vishnu neeche gaye, | *Brahma upar. | Dono ko | ant *nahi mila",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "विष्णु ने सच मान लिया. पर ब्रह्मा जी ने झूठ कहा, कि मैंने अंत देख लिया.",
+   "caps": "Vishnu ne | *sach maan liya. | Par Brahma ji ne | *jhooth kaha, | ki maine | *ant dekh liya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "स्तंभ से, महादेव प्रकट हुए. और श्राप दिया, कि तुम्हारी पूजा नहीं होगी.",
+   "caps": "Stambh se, | *Mahadev | prakat hue. | Aur *shraap diya, | ki tumhaari | *pooja nahi hogi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "दूसरी कथा, पुष्कर की है.",
+   "caps": "*Doosri katha, | *Pushkar ki hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यज्ञ में सावित्री जी को देरी हुई, तो ब्रह्मा जी ने, गायत्री से विवाह करके, यज्ञ पूरा किया.",
+   "caps": "Yagya mein | *Savitri ji ko | deri hui, | to Brahma ji ne, | *Gayatri se | vivaah karke, | yagya *poora kiya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "क्रोधित सावित्री ने श्राप दिया, कि धरती पर, सिर्फ़ पुष्कर में तुम्हारी पूजा होगी.",
+   "caps": "*Krodhit Savitri ne | shraap diya, | ki dharti par, | sirf *Pushkar mein | tumhaari *pooja hogi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो असली वजह, झूठ था, या श्राप? कमेंट में बताओ.",
+   "caps": "To asli *vajah, | *jhooth tha, | ya *shraap? | *Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

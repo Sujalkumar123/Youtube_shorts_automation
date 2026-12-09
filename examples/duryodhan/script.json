@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या दुर्योधन का शरीर सच में लोहे का था? 😳",
+ "sources": [
+  "Vyasa Mahabharata, Sabha Parva: after the dice game Duryodhana bares his thigh to Draupadi and Bhima vows to break it. Shalya Parva (Gada-yuddha): on the 18th day Bhima strikes Duryodhana's thighs with his mace. The story of Gandhari's gaze making Duryodhana's body vajra-like and Krishna making him cover his loins with leaves is a later folk/regional retelling, not found in the critical edition — presented as कहते हैं / लोककथा."
+ ],
+ "lines": [
+  {
+   "text": "क्या दुर्योधन का शरीर, सच में लोहे जैसा था?",
+   "caps": "Kya *Duryodhan ka | sharir, | sach mein | *lohe jaisa tha?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "गांधारी ने, जीवन भर आँखों पर पट्टी बाँधी थी.",
+   "caps": "*Gandhari ne, | jeevan bhar | aankhon par | *patti baandhi thi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कहते हैं, आखिरी दिन, उन्होंने दुर्योधन को, नहाकर, बिना वस्त्र बुलाया.",
+   "caps": "*Kehte hain, | aakhiri din, | unhone *Duryodhan ko, | nahaakar, | *bina vastra | bulaaya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "ताकि पट्टी खोलकर, अपनी तपस्या की नज़र से, उसका शरीर वज्र बना दें.",
+   "caps": "Taaki *patti kholkar, | apni *tapasya | ki nazar se, | uska sharir | *vajra | bana dein",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन रास्ते में कृष्ण ने टोका, माँ के सामने ऐसे जाओगे?",
+   "caps": "*Lekin | raaste mein | *Krishna ne toka, | maa ke saamne | *aise jaaoge?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शर्म से उसने, कमर पर केले के पत्ते लपेट लिए.",
+   "caps": "*Sharm se | usne, | kamar par | *kele ke patte | lapet liye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "नज़र पड़ी, और शरीर वज्र बन गया. बस जाँघें, कमज़ोर रह गईं.",
+   "caps": "*Nazar padi, | aur sharir | *vajra ban gaya. | Bas *jaanghein, | kamzor reh gayin",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और भीम ने, गदा से उसी जाँघ पर वार किया.",
+   "caps": "Aur *Bheem ne, | *gada se | usi jaangh par | vaar kiya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन, व्यास जी की महाभारत में, ये कथा है ही नहीं.",
+   "caps": "*Lekin, | Vyaas ji ki | *Mahabharat mein, | ye katha | hai hi *nahi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वहाँ भीम, अपनी प्रतिज्ञा निभाते हैं. जो द्रौपदी के अपमान पर ली थी.",
+   "caps": "Vahaan Bheem, | apni *pratigya | nibhaate hain. | Jo *Draupadi ke | apmaan par | li thi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "जाँघ का राज़, गांधारी की नज़र, या भीम की प्रतिज्ञा? कमेंट में बताओ.",
+   "caps": "*Jaangh ka raaz, | Gandhari ki *nazar, | ya Bheem ki | *pratigya? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

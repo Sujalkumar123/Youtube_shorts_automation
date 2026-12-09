@@ -1,0 +1,109 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या हनुमान जी आज भी ज़िंदा हैं? 🙏",
+ "sources": [
+  "Chiranjeevi shloka (Ashvatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama; Markandeya often added as the eighth). Valmiki Ramayana, Uttara Kanda: Hanuman asks to remain on earth as long as Rama's story is told, and Rama grants it. Mahabharata, Vana Parva: Bhima meets Hanuman; Hanuman on Arjuna's chariot banner. 'Hanuman comes wherever Ram katha is recited' is a traditional belief (मान्यता)"
+ ],
+ "lines": [
+  {
+   "text": "क्या हनुमान जी, आज भी ज़िंदा हैं?",
+   "caps": "Kya *Hanuman ji, | aaj bhi | *zinda hain?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शास्त्रों में, आठ चिरंजीवी बताए गए हैं. यानी, जो कभी नहीं मरते.",
+   "caps": "Shaastron mein, | *aath Chiranjeevi | bataaye gaye hain. | Yaani, | jo *kabhi nahi | marte",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और उनमें से एक हैं, हनुमान जी.",
+   "caps": "Aur unmein se | ek hain, | *Hanuman ji",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "रामायण के अंत में, जब श्री राम, धरती छोड़कर जाने लगे,",
+   "caps": "Ramayan ke *ant mein, | jab *Shri Ram, | dharti chhodkar | jaane lage",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो हनुमान जी ने, साथ चलने से मना कर दिया.",
+   "caps": "To *Hanuman ji ne, | saath chalne se | *mana kar diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "प्रभु, जब तक धरती पर, आपकी कथा सुनाई जाएगी, मैं यहीं रहूँगा.",
+   "caps": "*Prabhu, | jab tak dharti par, | aapki *katha | sunaai jaayegi, | main *yahin rahoonga",
+   "sp": "HANUMAN",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "श्री राम ने उन्हें, यही वरदान दे दिया.",
+   "caps": "Shri Ram ne unhein, | yahi *vardaan | de diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "महाभारत में भी, हनुमान जी, भीम से मिलते हैं. और अर्जुन के रथ के, ध्वज पर बैठते हैं.",
+   "caps": "*Mahabharat mein bhi, | Hanuman ji, | *Bheem se | milte hain. | Aur Arjun ke | *rath ke dhwaj par | baithte hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यानी त्रेता युग के बाद, द्वापर में भी, वो मौजूद थे.",
+   "caps": "Yaani *Treta yug ke baad, | *Dwapar mein bhi, | vo *maujood the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और मान्यता है, जहाँ भी राम कथा होती है, वहाँ हनुमान जी, सबसे पहले आते हैं.",
+   "caps": "Aur *maanyata hai, | jahaan bhi | *Ram katha | hoti hai, | vahaan Hanuman ji, | *sabse pehle | aate hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "क्या आपने कभी, हनुमान जी को महसूस किया है? कमेंट में, जय बजरंगबली लिखो.",
+   "caps": "Kya aapne kabhi, | *Hanuman ji ko | *mehsoos kiya hai? | Comment mein, | *Jai Bajrangbali | likho",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HANUMAN": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
