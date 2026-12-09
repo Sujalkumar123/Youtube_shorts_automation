@@ -253,3 +253,7 @@ First test: examples/parikrama (25.3 s loop).
 - Captions: small serif small-caps (Caladea), mid-screen y≈1060, one gold word. script.json "style": "doc" switches camera/transitions/captions (ravan10 engine).
 - Thumbnail: the plain hook frame with its small caption — no big text.
 - Base project for doc shorts: /root/work/ravan10 (render >25 min: split render with capture start/end if needed).
+- v2 (user feedback 12-09: "movement nahi hai, kuch clear nahi"): ONE SHOT PER CAPTION CHUNK (1-2 s), not per line — ~25+ shots in 45 s, placed with absolute word times via add({id, at, ...}).
+  Mix shot types: extreme close-up face (ravana h≈5400 so the face fills the frame), heads/elements appearing one by one, wide pans (translate by lt), blurred foreground crowd/leaves sliding past (ctx.filter blur), objects (books, scrolls, pearls), gold Devanagari words that split/combine on a dark mandala.
+  Every shot must show exactly the word being spoken. Caption chunks = word-for-word transliteration of the Hindi (same word count) so timing lines up.
+  Render with tools/batch/render2.sh (two halves in parallel, ~10 min for 46 s).

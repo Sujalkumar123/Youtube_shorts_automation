@@ -44,7 +44,7 @@ function docCaption(c, t) {
   const lt = t - c.s, a = clamp(lt / 0.25) * clamp((c.e - t) / 0.2), y = CAP.docY ?? 1060;
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
   const parts = c.words.map((w, j) => { const s = w.txt; return { w, big: s[0] || '', rest: s.slice(1) }; });
-  const B = 50, Sm = 38, sp = 22; ctx.letterSpacing = '3px';
+  const B = 56, Sm = 42, sp = 24; ctx.letterSpacing = '3px';
   let tot = 0; parts.forEach((p, j) => { ctx.font = `700 ${B}px Caladea`; p.wb = ctx.measureText(p.big).width; ctx.font = `700 ${Sm}px Caladea`; p.wr = ctx.measureText(p.rest.toUpperCase()).width; tot += p.wb + p.wr + (j ? sp : 0); });
   const g = ctx.createRadialGradient(540, y, 10, 540, y, tot * 0.75 + 80); g.addColorStop(0, 'rgba(10,8,20,0.55)'); g.addColorStop(1, 'rgba(10,8,20,0)');
   ctx.globalAlpha = a; ctx.fillStyle = g; ctx.fillRect(540 - tot - 160, y - 110, tot * 2 + 320, 220);

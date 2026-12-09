@@ -124,7 +124,7 @@ function draw(t) {
   setCtx(mainCtx); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.letterSpacing = '0px';
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
   const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
-  const sh = S[i], lt = t - sh.at, tr = i > 0 ? autoTrans(sh) : 'cut', k = clamp(lt / ((OP.script && OP.script.style === 'doc') ? 0.6 : TR));
+  const sh = S[i], lt = t - sh.at, tr = i > 0 ? autoTrans(sh) : 'cut', k = clamp(lt / ((OP.script && OP.script.style === 'doc') ? 0.35 : TR));
   renderShot(i, lt, t, offA);
   if (i > 0 && k < 1 && tr !== 'cut') {
     const p = S[i - 1]; renderShot(i - 1, sh.at - p.at + lt, t, offB);
