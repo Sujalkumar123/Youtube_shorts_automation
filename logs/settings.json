@@ -261,6 +261,14 @@
    "duration_s": 31,
    "scheduled_publishAt": "2026-12-08T14:42:00Z",
    "status": "verified 18:50 IST by the 18:45 run: processed, PT31S, 1080x1920, private, publishAt 14:42Z (20:12 IST). No new video made. Confirmed public 20:15 IST; first comment posted 14:45Z (UgwdovFdMckuQZuYnWZ4AaABAg)."
+  },
+  "2026-12-09 16:30": {
+   "lane": "C (user's own pick, doc style RULES 0r: ravan10)",
+   "slug": "ravan10",
+   "video_id": "7jtpnHfVceo",
+   "upload_by": "USER (by hand)",
+   "duration_s": 46,
+   "status": "public 16:43 IST; title wrongly 'December 9, 2026' (user asked on Telegram to fix); 799 views / 20 likes at ~2 h; first comment UgzmWx2zMqLaTdSTQpp4AaABAg; Ramayana playlist added by the 18:45 run"
   }
  },
  "voice_engine": "elevenlabs",
