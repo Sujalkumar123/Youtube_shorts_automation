@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या कर्ण को पता था कि वो पांडव है? 🏹",
+ "sources": [
+  "Mahabharata, Udyoga Parva: before the war Krishna tells Karna he is Kunti's eldest son and offers him the kingship if he joins the Pandavas; Karna refuses out of loyalty to Duryodhana. Kunti then meets him on the bank of the Ganga; Karna promises not to kill any of her sons except Arjuna, so she will always have five sons."
+ ],
+ "lines": [
+  {
+   "text": "क्या कर्ण को, सच में पता था, कि वो पांडव है?",
+   "caps": "Kya *Karn ko, | sach mein | pata tha, | ki vo | *Paandav hai?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "ज़्यादातर लोग सोचते हैं, उसे आख़िर तक, कुछ पता नहीं था.",
+   "caps": "Zyaadatar log | sochte hain, | use *aakhir tak, | kuch *pata nahi tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन महाभारत में, युद्ध से पहले, कृष्ण ख़ुद उसे सच बताते हैं.",
+   "caps": "*Lekin | Mahabharat mein, | *yuddh se pehle, | Krishna khud | use *sach | bataate hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तुम कुंती के बड़े बेटे हो. पांडवों की ओर आओ, राजा तुम बनोगे.",
+   "caps": "Tum *Kunti ke | bade bete ho. | Paandavon ki | or aao, | *raaja | tum banoge",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कर्ण ने मना कर दिया.",
+   "caps": "Karn ne | *mana kar diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "दुर्योधन ने उसे, तब सम्मान दिया था, जब सबने ठुकराया था.",
+   "caps": "*Duryodhan ne use, | tab *sammaan | diya tha, | jab sabne | *thukraaya tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "फिर कुंती ख़ुद आईं, गंगा किनारे.",
+   "caps": "Phir *Kunti | khud aayin, | *Ganga kinaare",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कर्ण ने वचन दिया, अर्जुन के अलावा, किसी भाई को नहीं मारूँगा.",
+   "caps": "Karn ne | *vachan diya, | *Arjun ke alaava, | kisi bhai ko | nahi maarunga",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आपके पाँच बेटे रहेंगे, या मेरे साथ, या अर्जुन के साथ.",
+   "caps": "Aapke *paanch bete | rahenge, | ya mere saath, | ya *Arjun ke saath",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यानी कर्ण सब जानता था, और फिर भी, दोस्ती के लिए लड़ा.",
+   "caps": "Yaani Karn | *sab jaanta tha, | aur phir bhi, | *dosti ke liye | lada",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कर्ण सही था, या गलत? कमेंट में बताओ.",
+   "caps": "Karn *sahi tha, | ya *galat? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

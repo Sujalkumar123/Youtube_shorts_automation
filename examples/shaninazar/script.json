@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या शनि देव की नज़र सच में बुरी होती है? 👁️",
+ "sources": [
+  "Brahma Vaivarta Purana (Ganapati Khanda): Shani explains he keeps his gaze lowered because his wife cursed him when he, absorbed in meditation on Krishna, ignored her — whoever he looks at would come to harm. Shani as karmaphala-daata (giver of the fruits of karma) is the common scriptural/traditional view."
+ ],
+ "lines": [
+  {
+   "text": "क्या शनि देव की नज़र, सच में, बुरी होती है?",
+   "caps": "Kya *Shani dev ki | *nazar, | sach mein, | buri hoti hai?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "मंदिर में कहते हैं, शनि देव की आँखों में मत देखना.",
+   "caps": "*Mandir mein | kehte hain, | Shani dev ki | *aankhon mein | mat dekhna",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन क्यों? इसका जवाब, ब्रह्मवैवर्त पुराण में मिलता है.",
+   "caps": "*Lekin kyon? | Iska *jawaab, | *Brahmavaivart Puraan mein | milta hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शनि देव, कृष्ण के बहुत बड़े भक्त थे.",
+   "caps": "Shani dev, | *Krishna ke | bahut bade | *bhakt the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "एक दिन वो ध्यान में थे, और उनकी पत्नी, उनसे मिलने आईं.",
+   "caps": "Ek din vo | *dhyaan mein the, | aur unki *patni, | unse | milne aayin",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शनि देव ने, आँख उठाकर भी नहीं देखा.",
+   "caps": "Shani dev ne, | *aankh uthaakar bhi | nahi dekha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "नाराज़ पत्नी ने श्राप दिया, अब तुम जिसे देखोगे, उसका अनर्थ होगा.",
+   "caps": "Naaraaz patni ne | *shraap diya, | ab tum | jise dekhoge, | uska *anarth hoga",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तब से शनि देव, नज़रें नीचे रखते हैं.",
+   "caps": "Tab se | Shani dev, | *nazrein neeche | rakhte hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यानी दोष नज़र का नहीं, एक श्राप का है.",
+   "caps": "Yaani *dosh | nazar ka nahi, | ek *shraap ka hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और शास्त्र कहते हैं, शनि देव कर्मफल दाता हैं. वो हर कर्म का, पूरा हिसाब करते हैं.",
+   "caps": "Aur shaastra | kehte hain, | Shani dev | *karmphal daata hain. | Vo har karm ka, | poora *hisaab | karte hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तो शनि देव से डरें, या अपने कर्मों से? कमेंट में बताओ.",
+   "caps": "To Shani dev se | *darein, | ya apne | *karmon se? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या रामसेतु सच में तैरते पत्थरों से बना था? 🪨",
+ "sources": [
+  "Valmiki Ramayana, Yuddha Kanda 22: Nala, son of Vishwakarma, built the bridge with the vanaras in five days using trees, rocks and stones. Stones floating with Rama's name are from later/regional retellings. Floating stones shown at Rameswaram are often said to be light volcanic/porous stone (hedged). ISRO NRSC 2024 (Scientific Reports, NASA ICESat-2 data) mapped Adam's Bridge as a submerged chain of limestone shoals continuous from Dhanushkodi to Talaimannar; its origin is still debated."
+ ],
+ "lines": [
+  {
+   "text": "क्या रामसेतु, सच में, तैरते पत्थरों से बना था?",
+   "caps": "Kya *Ramsetu, | sach mein, | *tairte pattharon se | bana tha?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वाल्मीकि रामायण में, सेतु बनाया था, नल ने.",
+   "caps": "*Valmiki Ramayan mein, | setu banaaya tha, | *Nal ne",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "विश्वकर्मा के पुत्र, नल ने, वानरों के साथ, पाँच दिन में.",
+   "caps": "*Vishwakarma ke putra, | Nal ne, | *vaanaron ke saath, | *paanch din mein",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पेड़, चट्टानें, और पत्थर, समुद्र में डाले गए.",
+   "caps": "*Ped, | chattaanein, | aur patthar, | samudra mein | daale gaye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन तैरते पत्थरों पर, राम नाम लिखने की कथा, बाद की रामायणों में आती है.",
+   "caps": "*Lekin | tairte pattharon par, | *Ram naam | likhne ki katha, | *baad ki | Ramaayanon mein | aati hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आज भी रामेश्वरम में, पानी पर तैरते पत्थर दिखाए जाते हैं.",
+   "caps": "Aaj bhi | *Rameshwaram mein, | paani par | *tairte patthar | dikhaaye | jaate hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वैज्ञानिक कहते हैं, ये ज्वालामुखी के, हल्के पत्थर हो सकते हैं.",
+   "caps": "*Vaigyaanik | kehte hain, | ye *jwaalamukhi ke, | halke patthar | ho sakte hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और समुद्र के नीचे, भारत से श्रीलंका तक, सच में एक रेखा दिखती है.",
+   "caps": "Aur *samudra ke neeche, | Bhaarat se | *Shrilanka tak, | sach mein | ek *rekha | dikhti hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "इसरो ने इसका, पूरा नक्शा भी बनाया है.",
+   "caps": "*ISRO ne | iska, | poora *naksha | bhi banaaya hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन ये रेखा, इंसानों ने बनाई या प्रकृति ने, बहस आज भी जारी है.",
+   "caps": "*Lekin ye rekha, | *insaanon ne banaai | ya *prakriti ne, | bahas | aaj bhi | jaari hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आप क्या मानते हो? कमेंट में जय श्री राम लिखो.",
+   "caps": "Aap kya | maante ho? | Comment mein | *Jai Shri Ram | likho",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

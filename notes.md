@@ -31,3 +31,15 @@ Lessons:
 - Metallic/silhouette tint without ctx.filter: tinted() in examples/duryodhan/spec.js (offscreen canvas + source-atop, needs setCtx import).
 - Boy characters: raja({boy:true}) skips the moustache (patched cast.js in examples/vishnunidra).
 - render2.sh = two halves in parallel (~5 min for 45 s); fix one shot by rendering a segment and splicing with ffmpeg trim/concat over mix.wav.
+
+## Batch 6 (2026-12-10) — 10 doc-style shorts, Telegram B6 1-10
+gitasuni (Gita Jayanti 20 Dec tie-in), kalki, shaninazar (Brahmavaivarta: wife's curse), dwarka (ASI underwater finds), ramsetu2 (Nal + ISRO 2024 map), yudhswarg (dog = Dharmaraj), karnasach (Udyoga Parva), kumbhkaran (Indrasan→Nidrasan folk vs Valmiki 6 months/1 day), gangajata (Valmiki Bala Kanda + glacier view), shanta (Romapada's daughter in Valmiki).
+Posting schedule from the 28-day viewer heatmap: peak 7-9 PM every day → post the strongest short at 6:00 PM (Sun 5:30 PM); second slot 12:30 PM weekdays / 1:30 PM Sat / 12:00 PM Sun; drop 4:30 PM.
+Workflow: chunks.py <proj> prints caption chunk times → write one sub() per chunk → put2.sh <proj> <spec> (puts, extends cast imports, flags DUPLICATE helper names) → sheet → fix → render2.sh.
+Lessons:
+- Check topic overlap with existing projects first (ls /root/work + titles): bhishma/ashwatthama were already done, swapped for gangajata/shanta.
+- sleeper() lies the figure LEFT of x (head at x-1040s): use x ≈ 540+575s to centre it.
+- Rider on horse: raja h=540s at (x-30s, y-150s), then horse() on top.
+- Shiva has lockWater (water swirling in jata) and stream (released Ganga) options; ECU eyes at y-1024s.
+- dateCard() hardcodes "4" – use calCard() from gitasuni spec.
+- `let OC = null;` must be in the spec helpers for tinted().

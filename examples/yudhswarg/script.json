@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या युधिष्ठिर सच में शरीर के साथ स्वर्ग गए थे? 🐕",
+ "sources": [
+  "Mahabharata, Mahaprasthanika Parva: the Pandavas and Draupadi walk toward the Himalaya followed by a dog; Draupadi, Sahadeva, Nakula, Arjuna and Bhima fall in turn; Indra comes with a chariot but refuses the dog; Yudhishthira will not abandon it; the dog is revealed as Dharma. Svargarohana Parva: in heaven Yudhishthira first sees Duryodhana seated in glory."
+ ],
+ "lines": [
+  {
+   "text": "क्या युधिष्ठिर, सच में, शरीर के साथ स्वर्ग गए थे?",
+   "caps": "Kya *Yudhishthir, | sach mein, | *sharir ke saath | *swarg gaye the?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "युद्ध के बाद, पांडव और द्रौपदी, हिमालय की ओर चल पड़े.",
+   "caps": "Yuddh ke baad, | *Paandav | aur Draupadi, | *Himaalay ki or | chal pade",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "साथ में, एक कुत्ता भी था.",
+   "caps": "Saath mein, | ek *kutta | bhi tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "रास्ते में, एक एक करके, सब गिरते गए.",
+   "caps": "Raaste mein, | *ek ek karke, | sab *girte gaye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पहले द्रौपदी, फिर सहदेव, नकुल, अर्जुन और भीम.",
+   "caps": "Pehle *Draupadi, | phir *Sahadev, | Nakul, | Arjun | aur Bheem",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आख़िर में बचे, सिर्फ़ युधिष्ठिर और वो कुत्ता.",
+   "caps": "Aakhir mein bache, | sirf *Yudhishthir | aur vo *kutta",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "इंद्र रथ लेकर आए, लेकिन बोले, कुत्ता स्वर्ग नहीं जा सकता.",
+   "caps": "*Indra | rath lekar aaye, | lekin bole, | *kutta swarg | nahi ja sakta",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "युधिष्ठिर ने कहा, तो मैं भी नहीं जाऊँगा.",
+   "caps": "Yudhishthir ne kaha, | to *main bhi | *nahi jaaunga",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तभी कुत्ता बदल गया, वो ख़ुद धर्मराज थे.",
+   "caps": "Tabhi kutta | *badal gaya, | vo khud | *Dharmraaj the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और युधिष्ठिर, शरीर के साथ स्वर्ग पहुँचे. लेकिन वहाँ पहला चेहरा, दुर्योधन का था!",
+   "caps": "Aur Yudhishthir, | *sharir ke saath | swarg pahunche. | *Lekin | vahaan pehla chehra, | *Duryodhan ka tha!",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आप युधिष्ठिर की जगह होते, तो कुत्ते को छोड़ते? कमेंट में बताओ.",
+   "caps": "Aap Yudhishthir ki | *jagah hote, | to *kutte ko | chhodte? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

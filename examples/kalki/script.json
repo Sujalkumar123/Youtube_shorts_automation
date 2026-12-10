@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या कल्कि अवतार का जन्म हो चुका है? ⚔️",
+ "sources": [
+  "Bhagavata Purana 12.2.18-20: Kalki will appear at the end of Kali Yuga in the village of Shambhala, in the house of the brahmin Vishnuyasha, riding the white horse Devadatta with a sword. Puranic Kali Yuga = 432,000 years, traditionally begun 3102 BCE (~5,100 years ago). Alternative yuga reckonings (e.g., Sri Yukteswar) are an interpretation."
+ ],
+ "lines": [
+  {
+   "text": "क्या कल्कि अवतार का, जन्म हो चुका है?",
+   "caps": "Kya *Kalki | avataar ka, | *janm | ho chuka hai?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "सोशल मीडिया पर, हर साल नया दावा आता है.",
+   "caps": "Social media par, | har saal | naya *daava | aata hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन भागवत पुराण, साफ़ बताता है, कल्कि कब और कहाँ आएँगे.",
+   "caps": "*Lekin | *Bhagwat Puraan, | saaf bataata hai, | Kalki *kab | aur *kahaan aayenge",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शंभल गाँव में, विष्णुयश नाम के, ब्राह्मण के घर.",
+   "caps": "*Shambhal | gaanv mein, | *Vishnuyash | naam ke, | braahman ke ghar",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "सफ़ेद घोड़े देवदत्त पर, हाथ में तलवार लेकर.",
+   "caps": "*Safed ghode | *Devdatt par, | haath mein | *talwaar lekar",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और वो आएँगे, कलियुग के बिल्कुल अंत में.",
+   "caps": "Aur vo aayenge, | *Kaliyug ke | bilkul *ant mein",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पुराणों के हिसाब से, कलियुग चार लाख बत्तीस हज़ार साल का है.",
+   "caps": "Puraanon ke | hisaab se, | Kaliyug | *chaar laakh | battees hazaar | saal ka hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और अभी तक, सिर्फ़ करीब पाँच हज़ार साल बीते हैं.",
+   "caps": "Aur abhi tak, | sirf kareeb | *paanch hazaar | saal beete hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यानी शास्त्रों के अनुसार, कल्कि अभी बहुत दूर हैं.",
+   "caps": "Yaani *shaastron | ke anusaar, | Kalki abhi | *bahut door hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन कुछ विद्वान मानते हैं, युगों की गिनती ही, गलत समझी गई है.",
+   "caps": "Lekin kuch *vidvaan | maante hain, | *yugon ki ginti hi, | galat | samjhi gayi hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आपको क्या लगता है, कल्कि आ चुके हैं? कमेंट में बताओ.",
+   "caps": "Aapko kya | lagta hai, | *Kalki | aa chuke hain? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या गीता सिर्फ़ अर्जुन ने सुनी थी? 📜",
+ "sources": [
+  "Bhagavad Gita is Krishna's dialogue with Arjuna at Kurukshetra (Bhishma Parva 25-42). Vyasa granted Sanjaya divine sight to narrate the war to Dhritarashtra (Bhishma Parva 2); the Gita is Sanjaya's narration to Dhritarashtra. Hanuman on Arjuna's flag is from tradition (Kapi-dhwaja); Barbarika's head watching the war is a folk/Skanda tradition — presented as मान्यता/लोककथा. Gita Jayanti 2026: Sunday 20 December (Mokshada Ekadashi)."
+ ],
+ "lines": [
+  {
+   "text": "क्या गीता, सच में, सिर्फ़ अर्जुन ने सुनी थी?",
+   "caps": "Kya *Geeta, | sach mein, | sirf *Arjun ne | suni thi?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "बीस दिसंबर को गीता जयंती है. कुरुक्षेत्र में, कृष्ण ने अर्जुन को गीता सुनाई.",
+   "caps": "Bees December ko | *Geeta Jayanti hai. | *Kurukshetra mein, | Krishna ne | Arjun ko | Geeta sunaai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन उस समय, वहाँ, एक नहीं, चार और सुनने वाले थे.",
+   "caps": "*Lekin | us samay, | vahaan, | ek nahi, | *chaar aur | sunne waale the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "पहले संजय. व्यास जी ने उन्हें, दिव्य दृष्टि दी थी.",
+   "caps": "Pehle *Sanjay. | *Vyaas ji ne | unhein, | *divya drishti | di thi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "महल में बैठकर, उन्होंने पूरी गीता, सुनी और देखी.",
+   "caps": "*Mahal mein | baithkar, | unhone | *poori Geeta, | suni aur dekhi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "दूसरे, धृतराष्ट्र. संजय के मुँह से, हर एक श्लोक उन तक पहुँचा.",
+   "caps": "Doosre, | *Dhritarashtra. | Sanjay ke | munh se, | har ek *shlok | un tak pahuncha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तीसरे, हनुमान जी. मान्यता है, वो अर्जुन के रथ के, ध्वज पर बैठे थे.",
+   "caps": "Teesre, | *Hanuman ji. | *Maanyata hai, | vo Arjun ke | rath ke, | *dhwaj par | baithe the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और चौथे, बर्बरीक. लोककथा कहती है, उनका सिर, पहाड़ी से पूरा युद्ध देख रहा था.",
+   "caps": "Aur chauthe, | *Barbareek. | *Lokkatha | kehti hai, | unka sir, | pahaadi se | poora *yuddh | dekh raha tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "यानी, गीता सुनने वाले, कम से कम पाँच थे.",
+   "caps": "Yaani, | Geeta sunne waale, | kam se kam | *paanch the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन गीता बनी, सिर्फ़ अर्जुन के सवालों से.",
+   "caps": "Lekin Geeta | *bani, | sirf *Arjun ke | sawaalon se",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आप गीता का, कौन सा श्लोक जानते हो? कमेंट में लिखो.",
+   "caps": "Aap *Geeta ka, | kaun sa *shlok | jaante ho? | Comment mein | likho",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

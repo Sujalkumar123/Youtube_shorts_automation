@@ -1,0 +1,115 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या कुंभकर्ण सच में 6 महीने सोता था? 😴",
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda 10: the gods feared Kumbhakarna's boon; at Brahma's word Saraswati entered his mouth and he asked for sleep for many years. Yuddha Kanda 61 (Vibhishana's account): Brahma ordained he would sleep six months and wake for one day. Yuddha Kanda 60: he is woken early with drums and elephants; Yuddha Kanda 63: he tells Ravana he acted wrongly. 'Indrasan → Nidrasan' slip is a folk retelling — presented as लोककथा."
+ ],
+ "lines": [
+  {
+   "text": "क्या कुंभकर्ण, सच में, छह महीने सोता था?",
+   "caps": "Kya *Kumbhkaran, | sach mein, | *chhah mahine | sota tha?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कुंभकर्ण, रावण का छोटा भाई था. और बहुत बड़ा, बहुत ताकतवर.",
+   "caps": "Kumbhkaran, | *Raavan ka | chhota bhai tha. | Aur bahut *bada, | bahut *taakatwar",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तीनों भाइयों ने, ब्रह्मा जी की कठोर तपस्या की.",
+   "caps": "Teenon bhaiyon ne, | *Brahma ji ki | kathor | *tapasya ki",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "देवता डर गए, कि ये कुछ भयानक माँग लेगा.",
+   "caps": "*Devta | dar gaye, | ki ye kuch | *bhayaanak | maang lega",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तब सरस्वती जी, उसकी ज़ुबान पर बैठ गईं.",
+   "caps": "Tab *Saraswati ji, | uski *zubaan par | baith gayin",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लोककथा कहती है, वो इंद्रासन माँगने वाला था, पर मुँह से निकला, निद्रासन.",
+   "caps": "*Lokkatha kehti hai, | vo *Indraasan | maangne waala tha, | par munh se nikla, | *Nidraasan",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वाल्मीकि रामायण में, ब्रह्मा जी ने कहा,",
+   "caps": "*Valmiki Ramayan mein, | *Brahma ji ne | kaha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "ये छह महीने सोएगा, और सिर्फ़ एक दिन जागेगा.",
+   "caps": "Ye *chhah mahine | soyega, | aur sirf | *ek din | jaagega",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "युद्ध में रावण ने, उसे समय से पहले जगा दिया.",
+   "caps": "*Yuddh mein | Raavan ne, | use *samay se pehle | jaga diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "ढोल, नगाड़े, हाथी, सब लगाए गए, तब जाकर वो उठा.",
+   "caps": "*Dhol, | nagaade, | *haathi, | sab lagaaye gaye, | tab jaakar | vo *utha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और जागते ही, उसने रावण को भी समझाया, सीता को लौटा दो.",
+   "caps": "Aur *jaagte hi, | usne Raavan ko bhi | *samjhaaya, | *Sita ko | lauta do",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "नींद वरदान थी, या श्राप? कमेंट में बताओ.",
+   "caps": "*Neend | vardaan thi, | ya *shraap? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

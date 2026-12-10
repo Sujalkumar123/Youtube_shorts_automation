@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या गंगा जी सच में शिव की जटाओं में फँस गई थीं? 🌊",
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda 42-43: Bhagiratha brings Ganga down to liberate his ancestors (Sagara's sons); Shiva receives her on his head; proud Ganga thinks she will sweep Shiva into Patala; Shiva holds her in his locks for many years until Bhagiratha's further penance, then releases her (Bindusaras). The glacier reading (Gangotri glacier / Gaumukh) is a popular interpretation."
+ ],
+ "lines": [
+  {
+   "text": "क्या गंगा जी, सच में, शिव की जटाओं में फँस गई थीं?",
+   "caps": "Kya *Ganga ji, | sach mein, | Shiv ki *jataaon mein | phans gayi thin?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "राजा भगीरथ ने, अपने पुरखों की मुक्ति के लिए, गंगा को धरती पर बुलाया.",
+   "caps": "Raja *Bhageerath ne, | apne purkhon ki | *mukti ke liye, | Ganga ko | *dharti par | bulaaya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन गंगा का वेग इतना था, कि धरती टूट जाती.",
+   "caps": "*Lekin | Ganga ka *veg | itna tha, | ki dharti | *toot jaati",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "तब शिव जी ने, उन्हें अपनी जटाओं में रोक लिया.",
+   "caps": "Tab *Shiv ji ne, | unhein apni | *jataaon mein | rok liya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वाल्मीकि रामायण कहती है, गंगा जी को घमंड था.",
+   "caps": "*Valmiki Ramayan | kehti hai, | Ganga ji ko | *ghamand tha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "वो सोच रही थीं, शिव को भी, बहाकर पाताल ले जाऊँगी.",
+   "caps": "Vo soch rahi thin, | *Shiv ko bhi, | bahaakar | *Paataal | le jaaungi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शिव जी ने ये जान लिया. और गंगा, सालों तक, जटाओं में भटकती रहीं.",
+   "caps": "Shiv ji ne | ye *jaan liya. | Aur Ganga, | *saalon tak, | jataaon mein | *bhatakti rahin",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "भगीरथ ने फिर तपस्या की, तब शिव ने, गंगा को, धीरे से छोड़ा.",
+   "caps": "Bhageerath ne phir | *tapasya ki, | tab Shiv ne, | Ganga ko, | *dheere se | chhoda",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कुछ लोग मानते हैं, शिव की जटाएँ, यानी हिमालय के ग्लेशियर.",
+   "caps": "Kuch log | maante hain, | *Shiv ki jataayein, | yaani *Himaalay ke | glacier",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "जो गंगा को, धीरे धीरे, धरती तक छोड़ते हैं. गोमुख ग्लेशियर से.",
+   "caps": "Jo Ganga ko, | *dheere dheere, | dharti tak | chhodte hain. | *Gaumukh | glacier se",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आप क्या मानते हो, कथा या विज्ञान? कमेंट में हर हर गंगे लिखो.",
+   "caps": "Aap kya | maante ho, | *katha | ya *vigyaan? | Comment mein | *Har Har Gange | likho",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या श्री राम की सच में एक बड़ी बहन थी? 👑",
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda 9-11: Shanta is the daughter of Romapada (Lomapada), king of Anga and friend of Dasharatha; she marries the sage Rishyashringa, who then leads Dasharatha's putrakameshti yajna from which Rama and his brothers are born. The tradition that Shanta was Dasharatha and Kaushalya's daughter adopted by Romapada comes from later retellings — presented as मान्यता/कहते हैं."
+ ],
+ "lines": [
+  {
+   "text": "क्या श्री राम की, सच में, एक बड़ी बहन थी?",
+   "caps": "Kya *Shri Ram ki, | sach mein, | ek *badi behen | thi?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "ज़्यादातर लोग, सिर्फ़ चार भाइयों को जानते हैं.",
+   "caps": "Zyaadatar log, | sirf *chaar bhaiyon ko | jaante hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "मान्यता है, उनका नाम था शांता. दशरथ और कौशल्या की बेटी.",
+   "caps": "*Maanyata hai, | unka naam tha | *Shaanta. | *Dashrath aur Kaushalya | ki beti",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "कहते हैं, दशरथ ने उन्हें, अंग देश के राजा रोमपाद को, गोद दे दिया.",
+   "caps": "Kehte hain, | Dashrath ne unhein, | *Ang desh ke | raja *Rompaad ko, | *god de diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "रोमपाद की कोई संतान नहीं थी, और वो दशरथ के दोस्त थे.",
+   "caps": "Rompaad ki | koi *santaan | nahi thi, | aur vo | Dashrath ke *dost the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "शांता की शादी हुई, ऋषि ऋष्यश्रृंग से.",
+   "caps": "Shaanta ki | *shaadi hui, | rishi *Rishyashring se",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "और यही ऋषि, दशरथ के पुत्रेष्टि यज्ञ के पुरोहित बने.",
+   "caps": "Aur yahi rishi, | Dashrath ke | *Putreshti yagya ke | purohit bane",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "उसी यज्ञ से, राम और उनके भाइयों का जन्म हुआ.",
+   "caps": "Usi *yagya se, | Ram aur | unke bhaiyon ka | *janm hua",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "लेकिन, वाल्मीकि रामायण में, शांता को, रोमपाद की बेटी कहा गया है.",
+   "caps": "*Lekin, | Valmiki Ramayan mein, | Shaanta ko, | *Rompaad ki beti | kaha gaya hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "दशरथ की बेटी वाली बात, बाद की कथाओं में आती है.",
+   "caps": "*Dashrath ki beti | waali baat, | *baad ki kathaaon mein | aati hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  },
+  {
+   "text": "आपने शांता का नाम, पहले सुना था? कमेंट में बताओ.",
+   "caps": "Aapne *Shaanta ka naam, | pehle | *suna tha? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.18
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
