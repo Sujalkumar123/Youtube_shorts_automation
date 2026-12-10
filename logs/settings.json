@@ -473,5 +473,34 @@
  "upload_path_test_2026_12_04": {
   "result": "USER upload wins: Narasimha 5W1JtE7b2gM 1,347 views at ~18 h vs Kalanemi wRg3woZ8gVg (Zapier upload + own-API publishAt) 3 views at ~22 h",
   "decision": "RULES 0p stands: never upload via Zapier/own API; deliver the file on Telegram and the user uploads."
+ },
+ "lane_reweight_2026_12_10": {
+  "data_public_views_10Dec": {
+   "C_mythology": {
+    "ravan10_doc 7jtpnHfVceo": 1227,
+    "shakuni_doc PiNOj8rsQfI (~18h)": 1051,
+    "shani_tel_loop": 1074,
+    "parikrama_loop": 1033,
+    "akshay_loop": 4,
+    "hanumad": 2,
+    "avg": 732
+   },
+   "B_horror_places": {
+    "lepakshi_52s": 439,
+    "pillar_loop": 782,
+    "avg": 610
+   },
+   "A_kings_history": {
+    "nizam": 78,
+    "rezang_la_loop (history, not a king)": 1268,
+    "tipu": "never posted"
+   }
+  },
+  "decision": "Lane C (mythology, doc style RULES 0r) gets more slots: 16:30 = Lane C every day; 20:00 = Lane C 4x/week + Lane B 3x/week; Lane A only 1x/week (test slot) until a kings short clears 500 views. Doc-style shorts (Ravan 1,227, Shakuni 1,051 in <1 day) are the fastest starts on the channel. Review again 17 Dec.",
+  "note": "User is posting from his own backlog (Batch 5 doc shorts); runs do not make new shorts while the backlog lasts."
+ },
+ "lanes_from_2026_12_10": {
+  "16:30": "C mythology (doc style)",
+  "20:00": "C 4x/week, B 3x/week; A 1x/week"
  }
 }
