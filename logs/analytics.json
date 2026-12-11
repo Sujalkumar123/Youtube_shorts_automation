@@ -1266,5 +1266,92 @@
     "subscribersGained": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "run": "14:45",
+  "range": "2026-12-04..2026-12-11 (Analytics lags ~2 days)",
+  "rows": [
+   {
+    "id": "ai9xxtgLiMw",
+    "views": 1455,
+    "averageViewPercentage": 65.89,
+    "likes": 30,
+    "comments": 1,
+    "subscribersGained": 0
+   },
+   {
+    "id": "w4xpqGI3Ofo",
+    "views": 1332,
+    "averageViewPercentage": 58.11,
+    "likes": 40,
+    "comments": 1,
+    "subscribersGained": 2
+   },
+   {
+    "id": "rNeui1EXLlE",
+    "views": 1264,
+    "averageViewPercentage": 54.41,
+    "likes": 13,
+    "comments": 1,
+    "subscribersGained": 0
+   },
+   {
+    "id": "nmbkngMCPNM",
+    "views": 1028,
+    "averageViewPercentage": 73.69,
+    "likes": 22,
+    "comments": 1,
+    "subscribersGained": 3
+   },
+   {
+    "id": "ONlj2W6EVDY",
+    "views": 730,
+    "averageViewPercentage": 69.83,
+    "likes": 21,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "id": "8d7I-bTvDnY",
+    "views": 701,
+    "averageViewPercentage": 66.81,
+    "likes": 11,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "id": "o7wu5L8b4AY",
+    "views": 436,
+    "averageViewPercentage": 50.67,
+    "likes": 4,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "id": "2xZvO0JDZVc",
+    "views": 78,
+    "averageViewPercentage": 44.26,
+    "likes": 2,
+    "comments": 1,
+    "subscribersGained": 0
+   },
+   {
+    "id": "5W1JtE7b2gM",
+    "views": 62,
+    "averageViewPercentage": 64.97,
+    "likes": 1,
+    "comments": 0,
+    "subscribersGained": 0
+   },
+   {
+    "id": "M4quC0oV4QE",
+    "views": 10,
+    "averageViewPercentage": 65.11,
+    "likes": 2,
+    "comments": 0,
+    "subscribersGained": 0
+   }
+  ]
  }
 ]
