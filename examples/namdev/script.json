@@ -1,0 +1,102 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "कुत्ता रोटी ले भागा, तो संत घी लेकर पीछे दौड़े 🐕",
+ "sources": [
+  "Hagiography of Sant Namdev (Bhaktamal and Marathi/Hindi bhakti tradition): a dog runs off with his rotis and he runs after it with ghee so the Lord would not eat dry bread; Vitthal is revealed — presented as कहते हैं."
+ ],
+ "lines": [
+  {
+   "text": "एक कुत्ता, संत की रोटी लेकर भागा. और संत, घी लेकर पीछे.",
+   "caps": "Ek *kutta, | sant ki *roti | lekar bhaaga. | Aur sant, | *ghee lekar | peeche",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ये कहानी है, महाराष्ट्र के संत नामदेव की.",
+   "caps": "Ye kahaani hai, | Maharashtra ke | *Sant Naamdev ki",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "जो हर जीव में, अपने विट्ठल को देखते थे.",
+   "caps": "Jo har *jeev mein, | apne *Vitthal ko | dekhte the",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "एक दिन, उन्होंने रोटियाँ बनाईं. घी लेने अंदर गए.",
+   "caps": "Ek din, | unhone *rotiyaan | banaayin. | Ghee lene | andar gaye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "लौटे, तो एक कुत्ता, रोटियाँ मुँह में दबाकर भाग रहा था.",
+   "caps": "Laute, | to ek *kutta, | rotiyaan munh mein | dabaakar | *bhaag raha tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "लोग बोले, मारो इसे! लेकिन नामदेव, घी का कटोरा लेकर, उसके पीछे दौड़े.",
+   "caps": "Log bole, | *maaro ise! | Lekin Naamdev, | *ghee ka katora | lekar, | uske peeche daude",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "प्रभु रुको! सूखी रोटी गले में अटकेगी. घी तो लगा लेने दो!",
+   "caps": "*Prabhu ruko! | Sookhi roti | gale mein atkegi. | *Ghee to | laga lene do!",
+   "sp": "NAMDEV",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, कुत्ता रुका, और वहाँ, विट्ठल ख़ुद खड़े थे.",
+   "caps": "*Kehte hain, | kutta *ruka, | aur vahaan, | *Vitthal | khud khade the",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "जिसे दुनिया कुत्ता समझ रही थी, नामदेव के लिए, वो भगवान था.",
+   "caps": "Jise duniya | *kutta | samajh rahi thi, | Naamdev ke liye, | vo *Bhagwan tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "अगली बार गली के कुत्ते को रोटी देना. कमेंट में लिखो, जय विट्ठल.",
+   "caps": "Agli baar | gali ke *kutte ko | *roti dena. | Comment mein likho, | *Jai Vitthal",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "NAMDEV": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

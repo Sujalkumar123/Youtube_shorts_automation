@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "शिवलिंग पर जल क्यों चढ़ाते हैं? 💧",
+ "sources": [
+  "Bhagavata Purana 8.7: at the churning of the ocean Halahala poison appears; Shiva drinks it and holds it in his throat, which turns blue (Neelkantha). Parvati holding his throat and the gods pouring water to cool him are popular tradition — presented as मान्यता/कहते हैं."
+ ],
+ "lines": [
+  {
+   "text": "आप भी शिवलिंग पर जल चढ़ाते हो? इसकी वजह, एक ज़हर है.",
+   "caps": "Aap bhi | *Shivling par | jal chadhaate ho? | Iski wajah, | ek *zehar hai",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "समुद्र मंथन में, अमृत से पहले निकला, हलाहल विष.",
+   "caps": "*Samudra manthan mein, | amrit se pehle | nikla, | *Haalaahal vish",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "इतना तेज़, कि देवता और असुर, दोनों जलने लगे.",
+   "caps": "Itna *tez, | ki devta aur asur, | dono | *jalne lage",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तब महादेव आगे आए, और पूरा विष पी गए.",
+   "caps": "Tab *Mahadev | aage aaye, | aur poora *vish | pee gaye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "मान्यता है, पार्वती जी ने गला थाम लिया.",
+   "caps": "*Maanyata hai, | Parvati ji ne | *gala | thaam liya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "विष गले में रुका, गला नीला पड़ गया, और नाम पड़ा, नीलकंठ.",
+   "caps": "Vish gale mein ruka, | gala *neela | pad gaya, | aur naam pada, | *Neelkanth",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "लेकिन विष की जलन, शरीर में बनी रही.",
+   "caps": "*Lekin | vish ki *jalan, | sharir mein | bani rahi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, तब देवताओं ने, उन पर ठंडा जल चढ़ाया.",
+   "caps": "*Kehte hain, | tab devtaaon ne, | un par | *thanda jal | chadhaaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "बस, तभी से जलाभिषेक की परंपरा शुरू हुई.",
+   "caps": "Bas, | tabhi se | *Jalabhishek ki | parampara | shuru hui",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "यानी आपका एक लोटा जल, महादेव की जलन शांत करता है.",
+   "caps": "Yaani aapka | *ek lota jal, | Mahadev ki *jalan | shaant karta hai",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कमेंट में लिखो, हर हर महादेव.",
+   "caps": "Comment mein likho, | *Har Har Mahadev",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

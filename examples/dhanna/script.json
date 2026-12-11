@@ -1,0 +1,102 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "जब भगवान ने एक किसान की रोटी खाई 🫓",
+ "sources": [
+  "Hagiography of Dhanna Bhagat (15th c., Rajasthan) in the Bhaktamal tradition: given a stone as Thakur ji, he refuses to eat until the Lord eats his roti; the Lord appears, eats and helps in his field — presented as कहते हैं. Bhagat Dhanna's hymns are included in the Guru Granth Sahib."
+ ],
+ "lines": [
+  {
+   "text": "भगवान, एक किसान के साथ बैठकर, रोटी खा रहे थे.",
+   "caps": "*Bhagwan, | ek *kisaan ke saath | baithkar, | *roti | kha rahe the",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ये कहानी है, राजस्थान के धन्ना जाट की.",
+   "caps": "Ye kahaani hai, | *Rajasthan ke | *Dhanna Jaat ki",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "एक पंडित ने उसे, एक पत्थर दे दिया. बोला, यही ठाकुर जी हैं.",
+   "caps": "Ek pandit ne use, | ek *patthar | de diya. | Bola, | yahi *Thakur ji hain",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "भोला धन्ना, रोज़ उस पत्थर के आगे, रोटी रखता.",
+   "caps": "*Bhola Dhanna, | roz us patthar ke | aage, | *roti rakhta",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "पहले तुम खाओ ठाकुर जी, फिर मैं खाऊँगा.",
+   "caps": "Pehle *tum khaao | Thakur ji, | phir *main khaaunga",
+   "sp": "DHANNA",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "पत्थर ने नहीं खाया. धन्ना भी भूखा रहा. एक दिन, दो दिन, कई दिन.",
+   "caps": "Patthar ne | *nahi khaaya. | Dhanna bhi | *bhookha raha. | Ek din, | do din, | kai din",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, उसकी ज़िद के आगे, ठाकुर जी को आना पड़ा.",
+   "caps": "*Kehte hain, | uski *zid ke aage, | Thakur ji ko | *aana pada",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "उन्होंने रोटी खाई, और धन्ना के खेत में, हल भी चलाया.",
+   "caps": "Unhone *roti khaayi, | aur Dhanna ke | *khet mein, | hal bhi | chalaaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "पंडित ने पत्थर दिया था, धन्ना ने उसमें भगवान ढूँढ लिया.",
+   "caps": "Pandit ne | *patthar diya tha, | Dhanna ne | usmein *Bhagwan | dhoondh liya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "धन्ना भगत की वाणी, आज गुरु ग्रंथ साहिब में भी है. कमेंट में लिखो, जय श्री कृष्ण.",
+   "caps": "Dhanna Bhagat ki | *vaani, | aaj *Guru Granth Sahib | mein bhi hai. | Comment mein likho, | *Jai Shri Krishna",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "DHANNA": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

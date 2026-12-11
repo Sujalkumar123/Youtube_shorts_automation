@@ -43,3 +43,16 @@ Lessons:
 - Shiva has lockWater (water swirling in jata) and stream (released Ganga) options; ECU eyes at y-1024s.
 - dateCard() hardcodes "4" – use calCard() from gitasuni spec.
 - `let OC = null;` must be in the spec helpers for tinted().
+
+## Batch 7 (2026-12-11) — 10 retention-first shorts with relatable thumbnails, Telegram B7 1-10
+kharmas (16 Dec), annapurna (23 Dec Jayanti), shivjal (why jal on shivling → halahal), sindoor (Hanuman chola), bhog (Gita 3.13 + 9.26), tulsi (Vrinda/Shaligram), namdev (dog + ghee), dhanna (stone ate roti), tulsidas (pret told where Hanuman sits), narsi (Shamalsha seth hundi).
+R&D: docs/RESEARCH_RETENTION_2026-12-11.md (our APV/swipe data + related-channel outliers + hook/thumbnail system).
+Build: `SPEED=1.1 GAP=0.08 OUTRO=0.25 python3 docscript.py <N> <json>` (~30-35 s). Prepend tools/batch/thumb_common.js to every spec; shot A at 0 = thumbnail composition with thumbText(), fades via thumbFade(lt); thumbnail jpg = `QS='&nocap=1' capture.mjs frames review/thumb 0.6`. tools/batch/renderq.sh renders a queue file one project at a time (2 cores).
+Lessons:
+- Pose names are per-figure: raja = stand/tapas/walk/decree; devi = stand/boon/hold/namaste/bow/serve; hanuman = stand/sit/fly/leap/reach/limp; rishi = stand/walk/carry/curse/namaste/pull/strain; vishnu = bless/dhyana/namaste/offer/raise. A wrong pose → "Cannot read properties of undefined (reading '0')".
+- raja draws a crown by default: pass crown:false for villagers. Turban = pagdi() (extra.js).
+- Hanuman ECU that frames the face: s=4.6, y=2980 (not 3654). Krishna ECU: s=4.7, y=5280.
+- dog() is pale on sand: dogRun() tints it dark brown; dir=-1 faces right; roti in mouth at x-dir*245s, y-150s.
+- tinted(fn, col, a, y0, y1) with a y-range = darken only head/torso (Vitthal = raja tinted between y-0.775h and y-0.42h).
+- Prostrate figure: translate to the feet, rotate 1.42, s≈0.6.
+- extra.js wheel() is the broken time-wheel; chariots use rathWheel().

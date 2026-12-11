@@ -1,0 +1,109 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "जब भगवान ने ख़ुद एक भक्त का कर्ज़ चुकाया 💰",
+ "sources": [
+  "Hagiography of Narsinh Mehta (15th c., Gujarat): pilgrims to Dwarka ask him for a hundi; he writes it on 'Shamalsha Seth', a merchant who does not exist; in Dwarka a dark-complexioned seth appears and pays it in full — Krishna, per tradition. Presented as कहते हैं."
+ ],
+ "lines": [
+  {
+   "text": "एक ग़रीब भक्त ने, ऐसे सेठ के नाम पर पैसे लिए, जो था ही नहीं.",
+   "caps": "Ek *gareeb bhakt ne, | aise *seth ke naam par | paise liye, | jo *tha hi nahi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ये हैं गुजरात के संत, नरसी मेहता.",
+   "caps": "Ye hain | *Gujarat ke sant, | *Narsi Mehta",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कुछ यात्री द्वारका जा रहे थे. रास्ते में चोरों का डर था.",
+   "caps": "Kuch *yaatri | Dwarka ja rahe the. | Raaste mein | *choron ka | dar tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "उन्होंने नरसी को पैसे दिए, बोले, द्वारका की एक हुंडी लिख दो.",
+   "caps": "Unhone Narsi ko | *paise diye, | bole, | Dwarka ki | ek *hundi | likh do",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ग़रीब नरसी ने, हुंडी लिख दी. नाम लिखा, शामलशा सेठ.",
+   "caps": "Gareeb Narsi ne, | hundi likh di. | Naam likha, | *Shaamalsha Seth",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "द्वारका में, ऐसा कोई सेठ था ही नहीं. शामल, यानी साँवला, यानी कृष्ण.",
+   "caps": "Dwarka mein, | aisa koi seth | *tha hi nahi. | *Shaamal, | yaani saanvla, | yaani *Krishna",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "यात्री द्वारका पहुँचे, हुंडी लेकर, बाज़ार में भटके.",
+   "caps": "Yaatri | Dwarka pahunche, | *hundi lekar, | bazaar mein | *bhatke",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तभी एक साँवला सेठ आया, मुस्कुराया, और पूरे पैसे गिन दिए.",
+   "caps": "Tabhi ek | *saanvla seth | aaya, | *muskuraaya, | aur poore paise | gin diye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "नरसी को मेरा प्रणाम कहना.",
+   "caps": "*Narsi ko | mera *pranaam | kehna",
+   "sp": "KRISHNA",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, उसके बाद वो सेठ, कभी किसी को नहीं दिखा.",
+   "caps": "*Kehte hain, | uske baad vo seth, | *kabhi kisi ko | nahi dikha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "जिसका कोई नहीं, उसका भगवान है. कमेंट में लिखो, जय श्री कृष्ण.",
+   "caps": "Jiska *koi nahi, | uska *Bhagwan hai. | Comment mein likho, | *Jai Shri Krishna",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "KRISHNA": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

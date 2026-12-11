@@ -1,0 +1,101 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "खरमास में शादी क्यों नहीं होती? 🐴",
+ "sources": [
+  "Kharmas 2026: 16 Dec 2026 (Sun enters Dhanu/Sagittarius) to 14 Jan 2027 (Makar Sankranti); weddings/auspicious ceremonies are traditionally paused (panchang sources). The donkeys-in-Surya's-chariot story is the popular Kharmas legend — presented as मान्यता."
+ ],
+ "lines": [
+  {
+   "text": "सोलह दिसंबर से, एक महीने तक, शादियाँ बंद.",
+   "caps": "*Solah December se, | ek mahine tak, | *shaadiyaan band",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "क्यों? इसकी वजह, सूरज के रथ में जुते, दो गधे हैं.",
+   "caps": "*Kyon? | Iski wajah, | Suraj ke rath mein | jute, | do *gadhe hain",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "मान्यता है, सूर्य देव के सात घोड़े, कभी रुकते नहीं.",
+   "caps": "*Maanyata hai, | Surya dev ke | *saat ghode, | kabhi rukte nahi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "एक बार वो थक गए. पर सूरज रुकता, तो दुनिया रुक जाती.",
+   "caps": "Ek baar vo | *thak gaye. | Par suraj rukta, | to *duniya | ruk jaati",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तो सूर्य देव ने, घोड़ों को पानी पीने छोड़ा, और रथ में दो गधे जोत लिए.",
+   "caps": "To Surya dev ne, | *ghodon ko | paani peene chhoda, | aur rath mein | do *gadhe | jot liye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "गधों से रथ धीमा चला, और सूरज का तेज कम हो गया.",
+   "caps": "Gadhon se | rath *dheema chala, | aur suraj ka | *tej | kam ho gaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "खर यानी गधा. इसीलिए नाम पड़ा, खरमास.",
+   "caps": "*Khar | yaani gadha. | Isiliye | naam pada, | *Kharmaas",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ज्योतिष में, सूर्य धनु राशि में होते हैं, इसलिए शुभ काम रुकते हैं.",
+   "caps": "*Jyotish mein, | Surya *Dhanu raashi mein | hote hain, | isliye *shubh kaam | rukte hain",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "मकर संक्रांति पर, घोड़े लौटते हैं, और शहनाई फिर बजती है.",
+   "caps": "*Makar Sankranti par, | ghode | *laut-te hain, | aur *shehnaai | phir bajti hai",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "आपके घर में शादी कब है? कमेंट में बताओ.",
+   "caps": "Aapke ghar mein | *shaadi kab hai? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

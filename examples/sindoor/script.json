@@ -1,0 +1,110 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "हनुमान जी को सिंदूर क्यों चढ़ाते हैं? 🧡",
+ "sources": [
+  "Popular folk tradition (not in Valmiki): Hanuman sees Sita apply sindoor for Rama's long life and covers his whole body with it; Rama blesses him; basis of offering sindoor/chola to Hanuman on Tuesdays — presented as लोक मान्यता."
+ ],
+ "lines": [
+  {
+   "text": "हनुमान जी ने, अपना पूरा शरीर, सिंदूर से रंग लिया था.",
+   "caps": "*Hanuman ji ne, | apna *poora sharir, | *sindoor se | rang liya tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "क्यों? ये कहानी, सीता माँ से शुरू होती है.",
+   "caps": "*Kyon? | Ye kahaani, | *Sita Maa se | shuru hoti hai",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "एक सुबह, सीता माँ माँग में सिंदूर लगा रही थीं.",
+   "caps": "Ek subah, | Sita Maa | *maang mein sindoor | laga rahi thin",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "माँ, ये क्या लगा रही हो?",
+   "caps": "*Maa, | ye kya | laga rahi ho?",
+   "sp": "HANUMAN",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "इससे प्रभु राम की, उम्र लंबी होती है.",
+   "caps": "Isse *Prabhu Ram ki, | *umra lambi | hoti hai",
+   "sp": "SITA",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "हनुमान जी सोच में पड़ गए. एक चुटकी से उम्र लंबी, तो पूरे शरीर से?",
+   "caps": "Hanuman ji | *soch mein pad gaye. | Ek *chutki se | umra lambi, | to *poore sharir se?",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "और वो पूरे शरीर पर, सिंदूर लगाकर, राम दरबार पहुँच गए.",
+   "caps": "Aur vo | poore sharir par, | *sindoor lagaakar, | *Ram darbaar | pahunch gaye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "सब हँस पड़े. लेकिन श्री राम की आँखें भर आईं.",
+   "caps": "Sab *hans pade. | Lekin Shri Ram ki | *aankhein | bhar aayin",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "उन्होंने वरदान दिया, जो हनुमान को सिंदूर चढ़ाएगा, उसकी हर मनोकामना पूरी होगी.",
+   "caps": "Unhone *vardaan diya, | jo Hanuman ko | *sindoor chadhaayega, | uski har *manokaamna | poori hogi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ये लोक मान्यता है, और इसीलिए मंगलवार को, चोला चढ़ता है.",
+   "caps": "Ye *lok maanyata hai, | aur isiliye | *Mangalvaar ko, | *chola | chadhta hai",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कमेंट में लिखो, जय बजरंगबली.",
+   "caps": "Comment mein likho, | *Jai Bajrangbali",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HANUMAN": "HvtjkB4qXezhvD9lP84O",
+  "SITA": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

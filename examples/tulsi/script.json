@@ -1,0 +1,109 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "घर में तुलसी क्यों लगाते हैं? 🌿",
+ "sources": [
+  "Shiva Purana (Rudra Samhita, Yuddha Khanda): Jalandhara is protected by his wife Vrinda's chastity; Vishnu takes Jalandhara's form, her vow breaks and Jalandhara is slain. Her curse turning Vishnu into stone (Shaligram) and Tulsi growing from her ashes come from Puranic/folk versions that vary (Padma Purana, Devi Bhagavata variants) — presented as कथा."
+ ],
+ "lines": [
+  {
+   "text": "आपके आँगन की तुलसी, कभी एक श्राप देने वाली स्त्री थी.",
+   "caps": "Aapke *aangan ki Tulsi, | kabhi ek | *shraap dene waali | stree thi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "और श्राप मिला था, ख़ुद भगवान विष्णु को.",
+   "caps": "Aur shraap | mila tha, | khud *Bhagwan Vishnu ko",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "उसका नाम था वृंदा, असुर राजा जलंधर की पत्नी.",
+   "caps": "Uska naam tha | *Vrinda, | asur raja | *Jalandhar ki patni",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "वृंदा के व्रत की शक्ति से, जलंधर को कोई हरा नहीं पाता था.",
+   "caps": "Vrinda ke | *vrat ki shakti se, | Jalandhar ko | koi *hara nahi | paata tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तब विष्णु जी, जलंधर का रूप लेकर, वृंदा के पास गए.",
+   "caps": "Tab *Vishnu ji, | *Jalandhar ka roop | lekar, | Vrinda ke | paas gaye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "व्रत टूटा, और युद्ध में जलंधर मारा गया.",
+   "caps": "*Vrat toota, | aur yuddh mein | Jalandhar | *maara gaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तुमने छल किया. तुम पत्थर बन जाओ!",
+   "caps": "Tumne *chhal kiya. | Tum *patthar | ban jaao!",
+   "sp": "VRINDA",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "और विष्णु बन गए, शालिग्राम.",
+   "caps": "Aur Vishnu | ban gaye, | *Shaaligraam",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "वृंदा की राख से उगा एक पौधा, तुलसी.",
+   "caps": "Vrinda ki *raakh se | uga ek paudha, | *Tulsi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "विष्णु जी ने कहा, तुलसी के बिना, मेरा भोग अधूरा रहेगा.",
+   "caps": "Vishnu ji ne kaha, | *Tulsi ke bina, | mera *bhog | adhoora rahega",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "इसीलिए हर साल, शालिग्राम और तुलसी का विवाह होता है. आपके घर तुलसी है? कमेंट में बताओ.",
+   "caps": "Isiliye har saal, | *Shaaligraam aur Tulsi ka | *vivaah hota hai. | Aapke ghar | Tulsi hai? | Comment mein | bataao",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "VRINDA": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
