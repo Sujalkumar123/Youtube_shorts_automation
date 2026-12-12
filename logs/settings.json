@@ -294,6 +294,23 @@
    "upload_by": "USER (by hand)",
    "duration_s": 40,
    "status": "public 10 Dec 20:33 IST; 1,060 views / 46 likes at ~18 h; first comment UgwiHPWUEviXqDGGl3B4AaABAg + Ramayana playlist by the 11 Dec 14:45 run"
+  },
+  "2026-12-12 12:30 (user heatmap slot)": {
+   "lane": "history/science (Batch lohstambh)",
+   "slug": "lohstambh",
+   "video_id": "Zns0ZxmLZzU",
+   "upload_by": "USER (by hand)",
+   "duration_s": 26,
+   "status": "public 12 Dec 13:31 IST; 431 views / 20 likes at ~1.3 h; 1080x1920; first comment Ugz_9Wu0-WOONUumlAl4AaABAg by the 14:45 run; no playlist fits"
+  },
+  "2026-12-12 18:00 (user heatmap slot)": {
+   "lane": "C (Batch ganeshsir)",
+   "slug": "ganeshsir",
+   "video_id": "ZceQqmLzkeQ",
+   "upload_by": "USER (by hand)",
+   "duration_s": 31,
+   "scheduled_publishAt": "2026-12-12T12:34:00Z",
+   "status": "verified 14:50 IST: processed, PT31S, 1080x1920, private, publishAt 12:34Z (18:04 IST). 18:45 run: first comment + Shiva playlist."
   }
  },
  "voice_engine": "elevenlabs",

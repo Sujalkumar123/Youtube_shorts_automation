@@ -1353,5 +1353,91 @@
     "subscribersGained": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "range": "2026-12-05..2026-12-12 (analytics lag ~2 days)",
+  "rows": [
+   {
+    "id": "rNeui1EXLlE",
+    "views": 1268,
+    "avp": 54.35,
+    "likes": 13,
+    "comments": 1,
+    "subs": 0
+   },
+   {
+    "id": "7jtpnHfVceo",
+    "views": 1233,
+    "avp": 60.64,
+    "likes": 20,
+    "comments": 1,
+    "subs": 2
+   },
+   {
+    "id": "ONlj2W6EVDY",
+    "views": 1080,
+    "avp": 68.75,
+    "likes": 31,
+    "comments": 1,
+    "subs": 1
+   },
+   {
+    "id": "PiNOj8rsQfI",
+    "views": 1055,
+    "avp": 62.11,
+    "likes": 24,
+    "comments": 0,
+    "subs": 0
+   },
+   {
+    "id": "nmbkngMCPNM",
+    "views": 1033,
+    "avp": 73.7,
+    "likes": 22,
+    "comments": 1,
+    "subs": 3
+   },
+   {
+    "id": "8d7I-bTvDnY",
+    "views": 782,
+    "avp": 67.7,
+    "likes": 13,
+    "comments": 1,
+    "subs": 1
+   },
+   {
+    "id": "o7wu5L8b4AY",
+    "views": 439,
+    "avp": 50.59,
+    "likes": 4,
+    "comments": 1,
+    "subs": 1
+   },
+   {
+    "id": "w4xpqGI3Ofo",
+    "views": 371,
+    "avp": 59.31,
+    "likes": 12,
+    "comments": 0,
+    "subs": 1
+   },
+   {
+    "id": "ai9xxtgLiMw",
+    "views": 278,
+    "avp": 69.99,
+    "likes": 1,
+    "comments": 0,
+    "subs": 0
+   },
+   {
+    "id": "2xZvO0JDZVc",
+    "views": 80,
+    "avp": 43.14,
+    "likes": 2,
+    "comments": 1,
+    "subs": 0
+   }
+  ]
  }
 ]
