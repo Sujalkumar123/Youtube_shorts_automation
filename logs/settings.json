@@ -311,6 +311,14 @@
    "duration_s": 31,
    "scheduled_publishAt": "2026-12-12T12:34:00Z",
    "status": "verified 14:50 IST: processed, PT31S, 1080x1920, private, publishAt 12:34Z (18:04 IST). 18:45 run: first comment + Shiva playlist."
+  },
+  "2026-12-13 17:26 (user slot)": {
+   "lane": "C doc (tulsidas)",
+   "slug": "tulsidas",
+   "video_id": "flj31ZdN3dM",
+   "upload_by": "USER (by hand)",
+   "duration_s": 33,
+   "status": "public 17:26 IST; 254 views / 3 likes at ~1.3 h. 18:45 run: first comment UgwEUUd1ciNvFrmip4N4AaABAg + Ramayana playlist."
   }
  },
  "voice_engine": "elevenlabs",
