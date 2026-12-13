@@ -1,0 +1,109 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "एक हाथी के लिए नंगे पाँव दौड़े विष्णु",
+ "sources": [
+  "Bhagavata Purana 8.2-8.4 (Gajendra Moksha): crocodile grips Gajendra, long struggle (1000 years), Gajendra offers a lotus and calls on the Lord, Vishnu comes on Garuda, Sudarshan frees him; the crocodile was the cursed gandharva Huhu."
+ ],
+ "lines": [
+  {
+   "text": "एक हाथी की पुकार पर, विष्णु जी, लक्ष्मी जी को बताए बिना, दौड़ पड़े.",
+   "caps": "Ek *haathi ki pukaar par, | Vishnu ji, | Lakshmi ji ko | *bataaye bina, | daud pade",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "गजेंद्र, हाथियों का राजा, एक सरोवर में, पानी पी रहा था.",
+   "caps": "*Gajendra, | haathiyon ka raja, | ek *sarovar mein, | paani pee raha tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तभी, एक मगरमच्छ ने, उसका पैर पकड़ लिया.",
+   "caps": "Tabhi, | ek *magarmachh ne, | uska *pair pakad liya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, हज़ार साल, ये लड़ाई चली. साथी, परिवार, सब छोड़ गए.",
+   "caps": "Kehte hain, | *hazaar saal, | ye ladaai chali. | Saathi, parivaar, | sab *chhod gaye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "थककर गजेंद्र ने, सूंड में, एक कमल उठाया, और पुकारा,",
+   "caps": "Thakkar Gajendra ne, | soond mein, | ek *kamal uthaaya, | aur pukaara",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "हे नारायण!",
+   "caps": "*Hey Naaraayan!",
+   "sp": "OLD",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "वैकुंठ में, विष्णु जी, गरुड़ पर बैठे, और पल भर में, वहाँ थे.",
+   "caps": "Vaikunth mein, | Vishnu ji, | *Garud par baithe, | aur pal bhar mein, | *vahaan the",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "सुदर्शन चक्र चला, और गजेंद्र, मुक्त हो गया.",
+   "caps": "*Sudarshan chakra chala, | aur Gajendra, | *mukt ho gaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, वो मगरमच्छ भी, एक श्रापित गंधर्व था. उसे भी मुक्ति मिली.",
+   "caps": "Kehte hain, | vo magarmachh bhi, | ek *shraapit gandharva tha. | Use bhi *mukti mili",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "जब सब छोड़ दें, तो बस, सच्चे मन से, एक बार पुकारना.",
+   "caps": "Jab *sab chhod dein, | to bas, | *sachche man se, | ek baar pukaarna",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कमेंट में लिखो, ॐ नमो नारायणाय.",
+   "caps": "Comment mein likho, | *Om Namo Naaraayanaaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "OLD": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

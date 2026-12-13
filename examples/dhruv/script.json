@@ -1,0 +1,110 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "5 साल का बच्चा भगवान से मिला",
+ "sources": [
+  "Bhagavata Purana 4.8-4.9 (Dhruva): Suruchi's insult, Suniti's advice, Narada's mantra 'Om Namo Bhagavate Vasudevaya', tapas at Madhuvan, Vishnu grants Dhruvaloka; Pole Star = Dhruva tara (traditional)."
+ ],
+ "lines": [
+  {
+   "text": "पाँच साल का बच्चा, सिर्फ़ पिता की गोद माँगने, जंगल चला गया.",
+   "caps": "*Paanch saal ka bachcha, | sirf pita ki *god maangne, | *jungle chala gaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "राजा उत्तानपाद की, दो रानियाँ थीं. सुनीति, और सुरुचि.",
+   "caps": "Raja Uttaanpaad ki, | *do raaniyaan thin. | *Suneeti, | aur *Suruchi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "एक दिन, सुनीति का बेटा ध्रुव, पिता की गोद में बैठने गया.",
+   "caps": "Ek din, | Suneeti ka beta *Dhruv, | pita ki *god mein | baithne gaya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "सौतेली माँ सुरुचि ने, उसे खींचकर उतार दिया.",
+   "caps": "*Sauteli maa Suruchi ne, | use *kheenchkar | utaar diya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "गोद चाहिए, तो भगवान से माँग!",
+   "caps": "*God chaahiye, | to *Bhagwan se maang!",
+   "sp": "FEM",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "रोता हुआ ध्रुव, जंगल चला गया. नारद जी ने, मंत्र दिया.",
+   "caps": "Rota hua Dhruv, | *jungle chala gaya. | Naarad ji ne, | *mantra diya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ॐ नमो भगवते वासुदेवाय.",
+   "caps": "*Om Namo | Bhagavate | Vaasudevaaya",
+   "sp": "CHILD",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ठंड, भूख, आँधी. ध्रुव, एक पैर पर खड़ा रहा.",
+   "caps": "*Thand, | bhookh, | aandhi. | Dhruv, | *ek pair par | khada raha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "विष्णु जी प्रकट हुए, और उसे, ऐसा पद दिया, जो कभी नहीं डिगता.",
+   "caps": "*Vishnu ji prakat hue, | aur use, | aisa pad diya, | jo *kabhi nahi digta",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "आज भी आसमान में, जो तारा अपनी जगह नहीं छोड़ता, वो है, ध्रुव तारा.",
+   "caps": "Aaj bhi aasmaan mein, | jo taara | apni jagah nahi chhodta, | vo hai, | *Dhruv taara",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "आज रात, उत्तर दिशा में, ध्रुव तारा ढूँढना. कमेंट में बताना.",
+   "caps": "*Aaj raat, | uttar disha mein, | *Dhruv taara dhoondhna. | Comment mein bataana",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "CHILD": "uyv82ARGSiPieXDxTMOc",
+  "FEM": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

@@ -1,0 +1,110 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "गणेश जी को तुलसी क्यों नहीं चढ़ती",
+ "sources": [
+  "Popular Ganesh-Tulsi katha (Brahmavaivarta Purana tradition): Tulsi proposed, Ganesha refused (brahmachari), mutual curses; tulsi not offered to Ganesha, durva is."
+ ],
+ "lines": [
+  {
+   "text": "गणेश जी को, तुलसी कभी नहीं चढ़ती. क्योंकि तुलसी ने, उन्हें श्राप दिया था.",
+   "caps": "Ganesh ji ko, | *tulsi kabhi nahi chadhti. | Kyonki tulsi ne, | unhein *shraap diya tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कथा है, गणेश जी, गंगा किनारे, तपस्या कर रहे थे.",
+   "caps": "Katha hai, | Ganesh ji, | *Ganga kinaare, | tapasya kar rahe the",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तभी वहाँ, एक सुंदर कन्या आई, तुलसी.",
+   "caps": "Tabhi vahaan, | ek sundar kanya aayi, | *Tulsi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "गणेश जी को देखकर, उसने विवाह का प्रस्ताव रख दिया.",
+   "caps": "Ganesh ji ko dekhkar, | usne *vivaah ka | prastaav rakh diya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "क्या आप, मुझसे विवाह करेंगे?",
+   "caps": "Kya aap, | mujhse *vivaah karenge?",
+   "sp": "FEM",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "नहीं देवी. मैं ब्रह्मचारी हूँ.",
+   "caps": "*Nahi devi. | Main *brahmachaari hoon",
+   "sp": "HERO",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तुलसी को गुस्सा आया. श्राप दिया, तुम्हारे दो विवाह होंगे!",
+   "caps": "Tulsi ko *gussa aaya. | Shraap diya, | tumhaare *do vivaah honge!",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "गणेश जी ने भी कहा, तुम्हारा विवाह, एक असुर से होगा.",
+   "caps": "Ganesh ji ne bhi kaha, | tumhaara vivaah, | ek *asur se hoga",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "और दोनों श्राप सच हुए. गणेश जी की पत्नियाँ बनीं, रिद्धि और सिद्धि.",
+   "caps": "Aur dono shraap | *sach hue. | Ganesh ji ki patniyaan bani, | *Riddhi aur Siddhi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तुलसी ने माफ़ी माँगी, तो गणेश जी बोले, तुम विष्णु को प्रिय रहोगी, पर मेरी पूजा में नहीं.",
+   "caps": "Tulsi ne *maafi maangi, | to Ganesh ji bole, | tum *Vishnu ko priya rahogi, | par meri pooja mein *nahi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "इसलिए गणेश जी को, दूर्वा चढ़ाओ. कमेंट में लिखो, जय गणेश.",
+   "caps": "Isliye Ganesh ji ko, | *doorva chadhaao. | Comment mein likho, | *Jai Ganesh",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "FEM": "wSMP2ehaozb5I36yi8vg",
+  "HERO": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

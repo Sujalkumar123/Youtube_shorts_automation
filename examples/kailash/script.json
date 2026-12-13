@@ -1,0 +1,108 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "रावण ने कैलाश उठा लिया था",
+ "sources": [
+  "Valmiki Ramayana Uttara Kanda 16: Ravana lifts Kailasa after defeating Kubera, Nandi warns, Shiva presses with his toe, Ravana's roar → name 'Ravana', praises Shiva, receives Chandrahasa. Shiva Tandava Stotram traditionally attributed to Ravana."
+ ],
+ "lines": [
+  {
+   "text": "रावण ने, पूरा कैलाश पर्वत, उठा लिया था.",
+   "caps": "*Raavan ne, | poora *Kailaash parvat, | utha liya tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कुबेर को हराकर, रावण, पुष्पक विमान से लौट रहा था.",
+   "caps": "*Kuber ko haraakar, | Raavan, | *Pushpak vimaan se | laut raha tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कैलाश के ऊपर, विमान रुक गया. नंदी ने कहा, आगे महादेव हैं.",
+   "caps": "Kailaash ke upar, | vimaan *ruk gaya. | *Nandi ne kaha, | aage Mahadev hain",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "घमंडी रावण ने, पूरा पर्वत, जड़ से उठा लिया.",
+   "caps": "*Ghamandi Raavan ne, | poora parvat, | *jad se utha liya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कैलाश हिलने लगा. पार्वती जी डर गईं.",
+   "caps": "Kailaash *hilne laga. | Paarvati ji | *dar gayin",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "महादेव ने, बस अपने पैर का अंगूठा, दबा दिया.",
+   "caps": "Mahadev ne, | bas apne pair ka *angootha, | daba diya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "रावण के हाथ, पर्वत के नीचे दब गए. वो इतना चीखा, कि तीनों लोक काँप गए.",
+   "caps": "Raavan ke haath, | parvat ke neeche *dab gaye. | Vo itna *cheekha, | ki teenon lok | *kaanp gaye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, इसी चीख से, नाम पड़ा, रावण. यानी, जो दहाड़े.",
+   "caps": "Kehte hain, | isi cheekh se, | naam pada, | *Raavan. | Yaani, | jo *dahaade",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "दबा हुआ रावण, महादेव की स्तुति गाने लगा. वही बना, शिव तांडव स्तोत्र.",
+   "caps": "Daba hua Raavan, | Mahadev ki *stuti | gaane laga. | Vahi bana, | *Shiv Taandav Stotra",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "महादेव खुश हुए, और उसे, चंद्रहास तलवार दी.",
+   "caps": "Mahadev *khush hue, | aur use, | *Chandrahaas talwaar di",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कमेंट में लिखो, हर हर महादेव.",
+   "caps": "Comment mein likho, | *Har Har Mahadev",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

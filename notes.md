@@ -56,3 +56,13 @@ Lessons:
 - tinted(fn, col, a, y0, y1) with a y-range = darken only head/torso (Vitthal = raja tinted between y-0.775h and y-0.42h).
 - Prostrate figure: translate to the feet, rotate 1.42, s≈0.6.
 - extra.js wheel() is the broken time-wheel; chariots use rathWheel().
+
+## Batch 8 (2026-12-14) — 10 more retention-first shorts, Telegram B8 1-10
+dattatreya (Datt Jayanti 23 Dec), shankh (no conch on shivling), ganeshtulsi (no tulsi for Ganesh), pipal (Pippalad/Shani, Saturday peepal), vidur (banana peels), sudama (2 handfuls = 2 worlds), gajendra (Gajendra moksha), dhruv (pole star), kailash (Ravan lifts Kailash → Shiv Tandav), sankranti (til: Surya-Shani, 15 Jan 2027).
+Faster spec workflow: write specs BEFORE voicing finishes using T(line,chunk) placeholders; `python3 tools/batch/tsub.py <proj> spec.t.js spec.js` swaps in real chunk times. Thumbnail: tools/batch/thumb.sh <proj> (captures nocap frame at min(0.6, 2nd chunk-0.3) so it never lands in a crossfade).
+ElevenLabs: after B8 only ~1.2k chars left until reset on 21 Dec 2026 — next batch must wait or use another voice route.
+Lessons:
+- trio() is the Jagannath trio, makar() is Makardhwaj (monkey-fish) — wrote croc(); banana() is a green stick — wrote bananaY()/peel().
+- ravana(x,y,{h,pose:'lift'|'strain'|'pray',heads,laugh}): draw a lifted object AFTER ravana with its base at the heads' top (h=1000,y=2000 → base ≈ 880).
+- Krishna eyes ≈ y-930s (for tears); Krishna ECU s=4.7 y=5280.
+- gaja(x,y,s): feet at y, body x-200s..x+320s, trunk on the right.

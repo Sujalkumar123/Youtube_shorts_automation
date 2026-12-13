@@ -1,0 +1,109 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "दो मुट्ठी चावल के बदले दो लोक",
+ "sources": [
+  "Bhagavata Purana 10.80-81 (Sudama/Kuchela): Krishna ate the flattened rice; popular tradition of two handfuls = two worlds and Rukmini stopping the third; Sudama's hut became a palace."
+ ],
+ "lines": [
+  {
+   "text": "दो मुट्ठी चावल के बदले, कृष्ण ने, दो लोक दे दिए.",
+   "caps": "Do *mutthi chaawal ke badle, | Krishna ne, | *do lok de diye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "सुदामा, कृष्ण के बचपन के दोस्त, बहुत गरीब थे.",
+   "caps": "*Sudama, | Krishna ke | bachpan ke dost, | bahut *gareeb the",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "पत्नी के कहने पर, वो द्वारका गए. साथ में, बस एक पोटली चावल.",
+   "caps": "Patni ke kehne par, | vo *Dwarka gaye. | Saath mein, | bas ek *potli chaawal",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "द्वारपाल हँसे. पर नाम सुनते ही, कृष्ण, नंगे पाँव दौड़े.",
+   "caps": "Dwaarpaal *hanse. | Par naam sunte hi, | Krishna, | *nange paanv daude",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कृष्ण ने, सुदामा के पैर, अपने आँसुओं से धोए.",
+   "caps": "Krishna ne, | Sudama ke pair, | apne *aansuon se dhoye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "सुदामा, शर्म से, पोटली छिपा रहे थे. कृष्ण ने छीन ली.",
+   "caps": "Sudama, | *sharm se, | potli chhipa rahe the. | Krishna ne *chheen li",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "एक मुट्ठी खाई, एक लोक दे दिया. दूसरी मुट्ठी, दूसरा लोक.",
+   "caps": "Ek mutthi khaayi, | *ek lok de diya. | Doosri mutthi, | *doosra lok",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तीसरी पर, रुक्मिणी जी ने, हाथ पकड़ लिया.",
+   "caps": "*Teesri par, | Rukmini ji ne, | *haath pakad liya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "प्रभु, सब दे देंगे, तो हम कहाँ रहेंगे?",
+   "caps": "*Prabhu, | sab de denge, | to hum *kahaan rahenge?",
+   "sp": "FEM",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "सुदामा, खाली हाथ लौटे. पर गाँव पहुँचे, तो झोपड़ी की जगह, महल खड़ा था.",
+   "caps": "Sudama, | *khaali haath laute. | Par gaanv pahunche, | to jhopdi ki jagah, | *mahal khada tha",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कमेंट में लिखो, अपने सच्चे दोस्त का नाम.",
+   "caps": "Comment mein likho, | apne *sachche dost | ka naam",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "FEM": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

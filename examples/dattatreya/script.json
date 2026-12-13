@@ -1,0 +1,116 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "तीनों देव एक माँ की गोद में बच्चे बन गए",
+ "sources": [
+  "Dattatreya Jayanti = Margashirsha Purnima, 23 Dec 2026. Anasuya-trimurti story (Bhagavata/Markandeya Purana tradition) presented as कथा."
+ ],
+ "lines": [
+  {
+   "text": "ब्रह्मा, विष्णु, महेश, तीनों देव, एक माँ की गोद में, बच्चे बन गए.",
+   "caps": "*Brahma, Vishnu, Mahesh, | teenon dev, | ek maa ki god mein, | *bachche ban gaye",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ये माँ थीं, ऋषि अत्रि की पत्नी, माता अनसूया.",
+   "caps": "Ye maa thin, | Rishi Atri ki patni, | *Mata Anasuya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "उनके पतिव्रत की चर्चा, तीनों लोकों में थी.",
+   "caps": "Unke *pativrat ki | charcha, | teenon lokon mein thi",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "कथा है, तीनों देवियों ने, परीक्षा लेने, अपने पतियों को भेजा.",
+   "caps": "Katha hai, | teenon deviyon ne, | *pareeksha lene, | apne patiyon ko bheja",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तीनों देव, साधु बनकर आए, और ऐसी शर्त रखी, जो कोई माँ मान ही ना सके.",
+   "caps": "Teenon dev, | *saadhu banakar aaye, | aur aisi *shart rakhi, | jo koi maa | maan hi na sake",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "अनसूया ने आँखें बंद कीं, और जल छिड़क दिया.",
+   "caps": "Anasuya ne | *aankhein band keen, | aur *jal chhidak diya",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तीनों देव, छोटे बच्चे बन गए!",
+   "caps": "Teenon dev, | chhote *bachche | ban gaye!",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "घबराई देवियाँ, दौड़ी आईं.",
+   "caps": "*Ghabraayi deviyaan, | daudi aayin",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "माता, हमारे पति लौटा दो!",
+   "caps": "*Maata, | hamaare pati | lauta do!",
+   "sp": "FEM",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "अनसूया ने लौटा दिए, पर वरदान लिया, कि तीनों, उनके पुत्र बनकर आएँगे.",
+   "caps": "Anasuya ne | lauta diye, | par *vardaan liya, | ki teenon, | unke *putra banakar aayenge",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे जन्मे, भगवान दत्तात्रेय. तीन मुख, एक शरीर.",
+   "caps": "Aise janme, | *Bhagwan Dattatreya. | *Teen mukh, | ek shareer",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  },
+  {
+   "text": "तेईस दिसंबर को, दत्त जयंती है. कमेंट में लिखो, जय गुरुदेव दत्त.",
+   "caps": "*Teis December ko, | *Datt Jayanti hai. | Comment mein likho, | *Jai Gurudev Datt",
+   "sp": "N",
+   "speed": 1.1,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "FEM": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
