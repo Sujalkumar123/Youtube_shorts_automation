@@ -1439,5 +1439,131 @@
     "subs": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "range": "2026-12-06..2026-12-13 (analytics lag ~2 days)",
+  "rows": [
+   {
+    "id": "I0CeIpbtdQU",
+    "views": 1631,
+    "avp": 60.56,
+    "likes": 17,
+    "comments": 1,
+    "subs": 0
+   },
+   {
+    "id": "7jtpnHfVceo",
+    "views": 1569,
+    "avp": 61.01,
+    "likes": 20,
+    "comments": 1,
+    "subs": 2
+   },
+   {
+    "id": "rNeui1EXLlE",
+    "views": 1284,
+    "avp": 54.32,
+    "likes": 14,
+    "comments": 1,
+    "subs": 1
+   },
+   {
+    "id": "PiNOj8rsQfI",
+    "views": 1246,
+    "avp": 62.95,
+    "likes": 26,
+    "comments": 1,
+    "subs": 0
+   },
+   {
+    "id": "ONlj2W6EVDY",
+    "views": 1139,
+    "avp": 68.64,
+    "likes": 31,
+    "comments": 1,
+    "subs": 1
+   },
+   {
+    "id": "Urtt9EweUuA",
+    "views": 1081,
+    "avp": 64.18,
+    "likes": 46,
+    "comments": 0,
+    "subs": 1
+   },
+   {
+    "id": "nmbkngMCPNM",
+    "views": 1033,
+    "avp": 73.68,
+    "likes": 22,
+    "comments": 1,
+    "subs": 3
+   },
+   {
+    "id": "8d7I-bTvDnY",
+    "views": 785,
+    "avp": 67.8,
+    "likes": 13,
+    "comments": 1,
+    "subs": 1
+   },
+   {
+    "id": "o7wu5L8b4AY",
+    "views": 440,
+    "avp": 50.37,
+    "likes": 4,
+    "comments": 1,
+    "subs": 1
+   },
+   {
+    "id": "erYmjI_0PFA",
+    "views": 296,
+    "avp": 53.35,
+    "likes": 8,
+    "comments": 0,
+    "subs": 0
+   },
+   {
+    "id": "w4xpqGI3Ofo",
+    "views": 176,
+    "avp": 59.28,
+    "likes": 2,
+    "comments": 0,
+    "subs": 0
+   },
+   {
+    "id": "ai9xxtgLiMw",
+    "views": 110,
+    "avp": 69.95,
+    "likes": 0,
+    "comments": 0,
+    "subs": 0
+   },
+   {
+    "id": "2xZvO0JDZVc",
+    "views": 24,
+    "avp": 31.69,
+    "likes": 1,
+    "comments": 0,
+    "subs": 0
+   },
+   {
+    "id": "5W1JtE7b2gM",
+    "views": 9,
+    "avp": 77.83,
+    "likes": 0,
+    "comments": 0,
+    "subs": 0
+   },
+   {
+    "id": "8QP6wxT_c24",
+    "views": 5,
+    "avp": 66.69,
+    "likes": 0,
+    "comments": 1,
+    "subs": 0
+   }
+  ]
  }
 ]
