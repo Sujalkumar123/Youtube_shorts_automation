@@ -1565,5 +1565,131 @@
     "subs": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "window": "2026-12-07..2026-12-14",
+  "rows": [
+   {
+    "video": "I0CeIpbtdQU",
+    "views": 3718,
+    "averageViewPercentage": 68.1,
+    "likes": 25,
+    "comments": 2,
+    "subscribersGained": 2
+   },
+   {
+    "video": "erYmjI_0PFA",
+    "views": 1754,
+    "averageViewPercentage": 56.95,
+    "likes": 32,
+    "comments": 1,
+    "subscribersGained": 3
+   },
+   {
+    "video": "7jtpnHfVceo",
+    "views": 1600,
+    "averageViewPercentage": 60.92,
+    "likes": 22,
+    "comments": 1,
+    "subscribersGained": 2
+   },
+   {
+    "video": "PiNOj8rsQfI",
+    "views": 1476,
+    "averageViewPercentage": 63.45,
+    "likes": 29,
+    "comments": 2,
+    "subscribersGained": 0
+   },
+   {
+    "video": "Urtt9EweUuA",
+    "views": 1328,
+    "averageViewPercentage": 63.55,
+    "likes": 49,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "video": "rNeui1EXLlE",
+    "views": 1284,
+    "averageViewPercentage": 54.32,
+    "likes": 14,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "video": "ONlj2W6EVDY",
+    "views": 1161,
+    "averageViewPercentage": 68.54,
+    "likes": 32,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "video": "8d7I-bTvDnY",
+    "views": 786,
+    "averageViewPercentage": 67.65,
+    "likes": 13,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "video": "DPZEUsbkXtA",
+    "views": 726,
+    "averageViewPercentage": 73.29,
+    "likes": 15,
+    "comments": 2,
+    "subscribersGained": 0
+   },
+   {
+    "video": "nmbkngMCPNM",
+    "views": 202,
+    "averageViewPercentage": 71.68,
+    "likes": 7,
+    "comments": 0,
+    "subscribersGained": 1
+   },
+   {
+    "video": "ai9xxtgLiMw",
+    "views": 41,
+    "averageViewPercentage": 59.34,
+    "likes": 0,
+    "comments": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "o7wu5L8b4AY",
+    "views": 23,
+    "averageViewPercentage": 41.53,
+    "likes": 0,
+    "comments": 1,
+    "subscribersGained": 0
+   },
+   {
+    "video": "2xZvO0JDZVc",
+    "views": 15,
+    "averageViewPercentage": 31.68,
+    "likes": 1,
+    "comments": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "w4xpqGI3Ofo",
+    "views": 11,
+    "averageViewPercentage": 53.72,
+    "likes": 0,
+    "comments": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "8QP6wxT_c24",
+    "views": 5,
+    "averageViewPercentage": 66.69,
+    "likes": 0,
+    "comments": 1,
+    "subscribersGained": 0
+   }
+  ]
  }
 ]

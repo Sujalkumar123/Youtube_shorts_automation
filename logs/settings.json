@@ -319,6 +319,23 @@
    "upload_by": "USER (by hand)",
    "duration_s": 33,
    "status": "public 17:26 IST; 254 views / 3 likes at ~1.3 h. 18:45 run: first comment UgwEUUd1ciNvFrmip4N4AaABAg + Ramayana playlist."
+  },
+  "2026-12-14 12:27 (user slot)": {
+   "lane": "C (Batch 7 annapurna)",
+   "slug": "annapurna",
+   "video_id": "8RXGSzoYnKU",
+   "upload_by": "USER (by hand)",
+   "duration_s": 35,
+   "status": "public 12:27 IST; 705 views / 38 likes at ~2.3 h; 1080x1920; 14:45 run: first comment Ugx8PP60kQ_nbmXBca94AaABAg + Shiva playlist"
+  },
+  "2026-12-14 18:14 (user slot)": {
+   "lane": "C (Batch 8 dattatreya)",
+   "slug": "dattatreya",
+   "video_id": "mQ0qo0RdmFk",
+   "upload_by": "USER (by hand)",
+   "duration_s": 40,
+   "scheduled_publishAt": "2026-12-14T12:44:00Z",
+   "status": "verified 14:50 IST: processed, PT40S, 1080x1920, private, publishAt 12:44Z (18:14 IST). Title has '# shorts' with a space. 18:45 run: first comment + Krishna & Vishnu playlist."
   }
  },
  "voice_engine": "elevenlabs",
