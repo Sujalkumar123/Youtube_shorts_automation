@@ -335,7 +335,7 @@
    "upload_by": "USER (by hand)",
    "duration_s": 40,
    "scheduled_publishAt": "2026-12-14T12:44:00Z",
-   "status": "verified 14:50 IST: processed, PT40S, 1080x1920, private, publishAt 12:44Z (18:14 IST). Title has '# shorts' with a space. 18:45 run: first comment + Krishna & Vishnu playlist."
+   "status": "public 18:14 IST (publishedAt 12:44Z); PT40S, 1080x1920; 8 views / 1 like at ~35 min. 18:45 run: first comment Ugzj55jz8FMmfC0sLIt4AaABAg + Krishna & Vishnu playlist done. Note: title has '# shorts' (space) and description starts with a stray 'DESCRIPTION:' label (user upload; left as is, no own-API edits per RULES 0p)."
   }
  },
  "voice_engine": "elevenlabs",
