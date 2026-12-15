@@ -336,6 +336,23 @@
    "duration_s": 40,
    "scheduled_publishAt": "2026-12-14T12:44:00Z",
    "status": "public 18:14 IST (publishedAt 12:44Z); PT40S, 1080x1920; 8 views / 1 like at ~35 min. 18:45 run: first comment Ugzj55jz8FMmfC0sLIt4AaABAg + Krishna & Vishnu playlist done. Note: title has '# shorts' (space) and description starts with a stray 'DESCRIPTION:' label (user upload; left as is, no own-API edits per RULES 0p)."
+  },
+  "2026-12-15 12:32 (user slot)": {
+   "lane": "C seasonal (Batch 8 sankranti)",
+   "slug": "sankranti",
+   "video_id": "9-PRr49cXmk",
+   "upload_by": "USER (by hand)",
+   "duration_s": 38,
+   "status": "public 12:32 IST; PT38S, 1080x1920; only 3 views / 1 like at ~2.2 h (dead start, like Narsi/Akshay). 14:45 run: first comment Ugxt649K0FKXjzt9n1x4AaABAg; no playlist fits (Surya/Shani)."
+  },
+  "2026-12-15 20:17 (user slot)": {
+   "lane": "C (Batch 8 kailash)",
+   "slug": "kailash",
+   "video_id": "Wzs7t9xblZ0",
+   "upload_by": "USER (by hand)",
+   "duration_s": 33,
+   "scheduled_publishAt": "2026-12-15T14:47:00Z",
+   "status": "verified 14:50 IST by the 14:45 run: processed, PT33S, 1080x1920, private, publishAt 14:47Z (20:17 IST). 18:45 run: after it goes public -> first comment + Shiva playlist (Ravana lifting Kailash / Shiv Tandav). No new short."
   }
  },
  "voice_engine": "elevenlabs",

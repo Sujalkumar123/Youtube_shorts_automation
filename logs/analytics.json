@@ -1691,5 +1691,107 @@
     "subscribersGained": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "window": "2026-12-08..2026-12-15",
+  "rows": [
+   {
+    "video": "I0CeIpbtdQU",
+    "views": 3759,
+    "averageViewPercentage": 68.01,
+    "likes": 25,
+    "comments": 2,
+    "subscribersGained": 2
+   },
+   {
+    "video": "erYmjI_0PFA",
+    "views": 2026,
+    "averageViewPercentage": 56.76,
+    "likes": 32,
+    "comments": 1,
+    "subscribersGained": 3
+   },
+   {
+    "video": "ZceQqmLzkeQ",
+    "views": 1944,
+    "averageViewPercentage": 48.84,
+    "likes": 13,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "video": "7jtpnHfVceo",
+    "views": 1646,
+    "averageViewPercentage": 60.68,
+    "likes": 22,
+    "comments": 1,
+    "subscribersGained": 2
+   },
+   {
+    "video": "PiNOj8rsQfI",
+    "views": 1516,
+    "averageViewPercentage": 63.29,
+    "likes": 30,
+    "comments": 2,
+    "subscribersGained": 1
+   },
+   {
+    "video": "Urtt9EweUuA",
+    "views": 1382,
+    "averageViewPercentage": 64.45,
+    "likes": 52,
+    "comments": 1,
+    "subscribersGained": 2
+   },
+   {
+    "video": "DPZEUsbkXtA",
+    "views": 1257,
+    "averageViewPercentage": 72.56,
+    "likes": 28,
+    "comments": 2,
+    "subscribersGained": 4
+   },
+   {
+    "video": "Zns0ZxmLZzU",
+    "views": 1226,
+    "averageViewPercentage": 62.93,
+    "likes": 31,
+    "comments": 2,
+    "subscribersGained": 2
+   },
+   {
+    "video": "ONlj2W6EVDY",
+    "views": 1170,
+    "averageViewPercentage": 68.63,
+    "likes": 32,
+    "comments": 1,
+    "subscribersGained": 1
+   },
+   {
+    "video": "8d7I-bTvDnY",
+    "views": 256,
+    "averageViewPercentage": 70.25,
+    "likes": 9,
+    "comments": 0,
+    "subscribersGained": 1
+   },
+   {
+    "video": "nmbkngMCPNM",
+    "views": 72,
+    "averageViewPercentage": 75.57,
+    "likes": 3,
+    "comments": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "rNeui1EXLlE",
+    "views": 36,
+    "averageViewPercentage": 53.85,
+    "likes": 1,
+    "comments": 0,
+    "subscribersGained": 1
+   }
+  ]
  }
 ]
