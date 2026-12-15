@@ -1,0 +1,159 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.4,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "धर्म संकट 2: सच बोला, फिर भी नरक",
+ "sources": [
+  "Mahabharata Karna Parva ch. 69 (Ganguli ~69-70): Krishna tells Arjuna of the ascetic Kaushika, devoted to truth, who told robbers where villagers were hiding; they were killed and Kaushika went to hell — truth that harms the innocent is not dharma."
+ ],
+ "lines": [
+  {
+   "text": "एक ऋषि ने, ज़िंदगी भर, कभी झूठ नहीं बोला. फिर भी, वो नरक गए. क्यों?",
+   "caps": "Ek rishi ne, | zindagi bhar, | kabhi *jhooth nahi bola. | Phir bhi, | vo *narak gaye. | Kyon?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "उनका नाम था, कौशिक. उनका एक ही नियम था. चाहे कुछ भी हो, सच ही बोलूँगा.",
+   "caps": "Unka naam tha, | *Kaushik. | Unka ek hi *niyam tha. | Chaahe kuchh bhi ho, | *sach hi boloonga",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "एक दिन, वो नदी किनारे, तप कर रहे थे.",
+   "caps": "Ek din, | vo *nadi kinaare, | tap kar rahe the",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "तभी, कुछ गाँव वाले, डरे हुए भागते आए. और पास के जंगल में छिप गए.",
+   "caps": "Tabhi, | kuchh *gaanv waale, | dare hue bhaagte aaye. | Aur paas ke *jungle mein | chhip gaye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "पीछे पीछे आए, हथियार लिए डाकू.",
+   "caps": "Peeche peeche aaye, | hathiyaar liye *daaku",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "बाबा, तुम तो कभी झूठ नहीं बोलते. बताओ, वो लोग किधर गए?",
+   "caps": "*Baaba, | tum to kabhi | jhooth nahi bolte. | Batao, | vo log *kidhar gaye?",
+   "sp": "HERO",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "कौशिक सोच में पड़ गए. झूठ बोलें, तो व्रत टूटेगा. सच बोलें, तो निर्दोष लोग मरेंगे.",
+   "caps": "Kaushik *soch mein pad gaye. | Jhooth bolein, | to *vrat tootega. | Sach bolein, | to *nirdosh log | marenge",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "आप होते, तो क्या करते? सच, या झूठ? कमेंट में लिखो, फिर आगे देखो.",
+   "caps": "*Aap hote, | to kya karte? | *Sach, | ya *jhooth? | Comment mein likho, | phir aage dekho",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 1.3
+  },
+  {
+   "text": "कौशिक ने, सच चुना. उंगली उठाई, और जंगल की तरफ़ इशारा कर दिया.",
+   "caps": "Kaushik ne, | *sach chuna. | Ungli uthaayi, | aur jungle ki taraf | *ishaara kar diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "डाकुओं ने, उन लोगों को ढूँढ लिया. और किसी को, नहीं छोड़ा.",
+   "caps": "Daakuon ne, | un logon ko *dhoondh liya. | Aur kisi ko, | *nahi chhoda",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "समय बीता. कौशिक की मृत्यु हुई. उन्हें पूरा विश्वास था, स्वर्ग मिलेगा.",
+   "caps": "Samay beeta. | Kaushik ki *mrityu hui. | Unhein poora vishwaas tha, | *swarg milega",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "पर यमदूत, उन्हें नरक ले गए.",
+   "caps": "Par *Yamdoot, | unhein *narak le gaye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "मैंने कभी झूठ नहीं बोला! फिर ये सज़ा क्यों?",
+   "caps": "Maine kabhi | *jhooth nahi bola! | Phir ye *saza kyon?",
+   "sp": "OLD",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "महाभारत में, ये कथा, खुद श्री कृष्ण, अर्जुन को सुनाते हैं. और जवाब देते हैं.",
+   "caps": "Mahabharat mein, | ye katha, | khud *Shri Krishna, | Arjun ko sunaate hain. | Aur *jawaab dete hain",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "जो सच, निर्दोषों की जान ले, वो सच, धर्म नहीं है.",
+   "caps": "Jo sach, | *nirdoshon ki jaan le, | vo sach, | *dharm nahi hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "धर्म, शब्दों को पकड़ने में नहीं. जीवों की रक्षा में है.",
+   "caps": "Dharm, | *shabdon ko pakadne mein nahi. | *Jeevon ki raksha mein hai",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "कौशिक ने सच को याद रखा. पर करुणा को, भूल गए.",
+   "caps": "Kaushik ne *sach ko | yaad rakha. | Par *karuna ko, | bhool gaye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "धर्म संकट, भाग तीन में. स्वर्ग के दरवाज़े पर, एक कुत्ता. और युधिष्ठिर की, आख़िरी परीक्षा.",
+   "caps": "*Dharm Sankat, | bhaag teen mein. | Swarg ke darwaaze par, | ek *kutta. | Aur Yudhishthir ki, | *aakhiri pareeksha",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HERO": "HvtjkB4qXezhvD9lP84O",
+  "OLD": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

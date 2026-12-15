@@ -66,3 +66,9 @@ Lessons:
 - ravana(x,y,{h,pose:'lift'|'strain'|'pray',heads,laugh}): draw a lifted object AFTER ravana with its base at the heads' top (h=1000,y=2000 → base ≈ 880).
 - Krishna eyes ≈ y-930s (for tears); Krishna ECU s=4.7 y=5280.
 - gaja(x,y,s): feet at y, body x-200s..x+320s, trunk on the right.
+
+## Series: धर्म संकट (2026-12-15) — Part 1-3 (Yaksha Prashna, Kaushik rishi, Yudhishthir & the dog)
+Why: competitor @kathakosh09 (3 videos → 3 lakh views, 4.9k subs in 10 days) wins with 2.5-min story Shorts, a SERIES (Part 1/2 badge), and a riddle ending ("who is guilty?") → watch time + comments + subs. Our 30-s fact shorts stall at 1-2k.
+Format: 70-75 s, hook = the dilemma in line 0; QUESTION CARD (qCard in tools/batch/series_common.js: A/B buttons at y 580/830, comment countdown ring; captions sit at ~1060 so keep buttons above) during a 1.3 s pause (set script.json lines[q].gap=1.3); then the answer + twist; last line = next-episode teaser with seriesBadge(n+1). Thumbnail = first frame with seriesBadge(n) + thumbText at y0=330.
+Titles in Roman Hinglish "Dharm Sankat Part N | <question>"; description = story summary + source citation; pin comment repeats the A/B question.
+Mistakes fixed: max 2 uploads/day at 12:30 & 18:00 (never late night — Kailash posted 01:29 IST got 0 views); timely shorts only near their date.

@@ -1,0 +1,201 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.4,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "धर्म संकट 1: चार भाई, एक जीवन",
+ "sources": [
+  "Mahabharata Vana Parva, Aranyaka (Yaksha Prashna, ch. ~311-315): brothers drink from the lake despite the Yaksha's warning and fall; Yudhishthira answers; asked to revive one brother he chooses Nakula so that a son of Madri lives too; Yaksha reveals himself as Dharma and revives all."
+ ],
+ "lines": [
+  {
+   "text": "चार भाई, मरे पड़े थे. और आवाज़ आई, सिर्फ़ एक को, ज़िंदा कर सकता हूँ. किसे चुनोगे?",
+   "caps": "*Chaar bhai, | mare pade the. | Aur *aawaaz aayi, | sirf *ek ko, | zinda kar sakta hoon. | *Kise chunoge?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "वनवास में, पांडवों को, बहुत प्यास लगी.",
+   "caps": "*Vanvaas mein, | Paandavon ko, | bahut *pyaas lagi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "नकुल, पानी ढूँढने गए. और उन्हें, एक सुंदर सरोवर मिला.",
+   "caps": "*Nakul, | paani dhoondhne gaye. | Aur unhein, | ek sundar *sarovar mila",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "जैसे ही, पानी पीने झुके, एक आवाज़ आई.",
+   "caps": "Jaise hi, | paani peene jhuke, | ek *aawaaz aayi",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "रुको! पहले मेरे प्रश्नों का उत्तर दो. फिर पानी पीना.",
+   "caps": "*Ruko! | Pehle mere *prashnon ka | uttar do. | Phir paani peena",
+   "sp": "OLD",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "प्यासे नकुल ने, नहीं सुना. पानी पिया, और वहीं गिर पड़े.",
+   "caps": "Pyaase Nakul ne, | *nahi suna. | Paani piya, | aur vahin *gir pade",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "फिर सहदेव गए. फिर अर्जुन. फिर भीम. चारों, वहीं गिर गए.",
+   "caps": "Phir *Sahdev gaye. | Phir *Arjun. | Phir *Bheem. | Chaaron, | vahin *gir gaye",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "आख़िर में, युधिष्ठिर पहुँचे. भाइयों को देखकर, कलेजा फट गया.",
+   "caps": "Aakhir mein, | *Yudhishthir pahunche. | Bhaaiyon ko dekhkar, | *kaleja phat gaya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "पर उन्होंने, पानी नहीं छुआ. बोले, पूछिए, अपने प्रश्न.",
+   "caps": "Par unhone, | paani *nahi chhua. | Bole, | poochhiye, | apne *prashn",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "धरती से भारी क्या है?",
+   "caps": "Dharti se | *bhaari kya hai?",
+   "sp": "OLD",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "माँ.",
+   "caps": "*Maa",
+   "sp": "HERO",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "आकाश से ऊँचा कौन?",
+   "caps": "Aakaash se | *ooncha kaun?",
+   "sp": "OLD",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "पिता.",
+   "caps": "*Pita",
+   "sp": "HERO",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "सबसे बड़ा आश्चर्य क्या है?",
+   "caps": "Sabse bada | *aashcharya | kya hai?",
+   "sp": "OLD",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "रोज़ लोग मरते हैं, फिर भी बाकी सोचते हैं, वो कभी नहीं मरेंगे.",
+   "caps": "Roz log *marte hain, | phir bhi baaki | sochte hain, | vo *kabhi nahi marenge",
+   "sp": "HERO",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "यक्ष खुश हुआ. बोला, एक भाई को, ज़िंदा कर सकता हूँ. बोलो, किसे?",
+   "caps": "*Yaksh khush hua. | Bola, | ek bhai ko, | zinda kar sakta hoon. | Bolo, | *kise?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "भीम, जिसमें हज़ार हाथियों का बल है? या अर्जुन, सबसे बड़ा धनुर्धर?",
+   "caps": "*Bheem, | jismein hazaar haathiyon | ka bal hai? | Ya *Arjun, | sabse bada dhanurdhar?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "सामने युद्ध था. आप होते, तो किसे चुनते? रुको. कमेंट में लिखो, फिर आगे देखो.",
+   "caps": "Saamne *yuddh tha. | *Aap hote, | to kise chunte? | *Ruko. | Comment mein likho, | phir aage dekho",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 1.3
+  },
+  {
+   "text": "युधिष्ठिर ने कहा, नकुल.",
+   "caps": "Yudhishthir ne kaha, | *Nakul",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "नकुल? क्यों?",
+   "caps": "*Nakul? | Kyon?",
+   "sp": "OLD",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "मेरे पिता की, दो पत्नियाँ थीं. कुंती का बेटा, मैं, ज़िंदा हूँ. तो माद्री का भी, एक बेटा, ज़िंदा रहना चाहिए.",
+   "caps": "Mere pita ki, | *do patniyaan thin. | *Kunti ka beta, | main, | zinda hoon. | To *Maadri ka bhi, | ek beta, | zinda rehna chaahiye",
+   "sp": "HERO",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "ये सुनते ही, यक्ष, अपने असली रूप में आए. वो थे, स्वयं धर्मराज.",
+   "caps": "Ye sunte hi, | Yaksh, | apne *asli roop mein aaye. | Vo the, | swayam *Dharmaraaj",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "और उन्होंने, चारों भाइयों को, ज़िंदा कर दिया.",
+   "caps": "Aur unhone, | *chaaron bhaaiyon ko, | *zinda kar diya",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "धर्म संकट, भाग दो में. एक ऋषि, जिसने हमेशा सच बोला. फिर भी, नरक गया. क्यों?",
+   "caps": "*Dharm Sankat, | bhaag do mein. | Ek rishi, | jisne hamesha *sach bola. | Phir bhi, | *narak gaya. | Kyon?",
+   "sp": "N",
+   "speed": 1.0,
+   "gap": 0.15
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HERO": "HvtjkB4qXezhvD9lP84O",
+  "OLD": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
