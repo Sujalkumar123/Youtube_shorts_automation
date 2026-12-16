@@ -586,5 +586,6 @@
  "lanes_from_2026_12_10": {
   "16:30": "C mythology (doc style)",
   "20:00": "C 4x/week, B 3x/week; A 1x/week"
- }
+ },
+ "channel_check_fallback": "If Zapier is unavailable: public RSS https://www.youtube.com/feeds/videos.xml?channel_id=UCfCYsHOoAr5qzldDgRoXNsQ (public videos + view counts; no scheduled/private). Added 2026-12-16."
 }
