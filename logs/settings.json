@@ -353,6 +353,13 @@
    "duration_s": 33,
    "scheduled_publishAt": "2026-12-15T14:47:00Z",
    "status": "public 20:17 IST (publishAt 14:47Z); PT33S, 1080x1920; 3 views at ~4 min. 18:45 run (resumed 20:21): first comment Ugxbk6zwysG2TY1Q7Pd4AaABAg + Shiva playlist done."
+  },
+  "2026-12-16 17:59 (user slot)": {
+   "lane": "C (Dharm Sankat series Part 1, ds1)",
+   "slug": "dharm-sankat-ds1",
+   "video_id": "Z0LXwLbUaqE",
+   "upload_by": "USER (by hand)",
+   "status": "public 17:59 IST (RSS 12:29:38Z); 40 views at ~46 min. 18:45 run: first comment + Mahabharata playlist NOT done - Zapier needs reconnect and no YT OAuth creds in the cloud session. Next run with Zapier: first comment (A/B question: which brother would you choose?) + Mahabharata playlist PLX5-yEeFca54."
   }
  },
  "voice_engine": "elevenlabs",
