@@ -594,5 +594,28 @@
   "16:30": "C mythology (doc style)",
   "20:00": "C 4x/week, B 3x/week; A 1x/week"
  },
- "channel_check_fallback": "If Zapier is unavailable: public RSS https://www.youtube.com/feeds/videos.xml?channel_id=UCfCYsHOoAr5qzldDgRoXNsQ (public videos + view counts; no scheduled/private). Added 2026-12-16."
+ "channel_check_fallback": "If Zapier is unavailable: public RSS https://www.youtube.com/feeds/videos.xml?channel_id=UCfCYsHOoAr5qzldDgRoXNsQ (public videos + view counts; no scheduled/private). Added 2026-12-16.",
+ "lane_reweight_2026_12_17": {
+  "source": "public RSS views 17 Dec 14:50 IST (Zapier needs reconnect -> no Analytics averageViewPercentage)",
+  "C_mythology_10_17Dec": {
+   "Dwarka": 2176,
+   "ganeshsir": 1983,
+   "Ramsetu": 1418,
+   "Kalki": 1300,
+   "Kailash": 1161,
+   "Annapurna": 1104,
+   "Tulsidas": 1073,
+   "DharmSankat1 (~26h)": 952,
+   "DharmSankat2 (~18h)": 938,
+   "Sankranti": 210,
+   "Dattatreya": 176,
+   "Narsi": 32,
+   "avg_mature_excl_ds": 1058
+  },
+  "B_mystery_history": {
+   "lohstambh": 1240
+  },
+  "A_kings": "none posted this week",
+  "decision": "Keep 12-10 weights: Lane C every 16:30 + most 20:00 slots (C clearly carries the channel; doc + Dharm Sankat story formats both start ~950+). Lane B/mystery 1-2x/week (lohstambh 1,240 matched C). Lane A stays a 1x/week test until a kings short clears 500 views. Dead starts (Narsi, Dattatreya, Sankranti) = lesser-known name or off-date festival -> RULES 0l.7 still the filter. Re-review 24 Dec with Analytics once Zapier is back."
+ }
 }

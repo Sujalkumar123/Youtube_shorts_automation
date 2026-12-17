@@ -263,3 +263,11 @@
 - 18:45 run (20:00 slot): Zapier still needs reconnect (no YouTube API / Telegram); no YT OAuth creds in the cloud session either. RSS check -> user posted Dharm Sankat Part 1 (Z0LXwLbUaqE, "4 Bhai Mare Pade The, Yudhishthir Ne Kise Chuna?") at 17:59 IST: 40 views at ~46 min. Slot covered by the user -> NO new short (backlog: Dharm Sankat 2-3, Batch 8 leftovers), no Zapier upload (RULES 0p). ElevenLabs key saved to ~/.untold; --test credits_left 3308 (not spent). First comment + Mahabharata playlist for ds1 NOT done (needs Zapier) -> user notified by app push (Telegram unreachable).
 - Public now (RSS): Dwarka 2,171, ganeshsir 1,980, Kalki 1,296, lohstambh 1,240, Kailash 1,141, Annapurna 1,094, Tulsidas 1,057, Dattatreya 172, Sankranti 144, Narsi 31, Dharm Sankat 1: 40 (~46 min).
 - Next 14:45 run (17 Dec): if Zapier is back -> ds1 first comment (repeat its A/B question) + Mahabharata playlist, Analytics + lane reweight review; else RSS views only. Tipu still pending.
+
+## 2026-12-17
+- 14:45 run (16:30 slot): Zapier still needs reconnect (3rd run) -> no YouTube API (Analytics, playlistItems, first comments) and no Telegram. Channel check via public RSS.
+- User posted Dharm Sankat Part 2 (Rja3qv685CA, 16 Dec 20:15 IST) 938 views at ~18 h and Part 3 (KusQCGpVLcg, 17 Dec 14:15 IST) 88 views at ~35 min. Slot covered by the user; media branch still holds many unposted shorts -> NO new short (backlog rule), no Zapier upload (RULES 0p). ElevenLabs key saved to ~/.untold; --test credits_left 3308 (not spent).
+- Pending (needs Zapier): first comments + Mahabharata playlist for Dharm Sankat 1/2/3 (z0LXwLbUaqE, Rja3qv685CA, KusQCGpVLcg). User told via app push (Telegram unreachable).
+- Public now (RSS): Dwarka 2,176, ganeshsir 1,983, Ramsetu 1,418, Kalki 1,300, lohstambh 1,240, Kailash 1,161, Annapurna 1,104, Tulsidas 1,073, DS1 952, DS2 938, Sankranti 210, Dattatreya 176, Narsi 32, DS3 88.
+- Lane reweight review (due today, RSS views only, see settings lane_reweight_2026_12_17): keep C dominant, B 1-2x/week, A 1x/week test. Dharm Sankat series (story + A/B question) starts ~950 in <1 day, on par with doc shorts. Re-review 24 Dec with Analytics.
+- Next 18:45 run: RSS check for a user post; if Zapier is back -> DS1-3 first comments + Mahabharata playlist, Analytics; no new short while the backlog lasts. Tipu still pending.
