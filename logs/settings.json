@@ -360,6 +360,13 @@
    "video_id": "Z0LXwLbUaqE",
    "upload_by": "USER (by hand)",
    "status": "public 17:59 IST (RSS 12:29:38Z); 40 views at ~46 min. 18:45 run: first comment + Mahabharata playlist NOT done - Zapier needs reconnect and no YT OAuth creds in the cloud session. Next run with Zapier: first comment (A/B question: which brother would you choose?) + Mahabharata playlist PLX5-yEeFca54."
+  },
+  "2026-12-17 18:07 (user slot)": {
+   "lane": "C (Batch 8 dhruv)",
+   "slug": "dhruv",
+   "video_id": "5K4qi5muXco",
+   "upload_by": "USER (by hand)",
+   "status": "public 18:07 IST (RSS 12:37:03Z); 279 views at ~38 min. First comment + playlist NOT done - Zapier needs reconnect. Next run with Zapier: first comment + Krishna & Vishnu playlist PLMA3gKa2CC9s."
   }
  },
  "voice_engine": "elevenlabs",
