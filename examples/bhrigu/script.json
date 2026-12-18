@@ -1,0 +1,144 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "ऋषि ने विष्णु जी को लात मारी, भगवान आज तक कर्ज़ में",
+ "sources": [
+  "Bhrigu's test of the Trimurti and the kick on Vishnu's chest (Bhagavata Purana 10.89; Padma Purana); Lakshmi leaving Vaikuntha, Srinivasa on Venkatadri, marriage to Padmavati and the loan from Kubera repaid through devotees' offerings: Venkatachala Mahatmya / Bhavishyottara Purana tradition — presented as कथा / मान्यता."
+ ],
+ "lines": [
+  {
+   "text": "एक ऋषि ने, भगवान विष्णु की छाती पर, लात मार दी!",
+   "caps": "Ek rishi ne, | Bhagwan *Vishnu ki | *chhaati par, | *laat maar di!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और उस एक लात की वजह से, भगवान, आज तक कर्ज़ में हैं.",
+   "caps": "Aur us *ek laat | ki wajah se, | Bhagwan, | aaj tak *karz mein hain",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "कथा है, ऋषियों में बहस हुई. त्रिदेवों में, सबसे बड़ा कौन?",
+   "caps": "Katha hai, | rishiyon mein *bahas hui. | *Tridevon mein, | sabse bada kaun?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "परीक्षा लेने गए, महर्षि भृगु.",
+   "caps": "*Pareeksha lene gaye, | *Maharshi Bhrigu",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ब्रह्मा जी ने ध्यान नहीं दिया. शिव जी, क्रोधित हो गए.",
+   "caps": "*Brahma ji ne | dhyaan nahi diya. | *Shiv ji, | krodhit ho gaye",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "फिर वो पहुँचे, वैकुंठ. विष्णु जी, सो रहे थे.",
+   "caps": "Phir vo pahunche, | *Vaikunth. | Vishnu ji, | *so rahe the",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "भृगु को लगा, ये अपमान है. और उन्होंने, सीधे छाती पर, लात मार दी!",
+   "caps": "Bhrigu ko laga, | ye *apmaan hai. | Aur unhone, | seedhe chhaati par, | *laat maar di!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "विष्णु जी उठे. पर गुस्सा नहीं हुए. उल्टा, ऋषि के पैर दबाने लगे.",
+   "caps": "Vishnu ji uthe. | Par *gussa nahi hue. | Ulta, | rishi ke *pair dabaane lage",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "मुनिवर, मेरी छाती कठोर है. आपके पैर में, चोट तो नहीं लगी?",
+   "caps": "*Munivar, | meri chhaati *kathor hai. | Aapke pair mein, | *chot to nahi lagi?",
+   "sp": "HERO",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "भृगु की आँखें भर आईं. पर उसी छाती में रहती थीं, लक्ष्मी जी.",
+   "caps": "Bhrigu ki | *aankhein bhar aayin. | Par usi chhaati mein | rehti thin, | *Lakshmi ji",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "अपमान से नाराज़ होकर, वो वैकुंठ छोड़कर, चली गईं.",
+   "caps": "Apmaan se | *naaraaz hokar, | vo Vaikunth chhodkar, | *chali gayin",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "उन्हें ढूँढते ढूँढते, विष्णु जी धरती पर आए. तिरुमला की पहाड़ियों पर, श्रीनिवास बनकर.",
+   "caps": "Unhein dhoondhte dhoondhte, | Vishnu ji *dharti par aaye. | *Tirumala ki pahaadiyon par, | *Shreenivaas banakar",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "वहीं, पद्मावती से विवाह तय हुआ. पर भगवान के पास, धन नहीं था.",
+   "caps": "Vahin, | *Padmaavati se | vivaah tay hua. | Par Bhagwan ke paas, | *dhan nahi tha",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "तो उन्होंने, कुबेर से, इतना बड़ा कर्ज़ लिया, कि कलियुग के अंत तक, सिर्फ़ ब्याज़ चुकेगा.",
+   "caps": "To unhone, | *Kuber se, | itna bada *karz liya, | ki Kaliyug ke ant tak, | sirf *byaaz chukega",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और मान्यता है, आप तिरुपति में जो दान करते हो, वो उसी कर्ज़ में जाता है.",
+   "caps": "Aur maanyata hai, | aap *Tirupati mein | jo *daan karte ho, | vo usi *karz mein jaata hai",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "यानी उस एक लात का हिसाब, आज भी, हम चुका रहे हैं. कमेंट में लिखो, गोविंदा गोविंदा.",
+   "caps": "Yaani us ek laat ka *hisaab, | aaj bhi, | *hum chuka rahe hain. | Comment mein likho, | *Govinda Govinda",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HERO": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

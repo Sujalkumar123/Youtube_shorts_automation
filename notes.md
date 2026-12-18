@@ -72,3 +72,16 @@ Why: competitor @kathakosh09 (3 videos → 3 lakh views, 4.9k subs in 10 days) w
 Format: 70-75 s, hook = the dilemma in line 0; QUESTION CARD (qCard in tools/batch/series_common.js: A/B buttons at y 580/830, comment countdown ring; captions sit at ~1060 so keep buttons above) during a 1.3 s pause (set script.json lines[q].gap=1.3); then the answer + twist; last line = next-episode teaser with seriesBadge(n+1). Thumbnail = first frame with seriesBadge(n) + thumbText at y0=330.
 Titles in Roman Hinglish "Dharm Sankat Part N | <question>"; description = story summary + source citation; pin comment repeats the A/B question.
 Mistakes fixed: max 2 uploads/day at 12:30 & 18:00 (never late night — Kailash posted 01:29 IST got 0 views); timely shorts only near their date.
+
+## Viral-attempt pair (2026-12-18) — krishnabali + bhrigu (A/B test, goal 1 lakh)
+Why: channel data on 18 Dec (41.9k views, 37 subs) showed engaged-view share 37-62% → about half of viewers swipe in the first 1-2 s, so every short stalls at 1-2k. These two are built only for the first 2 seconds + rewatch.
+- krishnabali (48 s): "Krishna died from one arrow — fired a yuga earlier": Bali shot from hiding in Treta → Jara (Bali reborn, मान्यता) shoots Krishna's foot in Dwapar. Karma ending + comment CTA "जय श्री कृष्ण".
+- bhrigu (58 s): "A rishi kicked Vishnu's chest — and God is still in debt": Bhrigu tests the Tridev, Vishnu presses his foot, Lakshmi leaves, Srinivas borrows from Kuber, devotees' Tirupati offerings repay the interest. CTA "गोविंदा गोविंदा".
+Formula: top-tier character + paradox hook in line 0 (said in the first 2 s) + ACTION already moving in frame 0 (arrow in flight / foot coming down, never a still poster) + popText bounce title + whoosh/slam at 0-1.2 s + yuga title cards as pattern interrupts + twist + one-line comment CTA. Thumbnail = frame 0.44 s with the question text.
+Helpers: tools/batch/viral_common.js (popText, arrowFly, hitFlash, yugCard, vanara, hunter, deer, lyingKrishna, footGlow, duskForest) and viral_bhrigu.js (kickLeg, footPress, tridev, hundiBox, coinRain, chest, sevenHills(sun flag), balaji, plateWord). Paste the needed helpers into the spec's HELPERS part (put2 does not include them by itself).
+Lessons:
+- Reclining Krishna: lyingKrishna rot -0.9, x 880, y 1640, s 0.82 keeps the head on screen; arrow from (1060,960) at scale 1.9 reads at phone size.
+- A figure hidden by a tree trunk: move it, then put foreground bushes in front instead.
+- Ghost/past-life overlay: s 3.0, alpha 0.75, drawn after the living figure.
+- Rishi ECU s 2.9, y 3400: eyes at y≈845 → angryBrows(540, 845, 1.5).
+- End card on a light sky: no sun behind the text; use plateWord (dark pill) for gold text.

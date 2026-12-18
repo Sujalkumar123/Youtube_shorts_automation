@@ -1,0 +1,138 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "कृष्ण को मारने वाला शिकारी कौन था",
+ "sources": [
+  "Mahabharata Mausala Parva ch. 4 & Bhagavata Purana 11.30: the hunter Jara mistook Krishna's foot for a deer and shot it; Valmiki Ramayana Kishkindha Kanda 16-18: Rama shot Vali from hiding and Vali reproached him. That Jara was Vali reborn (and Rama's promise) is a popular folk belief — presented as कहते हैं / मान्यता है."
+ ],
+ "lines": [
+  {
+   "text": "श्री कृष्ण की मृत्यु, एक तीर से हुई थी.",
+   "caps": "*Shri Krishna ki | *mrityu, | ek *teer se | hui thi",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "पर वो तीर, एक युग पहले ही, चल चुका था.",
+   "caps": "Par vo teer, | *ek yug pehle hi, | *chal chuka tha",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "त्रेता युग. किष्किंधा में, बाली और सुग्रीव का, भयानक युद्ध चल रहा था.",
+   "caps": "*Treta yug. | Kishkindha mein, | *Baali aur Sugreev ka, | bhayaanak yuddh | chal raha tha",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "तभी श्री राम ने, पेड़ के पीछे छिपकर, बाली पर बाण चला दिया.",
+   "caps": "Tabhi *Shri Ram ne, | ped ke peeche *chhipkar, | Baali par | *baan chala diya",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "राम! आपने मुझे, छिपकर क्यों मारा?",
+   "caps": "*Raam! | Aapne mujhe, | *chhipkar kyon maara?",
+   "sp": "OLD",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, राम ने वचन दिया, ये हिसाब, अगले जन्म में बराबर होगा.",
+   "caps": "Kehte hain, | Ram ne *vachan diya, | ye *hisaab, | agle janm mein | *baraabar hoga",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "फिर आया, द्वापर युग.",
+   "caps": "Phir aaya, | *Dwaapar yug",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "श्री कृष्ण, एक पेड़ के नीचे, आराम कर रहे थे.",
+   "caps": "Shri Krishna, | ek *ped ke neeche, | *aaraam kar rahe the",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "दूर से, उनका पैर, एक हिरण जैसा दिख रहा था.",
+   "caps": "Door se, | unka *pair, | ek *hiran jaisa | dikh raha tha",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "जरा नाम के एक शिकारी ने, निशाना साधा. और तीर, सीधा पैर में लगा.",
+   "caps": "*Jara naam ke | ek shikaari ne, | *nishaana saadha. | Aur teer, | seedha *pair mein laga",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "प्रभु! ये मुझसे क्या हो गया?",
+   "caps": "*Prabhu! | Ye mujhse | *kya ho gaya?",
+   "sp": "OLD",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "रोओ मत, जरा. ये तो होना ही था. पिछले जन्म में, मैंने ही तुम्हें, छिपकर मारा था.",
+   "caps": "*Roo mat, | Jara. | Ye to *hona hi tha. | Pichhle janm mein, | maine hi tumhein, | *chhipkar maara tha",
+   "sp": "HERO",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "मान्यता है, वो शिकारी जरा, पिछले जन्म का, बाली था.",
+   "caps": "Maanyata hai, | vo shikaari Jara, | pichhle janm ka, | *Baali tha",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "राम ने छिपकर तीर चलाया था. तो कृष्ण को भी, एक छिपे तीर से ही, जाना पड़ा.",
+   "caps": "Ram ne *chhipkar | teer chalaaya tha. | To Krishna ko bhi, | ek *chhipe teer se hi, | jaana pada",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "कर्म का फल, भगवान को भी भुगतना पड़ा. तो हम क्या हैं? कमेंट में लिखो, जय श्री कृष्ण.",
+   "caps": "*Karm ka phal, | Bhagwan ko bhi | *bhugatna pada. | To *hum kya hain? | Comment mein likho, | *Jai Shri Krishna",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HERO": "HvtjkB4qXezhvD9lP84O",
+  "OLD": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
