@@ -281,3 +281,5 @@
 - Analytics (averageViewPercentage) + lane reweight: skipped, needs Zapier; last review 17 Dec (C dominant), next 24 Dec.
 - Pending (needs Zapier): first comments + playlists for DS1-3 (Mahabharata) and Dhruv (Krishna & Vishnu). Tipu still pending.
 - Next 18:45 run: RSS check for a user post (krishnabali/bhrigu); if Zapier is back -> first comments + playlists; no new short while the backlog lasts.
+- 18:45 run (20:00 slot): Zapier still needs reconnect (6th run) -> no YouTube API, no Telegram. RSS: the user posted krishnabali by hand (p0w7N4KD0yc, 16:15 IST, 396 views at ~2.5 h). bhrigu still on branch media, not on channel -> it is tonight's ready short; NO new short (backlog rule), no Zapier upload (RULES 0p). User told via app push notification (Telegram blocked) to post bhrigu at 20:00 and reconnect Zapier.
+- Pending (needs Zapier): first comments + playlists for DS1-3 (Mahabharata), Dhruv + Krishna Bali (Krishna & Vishnu). Tipu still pending. Next run (19 Dec 14:45): RSS check for bhrigu; git rm krishnabali files from media once confirmed done.
