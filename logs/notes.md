@@ -274,3 +274,10 @@
 - 18:45 run (20:00 slot): Zapier still needs reconnect (4th run) -> no YouTube API / Telegram. RSS check -> user posted Batch 8 Dhruv ("5 साल का बच्चा जंगल गया और बन गया ध्रुव तारा", 5K4qi5muXco) at 18:07 IST: 279 views at ~38 min (good start). Slot covered by the user -> NO new short (backlog), no Zapier upload (RULES 0p). ElevenLabs key saved to ~/.untold; --test credits_left 3308 (not spent). No new push (Zapier outage already reported in the 14:45 run).
 - Public now (RSS): DS1 970, DS2 999, DS3 665 (~4.5 h), Kailash 1,164, Annapurna 1,113, Sankranti 217, Dattatreya 176, Dhruv 279 (~38 min).
 - Pending (needs Zapier): first comments + playlists for DS1-3 (Mahabharata) and Dhruv (Krishna & Vishnu). Next 14:45 run (18 Dec): RSS/uploads check, analytics if Zapier is back; no new short while the backlog lasts. Tipu still pending.
+
+## 2026-12-18
+- 14:45 run (16:30 slot): Zapier still needs reconnect (5th run) -> no YouTube API (Analytics, playlistItems, first comments) and no Telegram. Channel check via public RSS: nothing new since Dhruv (5K4qi5muXco, 17 Dec 18:07 IST). The user has today's viral-attempt pair (krishnabali + bhrigu, made in his session ~14:00 IST, on branch media) plus the Batch 8 backlog -> NO new short (backlog rule), no Zapier upload (RULES 0p). ElevenLabs key saved to ~/.untold; --test credits_left 2612 (above the 2,500 alert line; reset 21 Dec).
+- Public now (RSS): Ganeshsir 1,983, lohstambh 1,240, Kailash 1,168, Annapurna 1,118, Tulsidas 1,073, DS3 1,050 (~1 day), DS2 1,018, DS1 982, Dhruv 976 (~20 h), Sankranti 237, Dattatreya 177, Narsi 38.
+- Analytics (averageViewPercentage) + lane reweight: skipped, needs Zapier; last review 17 Dec (C dominant), next 24 Dec.
+- Pending (needs Zapier): first comments + playlists for DS1-3 (Mahabharata) and Dhruv (Krishna & Vishnu). Tipu still pending.
+- Next 18:45 run: RSS check for a user post (krishnabali/bhrigu); if Zapier is back -> first comments + playlists; no new short while the backlog lasts.
