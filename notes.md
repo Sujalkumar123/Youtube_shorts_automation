@@ -85,3 +85,10 @@ Lessons:
 - Ghost/past-life overlay: s 3.0, alpha 0.75, drawn after the living figure.
 - Rishi ECU s 2.9, y 3400: eyes at y≈845 → angryBrows(540, 845, 1.5).
 - End card on a light sky: no sun behind the text; use plateWord (dark pill) for gold text.
+
+## Winning-format template (2026-12-18) — hanumanvivah "क्या हनुमान जी की सच में शादी हुई थी?"
+Why: channel data (44 shorts with analytics, to 15 Dec): "क्या … सच में?" titles = median 1,648 views vs 336 for the rest; top shorts are 30-45 s (Draupadi 3,792, Dwarka 2,172, Ravan 10 sir 1,648). Every short stalls near ~1,000 (the Shorts test batch); engaged views ≈ 50%, likes ≈ 1-2%, shares ≈ 0, 0 comments on everything posted from 16 Dec (no pinned comment). Subs ≈ 1 per 1,000 views. 12 of the last 50 uploads got < 60 views (often a 2nd upload < 5 h after the previous one).
+Template: 31.6 s, 10 lines, 513 chars. Line 0 = "क्या <big name> सच में <belief>?"; line 1 = "हाँ!/नहीं!" + source; 6 lines of story with one dialogue (OLD voice); twist line; "आज भी" real-world proof (temple/place); CTA = "ऐसे ही अनसुने सच के लिए सब्सक्राइब करो… कमेंट में लिखो <jaikara>".
+Visual: frame 0 already moving (varmala flies in, lands on the key word "शादी"); thumb text 2 words ("हनुमान जी / शादीशुदा?") ≠ title. CTA shot = SUBSCRIBE button tapped → SUBSCRIBED + bell, then comment bubble with the jaikara (subBtn/bellIcon/tapRipple/fingerTap/commentBubble in the spec).
+Captions sit at y≈1060 in doc style: keep eyes/faces out of 1020-1100 (Hanuman s 3.6 → y 2950; devi h 1100 → y 2060; standing pairs at y ≈ 1900). Plate text (plateWord) instead of darkWord on bright backgrounds — darkWord's dark blob looks muddy on light skies.
+Backlog in the same format, rendered and hosted but never posted (media branch): hanumanzinda, bheembal, sonelanka, krishna16k, duryodhan, sitadharti, vishnunidra (+ brahma).

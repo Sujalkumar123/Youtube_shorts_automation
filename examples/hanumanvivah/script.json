@@ -1,0 +1,102 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या हनुमान जी की सच में शादी हुई थी",
+ "sources": [
+  "Parashara Samhita (Hanumaj-janma-kathanam): Surya, Hanuman's guru, could teach the last vidyas (Nava Vyakarana) only to a married disciple, so Hanuman married Suryaputri Suvarchala, born of Surya's radiance; she went into tapasya and Hanuman stayed a brahmachari. Sri Suvarchala Sahitha Abhayanjaneya Swamy Temple, Yellandu (Bhadradri Kothagudem / old Khammam district), Telangana, worships them together (Deccan Chronicle)."
+ ],
+ "lines": [
+  {
+   "text": "क्या हनुमान जी की, सच में शादी हुई थी?",
+   "caps": "Kya *Hanuman ji ki, | sach mein | *shaadi hui thi?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "हाँ! पराशर संहिता के अनुसार, हुई थी.",
+   "caps": "*Haan! | *Paraashar Samhita | ke anusaar, | hui thi",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "हनुमान जी के गुरु थे, सूर्य देव.",
+   "caps": "Hanuman ji ke | *guru the, | *Surya Dev",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "हनुमान! आगे की विद्या, सिर्फ़ विवाहित शिष्य को ही मिलती है.",
+   "caps": "*Hanuman! | Aage ki *vidya, | sirf *vivaahit | shishya ko hi | milti hai",
+   "sp": "OLD",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "पर हनुमान जी तो, बाल ब्रह्मचारी थे!",
+   "caps": "Par Hanuman ji to, | *baal brahmachaari the!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "तब सूर्य देव ने, अपने तेज से जन्मी पुत्री, सुवर्चला से, उनका विवाह करा दिया.",
+   "caps": "Tab *Surya Dev ne, | apne *tej se | janmi putri, | *Suvarchala se, | unka *vivaah | kara diya",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "विवाह के बाद, सुवर्चला जी, तपस्या में लीन हो गईं.",
+   "caps": "Vivaah ke baad, | Suvarchala ji, | *tapasya mein | leen ho gayin",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और हनुमान जी, ब्रह्मचारी ही रहे!",
+   "caps": "Aur Hanuman ji, | *brahmachaari | hi rahe!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और आज भी, तेलंगाना के येल्लांडु में, हनुमान जी, पत्नी सुवर्चला के साथ पूजे जाते हैं.",
+   "caps": "Aur *aaj bhi, | Telangana ke | *Yellandu mein, | Hanuman ji, | patni *Suvarchala ke saath | pooje jaate hain",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में लिखो, जय बजरंगबली!",
+   "caps": "Aise hi | *ansune sach | ke liye, | *Subscribe karo. | Aur comment mein likho, | *Jai Bajrangbali!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "OLD": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
