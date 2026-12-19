@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या अर्जुन सच में अपने ही बेटे के हाथों मारे गए थे",
+ "sources": [
+  "Mahabharata, Ashvamedhika Parva: Arjuna follows the yajna horse to Manipur; his son Babhruvahana (by Chitrangada) welcomes him, Arjuna taunts him to fight; Babhruvahana's arrow kills Arjuna; Ulupi revives him with the Naga gem, saying it freed him from the Vasus' curse for felling Bhishma."
+ ],
+ "lines": [
+  {
+   "text": "महाभारत जीतने वाले अर्जुन, अपने ही बेटे के हाथों, मारे गए थे!",
+   "caps": "Mahabharat jeetne wale *Arjun, | apne hi *bete ke haathon, | *maare gaye the!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "युद्ध के बाद, अश्वमेध का घोड़ा, पहुँचा मणिपुर.",
+   "caps": "Yuddh ke baad, | *Ashvamedh ka ghoda, | pahuncha *Manipur",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "वहाँ का राजा था, बभ्रुवाहन, अर्जुन का ही बेटा!",
+   "caps": "Wahan ka raja tha, | *Babhruvahan, | Arjun ka hi *beta!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "बेटा स्वागत में झुका, पर अर्जुन ने ललकारा.",
+   "caps": "Beta *swagat mein jhuka, | par Arjun ne *lalkaara",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "क्षत्रिय हो, तो लड़कर दिखाओ!",
+   "caps": "*Kshatriya ho, | to ladkar dikhao!",
+   "sp": "HERO",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "बेटे का एक बाण, और अर्जुन, धरती पर गिर पड़े!",
+   "caps": "Bete ka ek *baan, | aur Arjun, | dharti par *gir pade!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "तब नाग कन्या उलूपी, नागमणि लाईं, और अर्जुन, फिर जीवित हो उठे!",
+   "caps": "Tab naag kanya *Ulupi, | *Naagmani laayin, | aur Arjun, | phir *jeevit ho uthe!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "उलूपी ने बताया, ये भीष्म को गिराने के, श्राप से मुक्ति थी.",
+   "caps": "Ulupi ne bataya, | ye *Bheeshm ko giraane ke, | *shraap se mukti thi",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में लिखो, जय श्री कृष्ण!",
+   "caps": "Aise hi *ansune sach | ke liye, *Subscribe karo. | Aur comment mein likho, | *Jai Shri Krishna!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HERO": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या एक मज़ाक से श्री कृष्ण का पूरा वंश खत्म हो गया",
+ "sources": [
+  "Mahabharata, Mausala Parva; Bhagavata Purana 11.1: Yadava youths dressed Samba as a pregnant woman and mocked visiting sages, who cursed that 'she' would bear an iron pestle that would destroy the clan; it was ground and thrown in the sea; reeds grew at Prabhasa; years later drunken Yadavas killed each other with them."
+ ],
+ "lines": [
+  {
+   "text": "एक मज़ाक ने, श्री कृष्ण का, पूरा वंश खत्म कर दिया!",
+   "caps": "Ek *mazaak ne, | Shri Krishna ka, | poora *vansh | khatm kar diya!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "यदुवंशी लड़कों ने, साम्ब को, गर्भवती स्त्री बनाया.",
+   "caps": "Yaduvanshi ladkon ne, | *Saamb ko, | *garbhvati stree | banaya",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और ऋषियों से पूछा, इसके पेट से, क्या होगा?",
+   "caps": "Aur *rishiyon se poocha, | iske pet se, | kya hoga?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "इससे एक मूसल होगा, जो तुम्हारा पूरा कुल मिटा देगा!",
+   "caps": "Isse ek *moosal hoga, | jo tumhara poora kul | *mita dega!",
+   "sp": "OLD",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और सच में, निकला, लोहे का मूसल!",
+   "caps": "Aur sach mein, | nikla, | *lohe ka moosal!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "उसे पीसकर, समुद्र में फेंक दिया गया.",
+   "caps": "Use *peeskar, | *samudra mein | phenk diya gaya",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "पर उस चूरे से, किनारे पर उग आई, धारदार घास.",
+   "caps": "Par us choore se, | kinaare par ug aayi, | *dhaardaar ghaas",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "सालों बाद, नशे में लड़ते यादवों ने, वही घास उठाई, और एक-दूसरे को मिटा दिया.",
+   "caps": "Saalon baad, nashe mein ladte *Yaadavon ne, | wahi *ghaas uthaayi, | aur ek-doosre ko | *mita diya",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में लिखो, जय श्री कृष्ण!",
+   "caps": "Aise hi *ansune sach | ke liye, *Subscribe karo. | Aur comment mein likho, | *Jai Shri Krishna!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "OLD": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

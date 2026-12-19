@@ -1,0 +1,94 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या द्रौपदी ने सच में कहा था अंधे का बेटा अंधा",
+ "sources": [
+  "Mahabharata (critical edition), Sabha Parva: in Maya's illusory hall Duryodhana mistook floor for water and water for floor and fell in; Bhima and others laughed and servants brought clothes. Draupadi's line 'andhe ka putra andha' is not in Vyasa's text; it comes from later retellings and TV."
+ ],
+ "lines": [
+  {
+   "text": "द्रौपदी ने कहा था, अंधे का बेटा अंधा… यही सुना है ना?",
+   "caps": "Draupadi ne kaha tha, | *andhe ka beta andha… | yahi suna hai na?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "पर व्यास जी की महाभारत में, ये लाइन, है ही नहीं!",
+   "caps": "Par Vyas ji ki *Mahabharat mein, | ye line, | *hai hi nahin!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "मय दानव ने, पांडवों के लिए, जादुई महल बनाया था.",
+   "caps": "*Maya Daanav ne, | Pandavon ke liye, | *jaadui mahal | banaya tha",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "जहाँ पानी, फ़र्श जैसा दिखता था.",
+   "caps": "Jahan *paani, | *farsh jaisa | dikhta tha",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "दुर्योधन, धोखा खाकर, पानी में गिर पड़ा!",
+   "caps": "*Duryodhan, | dhokha khaakar, | *paani mein gir pada!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "व्यास जी के अनुसार, हँसे थे, भीम और बाकी लोग.",
+   "caps": "Vyas ji ke anusaar, | *hanse the, | *Bheem aur baaki log",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "द्रौपदी वाला ताना, बाद की कथाओं से आया.",
+   "caps": "Draupadi wala *taana, | baad ki *kathaon se aaya",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "पर वो हँसी, दुर्योधन के दिल में, बदले की आग बन गई.",
+   "caps": "Par wo *hansi, | Duryodhan ke dil mein, | *badle ki aag | ban gayi",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में बताओ, आपने कौन सी कहानी सुनी थी?",
+   "caps": "Aise hi *ansune sach | ke liye, *Subscribe karo. | Aur comment mein batao, | *kaun si kahani suni thi?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
