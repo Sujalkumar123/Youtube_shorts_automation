@@ -374,6 +374,13 @@
    "video_id": "p0w7N4KD0yc",
    "upload_by": "USER (by hand)",
    "status": "public 16:15 IST (RSS 10:45:12Z); 396 views at ~2.5 h. First comment + playlist NOT done - Zapier needs reconnect. Next run with Zapier: first comment + Krishna & Vishnu playlist PLMA3gKa2CC9s."
+  },
+  "2026-12-18 20:05 (user slot)": {
+   "lane": "C (viral-attempt pair)",
+   "slug": "bhrigu",
+   "video_id": "dCtmwqaqSfE",
+   "upload_by": "USER (by hand)",
+   "status": "public 20:05 IST (RSS 14:35:14Z); only 3 views at ~18.5 h (dead start, likely stuck/limited). First comment + playlist NOT done - Zapier needs reconnect."
   }
  },
  "voice_engine": "elevenlabs",

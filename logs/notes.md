@@ -283,3 +283,12 @@
 - Next 18:45 run: RSS check for a user post (krishnabali/bhrigu); if Zapier is back -> first comments + playlists; no new short while the backlog lasts.
 - 18:45 run (20:00 slot): Zapier still needs reconnect (6th run) -> no YouTube API, no Telegram. RSS: the user posted krishnabali by hand (p0w7N4KD0yc, 16:15 IST, 396 views at ~2.5 h). bhrigu still on branch media, not on channel -> it is tonight's ready short; NO new short (backlog rule), no Zapier upload (RULES 0p). User told via app push notification (Telegram blocked) to post bhrigu at 20:00 and reconnect Zapier.
 - Pending (needs Zapier): first comments + playlists for DS1-3 (Mahabharata), Dhruv + Krishna Bali (Krishna & Vishnu). Tipu still pending. Next run (19 Dec 14:45): RSS check for bhrigu; git rm krishnabali files from media once confirmed done.
+
+## 2026-12-19
+- 14:45 run (16:30 slot): Zapier still needs reconnect (7th run) -> no YouTube API (Analytics, playlistItems, first comments) and no Telegram. Channel check via public RSS.
+- User posted bhrigu by hand (dCtmwqaqSfE, "भृगु ऋषि ने विष्णु जी को लात क्यों मारी? | Tirupati Balaji Karz", 18 Dec 20:05 IST): only 3 views at ~18.5 h = dead start (krishnabali posted the same day at 16:15 is at 1,040). Possible cause: 2nd upload < 4 h after the previous one (same pattern as the 12 dead < 60-view uploads in notes.md 18 Dec) or the "?" question+English-suffix title. User told via app push.
+- Nothing posted yet today. Backlog of finished shorts on branch media (hanumanvivah template, hanumanzinda, bheembal, sonelanka, krishna16k, duryodhan, sitadharti, vishnunidra, brahma, Batch 8 leftovers) -> NO new short (backlog rule), no Zapier upload (RULES 0p). Suggested hanumanvivah for 16:30.
+- ElevenLabs key saved to ~/.untold; --test credits_left 2406 (< 2,500 alert line; ~2 shorts; reset 21 Dec) -> credits-low alert sent via app push (Telegram unreachable).
+- Public now (RSS): DS3 1,172, Kailash 1,185, Annapurna 1,120, DS2 1,043, krishnabali 1,040 (~1 day), DS1 1,004, Dhruv 998, Sankranti 249, Dattatreya 177, bhrigu 3.
+- Analytics + lane reweight skipped (needs Zapier); next review 24 Dec. Pending (needs Zapier): first comments + playlists for DS1-3, Dhruv, krishnabali, bhrigu. Tipu still pending.
+- Next 18:45 run: RSS check for a user post; no new short while the backlog lasts; git rm krishnabali/bhrigu files from media once Zapier follow-ups are done.
