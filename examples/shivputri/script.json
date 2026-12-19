@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या भगवान शिव की सच में एक बेटी थी",
+ "sources": [
+  "Padma Purana: Parvati, lonely after Kartikeya left, wished at the Kalpavriksha in Nandanvan for a daughter; Ashokasundari was born (removed her shoka); married Chandravanshi king Nahusha, mother of Yayati."
+ ],
+ "lines": [
+  {
+   "text": "क्या भगवान शिव की, सच में एक बेटी थी?",
+   "caps": "Kya *Shiv ji ki, sach mein | ek *beti thi?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "हाँ! पद्म पुराण में, उनका नाम है, अशोक सुंदरी.",
+   "caps": "*Haan! Padma Puraan mein, | unka naam hai, | *Ashok Sundari",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "कार्तिकेय जी, घर से दूर चले गए थे, और माता पार्वती, अकेली रह गईं.",
+   "caps": "Kartikeya ji, | ghar se *door | chale gaye the, | aur Mata Parvati, | *akeli reh gayin",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "तब शिव जी, उन्हें नंदनवन ले गए, जहाँ था, कल्पवृक्ष.",
+   "caps": "Tab Shiv ji, | unhe *Nandanvan le gaye, | jahan tha, | *Kalpavriksh",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "मुझे एक बेटी चाहिए, जो मेरा अकेलापन दूर करे.",
+   "caps": "Mujhe ek *beti chahiye, | jo mera akelapan | *door kare",
+   "sp": "FEM",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "उसी पल, पेड़ से, एक सुंदर कन्या प्रकट हुई!",
+   "caps": "Usi pal, | ped se, | ek sundar *kanya | prakat hui!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "माँ का शोक मिटाया, इसलिए नाम पड़ा, अशोक सुंदरी.",
+   "caps": "Maa ka *shok mitaya, | isliye naam pada, | *Ashok Sundari",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "उनका विवाह, राजा नहुष से हुआ, और उनके बेटे थे, राजा ययाति.",
+   "caps": "Unka vivaah, | raja *Nahush se hua, | aur unke bete the, | raja *Yayati",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में लिखो, हर हर महादेव!",
+   "caps": "Aise hi | *ansune sach | ke liye, | *Subscribe karo. | Aur comment mein likho, | *Har Har Mahadev!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "FEM": "wSMP2ehaozb5I36yi8vg"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

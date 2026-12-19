@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या हनुमान जी ने सच में अपना सीना चीरा था",
+ "sources": [
+  "Folk / bhakti tradition (not in Valmiki Ramayana): after Ram's coronation Sita gave Hanuman a pearl necklace; he bit the pearls looking for Ram; when mocked he opened his chest and showed Ram and Sita in his heart."
+ ],
+ "lines": [
+  {
+   "text": "क्या हनुमान जी ने, सच में, अपना सीना चीर दिया था?",
+   "caps": "Kya *Hanuman ji ne, | sach mein, | apna *seena | cheer diya tha?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "कथा है, श्री राम के, राज्याभिषेक की.",
+   "caps": "Katha hai, | Shri Ram ke, | *rajyabhishek ki",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "सीता माता ने, हनुमान जी को, मोतियों की माला दी.",
+   "caps": "Sita Mata ne, | Hanuman ji ko, | *motiyon ki maala di",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और हनुमान जी, एक-एक मोती, तोड़कर देखने लगे!",
+   "caps": "Aur Hanuman ji, | ek-ek *moti, | todkar dekhne lage!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "देख रहा हूँ, इनमें मेरे राम हैं, या नहीं!",
+   "caps": "Dekh raha hoon, | inmein mere *Ram hain, | ya nahin!",
+   "sp": "HERO",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "किसी ने ताना मारा, तो क्या, तुम्हारे अंदर राम हैं?",
+   "caps": "Kisi ne *taana maara, | to kya, | tumhare andar | *Ram hain?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "हनुमान जी ने, अपना सीना चीर दिया, और अंदर दिखे, राम और सीता!",
+   "caps": "Hanuman ji ne, | apna *seena cheer diya, | aur andar dikhe, | *Ram aur Sita!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ये कथा, वाल्मीकि रामायण में नहीं, भक्ति परंपरा में है. पर भक्ति का, इससे बड़ा सबूत क्या?",
+   "caps": "Ye katha, | Valmiki Ramayan mein nahin, | *bhakti parampara mein hai. | Par bhakti ka, | isse bada *saboot kya?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में लिखो, जय श्री राम!",
+   "caps": "Aise hi | *ansune sach | ke liye, | *Subscribe karo. | Aur comment mein likho, | *Jai Shri Ram!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HERO": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या शिव जी ने सच में ज़हर पिया था",
+ "sources": [
+  "Bhagavata Purana 8.7 (Samudra Manthan): halahal poison came out first; Shiva drank it to save the worlds; it stayed in his throat, which turned blue (Neelkanth). Parvati holding his throat is a popular belief."
+ ],
+ "lines": [
+  {
+   "text": "क्या भगवान शिव ने, सच में ज़हर पिया था?",
+   "caps": "Kya *Shiv ji ne, sach mein | *zeher piya tha?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "हाँ! और वो भी, पूरी दुनिया को बचाने के लिए.",
+   "caps": "*Haan! Aur wo bhi, | poori *duniya ko | bachane ke liye",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "समुद्र मंथन में, अमृत से पहले, निकला, हलाहल विष.",
+   "caps": "Samudra manthan mein, | *amrit se pehle, | nikla, | *halaahal vish",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "उसकी आग से, देवता और असुर, दोनों जलने लगे.",
+   "caps": "Uski *aag se, | devta aur asur, | dono *jalne lage",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ये विष, मैं पी लूँगा.",
+   "caps": "Ye *vish, | main pee loonga",
+   "sp": "HERO",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और महादेव, पूरा हलाहल पी गए!",
+   "caps": "Aur *Mahadev, | poora halaahal | *pee gaye!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "कहते हैं, माता पार्वती ने, तुरंत उनका गला पकड़ लिया, ताकि विष, नीचे न जाए.",
+   "caps": "Kehte hain, | Mata *Parvati ne, | turant unka *gala | pakad liya, | taaki vish, | neeche na jaaye",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "विष, गले में ही रुक गया, और गला हो गया, नीला. इसीलिए वो कहलाए, नीलकंठ!",
+   "caps": "Vish, gale mein hi | *ruk gaya, | aur gala ho gaya, | *neela. | Isiliye wo kehlaye, | *Neelkanth!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में लिखो, हर हर महादेव!",
+   "caps": "Aise hi | *ansune sach | ke liye, | *Subscribe karo. | Aur comment mein likho, | *Har Har Mahadev!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "HERO": "HvtjkB4qXezhvD9lP84O"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}

@@ -1,0 +1,95 @@
+{
+ "voice": "eleven:Sahir",
+ "eleven_voice": "jwSK1od8qQ3xXXgaU8zX",
+ "eleven_model": "eleven_multilingual_v2",
+ "eleven_stability": 0.42,
+ "eleven_style": 0.4,
+ "eleven_speed": 1.16,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.04,
+ "breaths": false,
+ "music": "devotional",
+ "music_db": -17,
+ "music_sa": 110,
+ "music_lp": 2000,
+ "music_sub": 0.9,
+ "voice_fx": "highpass=f=60,equalizer=f=130:t=q:w=1:g=3,equalizer=f=6500:t=q:w=1.5:g=-1.5,aecho=0.7:0.5:14|23:0.05|0.03,acompressor=threshold=-24dB:ratio=2.5:attack=10:release=250,alimiter=limit=0.9",
+ "brand_badge": false,
+ "style": "doc",
+ "title": "क्या नारद जी ने सच में विष्णु जी को श्राप दिया था",
+ "sources": [
+  "Ramcharitmanas, Balkand (Narad moh): Narad asked Vishnu for his beauty to win a princess's swayamvar; Vishnu gave him a monkey face; the princess chose Vishnu; Narad cursed him to suffer separation from his wife with monkeys as helpers - fulfilled in the Ram avatar."
+ ],
+ "lines": [
+  {
+   "text": "क्या नारद जी ने, सच में, भगवान विष्णु को श्राप दिया था?",
+   "caps": "Kya *Narad ji ne, | sach mein, | Bhagwan Vishnu ko | *shraap diya tha?",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "हाँ! और उसी श्राप से, शुरू हुई, रामायण!",
+   "caps": "*Haan! Aur usi shraap se, | shuru hui, | *Ramayan!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "एक राजकुमारी के स्वयंवर में, नारद जी, विष्णु जी के पास गए.",
+   "caps": "Ek rajkumari ke *swayamvar mein, | Narad ji, | Vishnu ji ke paas gaye",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "प्रभु! मुझे, अपना सुंदर रूप दे दीजिए!",
+   "caps": "Prabhu! Mujhe, | apna *sundar roop | de dijiye!",
+   "sp": "OLD",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "विष्णु जी ने, उनके भले के लिए, दे दिया, बंदर का मुँह!",
+   "caps": "Vishnu ji ne, | unke bhale ke liye, | de diya, | *bandar ka munh!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "सब हँस पड़े, और राजकुमारी ने, विष्णु जी को चुन लिया.",
+   "caps": "Sab *hans pade, | aur rajkumari ne, | *Vishnu ji ko | chun liya",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "जैसे मैं तड़पा, आप भी, पत्नी के लिए तड़पेंगे! और यही बंदर, आपकी मदद करेंगे!",
+   "caps": "Jaise main tadpa, | aap bhi, | *patni ke liye | tadpenge! | Aur yahi *bandar, | aapki madad karenge!",
+   "sp": "OLD",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "और राम अवतार में, सीता जी से बिछड़े, और साथ दिया, वानरों ने.",
+   "caps": "Aur *Ram avatar mein, | Sita ji se *bichhde, | aur saath diya, | *vaanaron ne",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  },
+  {
+   "text": "ऐसे ही अनसुने सच के लिए, सब्सक्राइब करो. और कमेंट में लिखो, जय श्री राम!",
+   "caps": "Aise hi | *ansune sach | ke liye, | *Subscribe karo. | Aur comment mein likho, | *Jai Shri Ram!",
+   "sp": "N",
+   "speed": 1.08,
+   "gap": 0.08
+  }
+ ],
+ "cast": {
+  "N": "jwSK1od8qQ3xXXgaU8zX",
+  "OLD": "PboFIQ6kckfADmG3UQYF"
+ },
+ "max_pause": 0.1,
+ "loop": false
+}
