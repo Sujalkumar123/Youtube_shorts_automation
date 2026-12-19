@@ -381,6 +381,13 @@
    "video_id": "dCtmwqaqSfE",
    "upload_by": "USER (by hand)",
    "status": "public 20:05 IST (RSS 14:35:14Z); only 3 views at ~18.5 h (dead start, likely stuck/limited). First comment + playlist NOT done - Zapier needs reconnect."
+  },
+  "2026-12-19 18:03 (user slot)": {
+   "lane": "C (winning-format template hanumanvivah)",
+   "slug": "hanumanvivah",
+   "video_id": "26_-jdTZ84o",
+   "upload_by": "USER (by hand)",
+   "status": "public 18:03 IST (RSS 12:33:13Z); 467 views at ~43 min. First comment + Ramayana playlist NOT done - Zapier needs reconnect."
   }
  },
  "voice_engine": "elevenlabs",
