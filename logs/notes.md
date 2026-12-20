@@ -295,3 +295,12 @@
 - 18:45 run (20:00 slot): Zapier still needs reconnect (8th run) -> no YouTube API, no Telegram. RSS: the user posted hanumanvivah by hand ("क्या हनुमान जी की सच में शादी हुई थी? 😳", 26_-jdTZ84o, 18:03 IST) = 467 views at ~43 min (good start, like Dhruv). Slot covered by the user's own schedule -> NO new short (backlog rule), no Zapier upload (RULES 0p). ElevenLabs key saved to ~/.untold; --test credits_left 2406 (unchanged, low-credit alert already sent today; reset 21 Dec). No push (nothing new failed).
 - Public now (RSS): DS3 1,181, Kailash 1,208, krishnabali 1,046, DS2 1,045, Dhruv 1,014, DS1 1,005, hanumanvivah 467 (~43 min), bhrigu 4 (dead).
 - Pending (needs Zapier): first comments + playlists for DS1-3 (Mahabharata), Dhruv + krishnabali + bhrigu (Krishna & Vishnu), hanumanvivah (Ramayana). Tipu still pending. Next run (20 Dec 14:45, Gita Jayanti): RSS check; no new short while the backlog lasts.
+
+## 2026-12-20
+- 14:45 run (16:30 slot, Gita Jayanti): Zapier still needs reconnect (9th run) -> no YouTube API (Analytics, playlistItems, first comments) and no Telegram. Channel check via public RSS.
+- User posted sonelanka by hand ("क्या सोने की लंका सच में रावण की थी?", -5F1oL7I47o, 19 Dec 20:15 IST): 267 views at ~18.5 h (slow). hanumanvivah 1,016 at ~21 h. Nothing posted yet today.
+- Backlog on branch media is large (today's trendy batch navvarsh + kaliyugant, plus gitasuni, hanumanzinda, bheembal, krishna16k, duryodhan, sitadharti, vishnunidra, brahma, Batch 8 leftovers) -> NO new short (backlog rule), no Zapier upload (RULES 0p). Suggested gitasuni (Gita Jayanti is TODAY) for 16:30.
+- ElevenLabs key saved to ~/.untold; --test credits_left 736 (down from 2,406: today's batch used them) = less than one Sahir short (~1,000); reset 21 Dec. Alert sent via app push (Telegram unreachable). A new short before the reset would have to fall back to Kokoro.
+- Public now (RSS): DS3 1,190, Kailash 1,212, krishnabali 1,058, DS2 1,048, Dhruv 1,030, hanumanvivah 1,016, DS1 1,008, sonelanka 267, Sankranti 251, bhrigu 5 (dead).
+- Analytics + lane reweight skipped (needs Zapier); next review 24 Dec. Pending (needs Zapier): first comments + playlists for DS1-3, Dhruv, krishnabali, bhrigu, hanumanvivah, sonelanka. Tipu still pending.
+- Next 18:45 run: RSS check for a user post; no new short while the backlog lasts.
